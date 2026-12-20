@@ -1,0 +1,847 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Independent IT Support network simulation practice by Rizwanda: designing, configuring, and troubleshooting a small office star topology LAN for 20 employees using Cisco Packet Tracer.">
+  <meta name="author" content="Rizwanda">
+  <title>Small Office Network Configuration &amp; Troubleshooting Simulation | Rizwanda — IT Support &amp; Technical Support Portfolio</title>
+
+  <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet">
+
+  <!-- Stylesheets (Relative Paths from projects/) -->
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+  <link rel="stylesheet" href="../css/projects.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- ====================================================================
+       SITE HEADER & NAVIGATION
+       ==================================================================== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="../index.html" class="brand-logo" aria-label="Rizwanda — IT Support &amp; Technical Support Portfolio Home">
+        <span class="brand-icon" aria-hidden="true">
+          <i data-lucide="server"></i>
+        </span>
+        <span>
+          Rizwanda
+          <span class="brand-subtitle">IT Support &amp; Technical Support Portfolio</span>
+        </span>
+      </a>
+
+      <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle navigation menu">
+        <i data-lucide="menu"></i>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="../index.html" class="nav-link">Home</a></li>
+          <li><a href="../pages/about.html" class="nav-link">About</a></li>
+          <li><a href="../pages/projects.html" class="nav-link active" aria-current="page">Projects</a></li>
+          <li><a href="../pages/skills.html" class="nav-link">Skills</a></li>
+          <li><a href="../pages/documentation.html" class="nav-link">Documentation</a></li>
+          <li><a href="../pages/contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- ====================================================================
+         PAGE HEADER
+         ==================================================================== -->
+    <section class="page-header" aria-labelledby="project-title">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="../index.html">Home</a>
+          <span aria-hidden="true">/</span>
+          <a href="../pages/projects.html">Projects</a>
+          <span aria-hidden="true">/</span>
+          <span>Small Office Network Simulation</span>
+        </nav>
+        <h1 id="project-title" class="page-title">Small Office Network Configuration &amp; Troubleshooting Simulation</h1>
+        <p class="page-description">
+          An independent network simulation practice using Cisco Packet Tracer to design, configure, verify, and troubleshoot a star topology LAN for a small office with approximately 20 employees.
+        </p>
+      </div>
+    </section>
+
+    <!-- Metadata Strip -->
+    <div class="project-meta-strip">
+      <div class="container meta-strip-grid">
+        <div class="meta-strip-item">
+          <span class="meta-strip-label">Project Type</span>
+          <span class="meta-strip-value">Independent Network Simulation Practice</span>
+        </div>
+        <div class="meta-strip-item">
+          <span class="meta-strip-label">Practice Category</span>
+          <span class="meta-strip-value">Network Configuration &amp; Connectivity Troubleshooting</span>
+        </div>
+        <div class="meta-strip-item">
+          <span class="meta-strip-label">Simulation Environment</span>
+          <span class="meta-strip-value">Cisco Packet Tracer</span>
+        </div>
+        <div class="meta-strip-item">
+          <span class="meta-strip-label">Network Scenario</span>
+          <span class="meta-strip-value">Small Office with 20 Employees</span>
+        </div>
+        <div class="meta-strip-item">
+          <span class="meta-strip-label">Topology</span>
+          <span class="meta-strip-value">Star Topology</span>
+        </div>
+        <div class="meta-strip-item">
+          <span class="meta-strip-label">Documentation File</span>
+          <span class="meta-strip-value">small-office-network-topology.pdf</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ====================================================================
+         CASE STUDY CONTENT (10 SECTIONS + RELATED LEARNING)
+         ==================================================================== -->
+    <section class="section">
+      <div class="container case-study-layout">
+        <div class="case-study-main">
+          <!-- 1. Project Overview -->
+          <article id="section-1" class="case-section">
+            <div class="case-section-header">
+              <span class="case-section-num">01</span>
+              <h2 class="case-section-title">Project Overview</h2>
+            </div>
+            <p>
+              This practical exercise focuses on designing, configuring, and troubleshooting a simulated local area network (LAN) for a small office with approximately 20 employees using Cisco Packet Tracer.
+            </p>
+            <p>
+              The network is designed around a star topology, where end devices connect to a central switch. The switch connects to a gateway router that manages communication between the office network and a simulated external network.
+            </p>
+            <p>
+              The simulated infrastructure includes employee workstations, wireless access points for employee and guest connectivity, a network printer, an internal server, and an internet simulation environment.
+            </p>
+            <p>
+              The exercise covers basic network configuration, automatic IP address allocation through DHCP, local network communication, DNS name resolution, network printer access, and external connectivity testing.
+            </p>
+            <p>
+              In addition to network configuration, the practice includes intentionally introducing network configuration faults to simulate common connectivity problems and develop a structured troubleshooting approach.
+            </p>
+            <p>
+              This exercise is part of my independent learning in IT Support, particularly in LAN configuration, TCP/IP fundamentals, network services, and basic network troubleshooting.
+            </p>
+          </article>
+
+          <!-- 2. Project Objectives -->
+          <article id="section-2" class="case-section">
+            <div class="case-section-header">
+              <span class="case-section-num">02</span>
+              <h2 class="case-section-title">Project Objectives</h2>
+            </div>
+            <p style="margin-bottom: 0.85rem;">
+              The objectives of this exercise are:
+            </p>
+            <ul class="case-list">
+              <li>Design a star topology for a small office network with approximately 20 employees.</li>
+              <li>Understand the roles of routers, switches, access points, workstations, printers, and servers.</li>
+              <li>Configure IPv4 addressing and subnet masks for network devices.</li>
+              <li>Configure DHCP to provide automatic IP address allocation to client devices.</li>
+              <li>Configure wireless access for employee and guest devices.</li>
+              <li>Configure a network printer for simulated office printing.</li>
+              <li>Configure an internal server and practice accessing its services through a domain name.</li>
+              <li>Configure a gateway router to provide communication between the internal network and a simulated external network.</li>
+              <li>Verify network connectivity using basic diagnostic commands.</li>
+              <li>Practice diagnosing and resolving common network configuration problems.</li>
+            </ul>
+          </article>
+
+          <!-- 3. Tools & Equipment -->
+          <article id="section-3" class="case-section">
+            <div class="case-section-header">
+              <span class="case-section-num">03</span>
+              <h2 class="case-section-title">Tools &amp; Equipment</h2>
+            </div>
+            <div class="equipment-grid">
+              <div class="equipment-item">
+                <h3 class="equipment-item-title">Cisco Packet Tracer</h3>
+                <p class="equipment-item-desc">
+                  A network simulation application used to design network topologies, configure network devices, and test connectivity between simulated endpoints.
+                </p>
+              </div>
+              <div class="equipment-item">
+                <h3 class="equipment-item-title">Network Addressing Documentation</h3>
+                <p class="equipment-item-desc">
+                  An IP addressing table is used to record device names, IP addresses, subnet masks, default gateways, and DNS server addresses.
+                </p>
+              </div>
+              <div class="equipment-item">
+                <h3 class="equipment-item-title">Simulated Network Devices</h3>
+                <p class="equipment-item-desc" style="margin-bottom: 0.45rem;">
+                  The network scenario uses the following virtual devices:
+                </p>
+                <ul class="case-list" style="font-size: 0.875rem;">
+                  <li><strong>Router:</strong> Acts as the office network gateway and handles traffic forwarding.</li>
+                  <li><strong>Central Switch:</strong> Connects the office's wired network devices.</li>
+                  <li><strong>Wireless Access Points:</strong> Provide wireless connectivity for employee and guest devices.</li>
+                  <li><strong>Employee PCs:</strong> Represent approximately 20 office workstations.</li>
+                  <li><strong>Network Printer:</strong> Represents a shared printer accessible through the LAN.</li>
+                  <li><strong>Internal Server:</strong> Provides simulated internal network services.</li>
+                  <li><strong>External Network Devices:</strong> Represent an ISP connection and external internet services.</li>
+                </ul>
+              </div>
+              <div class="equipment-item">
+                <h3 class="equipment-item-title">Network Configuration &amp; Diagnostic Tools</h3>
+                <p class="equipment-item-desc" style="margin-bottom: 0.45rem;">
+                  The following tools are used to configure and examine network connectivity:
+                </p>
+                <ul class="case-list" style="font-size: 0.875rem;">
+                  <li><code>ipconfig</code> — Displays IP configuration information.</li>
+                  <li><code>ping</code> — Tests network reachability between devices.</li>
+                  <li><code>tracert</code> — Examines the route taken by network packets where supported.</li>
+                  <li><code>nslookup</code> — Tests DNS name resolution where supported.</li>
+                  <li>Cisco Packet Tracer Simulation Mode — Helps examine packet movement and communication between network devices.</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+
+          <!-- 4. Technical Background -->
+          <article id="section-4" class="case-section">
+            <div class="case-section-header">
+              <span class="case-section-num">04</span>
+              <h2 class="case-section-title">Technical Background</h2>
+            </div>
+            <div class="equipment-grid">
+              <div class="equipment-item">
+                <h3 class="equipment-item-title">Star Topology</h3>
+                <p class="equipment-item-desc">
+                  A star topology connects network devices to a central networking device, usually a switch.
+                </p>
+                <p class="equipment-item-desc" style="margin-top: 0.45rem;">
+                  In this office simulation, employee PCs, the network printer, the internal server, and wireless access points connect to a central switch. The switch then connects to the gateway router.
+                </p>
+                <p class="equipment-item-desc" style="margin-top: 0.45rem;">
+                  This arrangement makes it easier to organize connections and identify problems affecting individual devices or network links.
+                </p>
+              </div>
+              <div class="equipment-item">
+                <h3 class="equipment-item-title">IPv4 Addressing</h3>
+                <p class="equipment-item-desc" style="margin-bottom: 0.45rem;">
+                  Every device communicating through the network requires an appropriate IP configuration. The main parameters include:
+                </p>
+                <ul class="case-list" style="font-size: 0.875rem;">
+                  <li><strong>IP Address:</strong> Identifies a device on the network.</li>
+                  <li><strong>Subnet Mask:</strong> Determines which IP addresses belong to the same local network.</li>
+                  <li><strong>Default Gateway:</strong> Provides a route to destinations outside the local subnet.</li>
+                  <li><strong>DNS Server:</strong> Resolves domain names into IP addresses.</li>
+                </ul>
+              </div>
+              <div class="equipment-item">
+                <h3 class="equipment-item-title">DHCP</h3>
+                <p class="equipment-item-desc">
+                  Dynamic Host Configuration Protocol (DHCP) automatically provides network configuration to client devices.
+                </p>
+                <p class="equipment-item-desc" style="margin-top: 0.45rem;">
+                  Instead of manually assigning an IP address to every employee workstation, a DHCP server or configured DHCP service can distribute available IP addresses to clients.
+                </p>
+              </div>
+              <div class="equipment-item">
+                <h3 class="equipment-item-title">DNS</h3>
+                <p class="equipment-item-desc">
+                  Domain Name System (DNS) translates domain names into IP addresses.
+                </p>
+                <p class="equipment-item-desc" style="margin-top: 0.45rem;">
+                  In this simulation, DNS is used to practice accessing internal server services through a configured hostname rather than remembering the server's numeric IP address.
+                </p>
+              </div>
+              <div class="equipment-item">
+                <h3 class="equipment-item-title">Network Printer</h3>
+                <p class="equipment-item-desc">
+                  A network printer allows multiple computers to access a shared printing device through the network.
+                </p>
+                <p class="equipment-item-desc" style="margin-top: 0.45rem;">
+                  Its availability depends on correct network connectivity and appropriate printer configuration.
+                </p>
+              </div>
+              <div class="equipment-item">
+                <h3 class="equipment-item-title">Gateway and External Connectivity</h3>
+                <p class="equipment-item-desc">
+                  The gateway router connects the office LAN to an external network simulation.
+                </p>
+                <p class="equipment-item-desc" style="margin-top: 0.45rem;">
+                  It forwards traffic between the internal network and external destinations according to its routing configuration.
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <!-- 5. Implementation Steps -->
+          <article id="section-5" class="case-section">
+            <div class="case-section-header">
+              <span class="case-section-num">05</span>
+              <h2 class="case-section-title">Implementation Steps</h2>
+            </div>
+            <ol class="step-list">
+              <li class="step-item">
+                <span class="step-badge">1</span>
+                <div class="step-content">
+                  <h4>Step 1: Network Planning and Topology Design</h4>
+                  <p>
+                    Designed the network layout for a small office with approximately 20 employees.
+                  </p>
+                  <p style="margin-top: 0.45rem;">The topology includes:</p>
+                  <ul class="case-list" style="margin-top: 0.45rem;">
+                    <li>One gateway router.</li>
+                    <li>One central switch.</li>
+                    <li>Employee workstations.</li>
+                    <li>Wireless access points for employee and guest connectivity.</li>
+                    <li>One network printer.</li>
+                    <li>One internal server.</li>
+                    <li>Simulated ISP and external network services.</li>
+                  </ul>
+                  <p style="margin-top: 0.55rem;">
+                    The devices are arranged using a star topology, with the central switch serving as the main connection point for the wired network.
+                  </p>
+                </div>
+              </li>
+              <li class="step-item">
+                <span class="step-badge">2</span>
+                <div class="step-content">
+                  <h4>Step 2: Network Cabling and Device Connections</h4>
+                  <p>
+                    Connected the simulated network devices using appropriate Ethernet connections.
+                  </p>
+                  <p style="margin-top: 0.45rem;">
+                    Checked the connection status between workstations, the central switch, access points, the internal server, and the gateway router.
+                  </p>
+                </div>
+              </li>
+              <li class="step-item">
+                <span class="step-badge">3</span>
+                <div class="step-content">
+                  <h4>Step 3: IP Addressing and DHCP Configuration</h4>
+                  <p>
+                    Prepared an IPv4 addressing plan for the office network.
+                  </p>
+                  <p style="margin-top: 0.45rem;">
+                    Configured the required network parameters and DHCP service so that client devices could obtain their IP configuration automatically.
+                  </p>
+                  <p style="margin-top: 0.45rem;">
+                    Verified the assigned IP addresses, subnet masks, default gateways, and DNS information on client devices.
+                  </p>
+                </div>
+              </li>
+              <li class="step-item">
+                <span class="step-badge">4</span>
+                <div class="step-content">
+                  <h4>Step 4: Wireless Network Configuration</h4>
+                  <p>
+                    Configured the wireless access points to provide Wi-Fi connectivity for employee and guest devices.
+                  </p>
+                  <p style="margin-top: 0.45rem;">
+                    Applied the required wireless network settings and tested whether wireless clients could connect to the simulated network.
+                  </p>
+                  <div class="verification-notice" style="margin-top: 0.7rem;" role="note">
+                    <em>Note: Employee and guest network isolation should only be claimed if separate network segmentation and access restrictions were actually configured and tested.</em>
+                  </div>
+                </div>
+              </li>
+              <li class="step-item">
+                <span class="step-badge">5</span>
+                <div class="step-content">
+                  <h4>Step 5: Internal Server and DNS Configuration</h4>
+                  <p>
+                    Configured the internal server to provide the intended network service.
+                  </p>
+                  <p style="margin-top: 0.45rem;">
+                    Configured DNS records so that clients could access the internal server using its configured hostname or domain name.
+                  </p>
+                  <p style="margin-top: 0.45rem;">
+                    Tested server connectivity using its IP address and configured domain name.
+                  </p>
+                </div>
+              </li>
+              <li class="step-item">
+                <span class="step-badge">6</span>
+                <div class="step-content">
+                  <h4>Step 6: Network Printer Configuration</h4>
+                  <p>
+                    Added the simulated network printer to the office LAN and configured its network addressing.
+                  </p>
+                  <p style="margin-top: 0.45rem;">
+                    Tested basic network reachability between employee workstations and the printer.
+                  </p>
+                  <p style="margin-top: 0.45rem;">
+                    Where supported by the simulated environment, verified the printer's availability through the relevant printing service.
+                  </p>
+                </div>
+              </li>
+              <li class="step-item">
+                <span class="step-badge">7</span>
+                <div class="step-content">
+                  <h4>Step 7: Gateway and External Network Configuration</h4>
+                  <p>
+                    Configured the gateway router to connect the internal office network to the simulated external network.
+                  </p>
+                  <p style="margin-top: 0.45rem;">
+                    Prepared the required routing and network settings to allow internal clients to communicate with external network destinations.
+                  </p>
+                </div>
+              </li>
+              <li class="step-item">
+                <span class="step-badge">8</span>
+                <div class="step-content">
+                  <h4>Step 8: Network Connectivity Verification</h4>
+                  <p>
+                    Performed connectivity tests between network devices. The verification process includes:
+                  </p>
+                  <ul class="case-list" style="margin-top: 0.45rem;">
+                    <li>Checking automatic IP address allocation.</li>
+                    <li>Testing communication between local network devices.</li>
+                    <li>Testing communication with the default gateway.</li>
+                    <li>Testing access to the internal server.</li>
+                    <li>Testing DNS name resolution.</li>
+                    <li>Testing external network connectivity.</li>
+                  </ul>
+                </div>
+              </li>
+              <li class="step-item">
+                <span class="step-badge">9</span>
+                <div class="step-content">
+                  <h4>Step 9: Network Troubleshooting Practice</h4>
+                  <p>
+                    Intentionally modified selected network configurations to introduce connectivity problems.
+                  </p>
+                  <p style="margin-top: 0.45rem;">
+                    Performed diagnostic checks to identify the source of each problem, applied corrective configurations, and repeated connectivity tests to verify the results.
+                  </p>
+                </div>
+              </li>
+            </ol>
+          </article>
+
+          <!-- 6. Network Troubleshooting Scenarios -->
+          <article id="section-6" class="case-section">
+            <div class="case-section-header">
+              <span class="case-section-num">06</span>
+              <h2 class="case-section-title">Network Troubleshooting Scenarios</h2>
+            </div>
+            <p style="margin-bottom: 1rem;">
+              The troubleshooting session focuses on five common network problems that can occur in a small office environment.
+            </p>
+            <div style="display: grid; gap: 1rem;">
+              <div class="equipment-item">
+                <h3 class="equipment-item-title">Scenario A — DHCP Failure</h3>
+                <p class="equipment-item-desc" style="margin-bottom: 0.45rem;">
+                  <strong>Symptom:</strong> A workstation does not receive the expected IP configuration automatically.
+                </p>
+                <p class="equipment-item-desc" style="margin-bottom: 0.25rem;">
+                  <strong>Possible Causes:</strong>
+                </p>
+                <ul class="case-list" style="font-size: 0.8875rem; margin-bottom: 0.5rem;">
+                  <li>DHCP service is unavailable.</li>
+                  <li>DHCP configuration is incorrect.</li>
+                  <li>The client is connected to the wrong network segment.</li>
+                  <li>The available DHCP address pool is exhausted.</li>
+                </ul>
+                <p class="equipment-item-desc">
+                  <strong>Troubleshooting Focus:</strong> Inspect the client's IP configuration, verify DHCP service settings, and check network connectivity between the client and DHCP service.
+                </p>
+              </div>
+
+              <div class="equipment-item">
+                <h3 class="equipment-item-title">Scenario B — Incorrect Default Gateway</h3>
+                <p class="equipment-item-desc" style="margin-bottom: 0.45rem;">
+                  <strong>Symptom:</strong> A workstation can communicate with devices on its local network but cannot reach destinations outside its subnet.
+                </p>
+                <p class="equipment-item-desc" style="margin-bottom: 0.25rem;">
+                  <strong>Possible Causes:</strong>
+                </p>
+                <ul class="case-list" style="font-size: 0.8875rem; margin-bottom: 0.5rem;">
+                  <li>Incorrect default gateway address.</li>
+                  <li>Gateway interface is not configured correctly.</li>
+                  <li>Router interface is unavailable.</li>
+                </ul>
+                <p class="equipment-item-desc">
+                  <strong>Troubleshooting Focus:</strong> Check the client's default gateway using <code>ipconfig</code> and test communication with the gateway using <code>ping</code>.
+                </p>
+              </div>
+
+              <div class="equipment-item">
+                <h3 class="equipment-item-title">Scenario C — DNS Resolution Failure</h3>
+                <p class="equipment-item-desc" style="margin-bottom: 0.45rem;">
+                  <strong>Symptom:</strong> A client can reach a server using its IP address but cannot access it using its hostname.
+                </p>
+                <p class="equipment-item-desc" style="margin-bottom: 0.25rem;">
+                  <strong>Possible Causes:</strong>
+                </p>
+                <ul class="case-list" style="font-size: 0.8875rem; margin-bottom: 0.5rem;">
+                  <li>Incorrect DNS server configuration.</li>
+                  <li>Missing or incorrect DNS record.</li>
+                  <li>DNS service is unavailable.</li>
+                </ul>
+                <p class="equipment-item-desc">
+                  <strong>Troubleshooting Focus:</strong> Check the configured DNS server and use <code>nslookup</code> to examine hostname resolution.
+                </p>
+              </div>
+
+              <div class="equipment-item">
+                <h3 class="equipment-item-title">Scenario D — Duplicate IP Address</h3>
+                <p class="equipment-item-desc" style="margin-bottom: 0.45rem;">
+                  <strong>Symptom:</strong> A device experiences intermittent network communication or an IP address conflict.
+                </p>
+                <p class="equipment-item-desc" style="margin-bottom: 0.25rem;">
+                  <strong>Possible Causes:</strong>
+                </p>
+                <ul class="case-list" style="font-size: 0.8875rem; margin-bottom: 0.5rem;">
+                  <li>Two devices are configured with the same static IP address.</li>
+                  <li>A static IP address overlaps with the DHCP address pool.</li>
+                  <li>The addressing plan is not properly maintained.</li>
+                </ul>
+                <p class="equipment-item-desc">
+                  <strong>Troubleshooting Focus:</strong> Compare the device's IP configuration against the addressing table and identify conflicting assignments.
+                </p>
+              </div>
+
+              <div class="equipment-item">
+                <h3 class="equipment-item-title">Scenario E — Physical or Logical Connection Failure</h3>
+                <p class="equipment-item-desc" style="margin-bottom: 0.45rem;">
+                  <strong>Symptom:</strong> A workstation cannot communicate with other devices on the network.
+                </p>
+                <p class="equipment-item-desc" style="margin-bottom: 0.25rem;">
+                  <strong>Possible Causes:</strong>
+                </p>
+                <ul class="case-list" style="font-size: 0.8875rem; margin-bottom: 0.5rem;">
+                  <li>Ethernet cable is disconnected or incorrectly connected.</li>
+                  <li>Switch port is unavailable.</li>
+                  <li>Network interface is disabled.</li>
+                  <li>Incorrect network configuration.</li>
+                </ul>
+                <p class="equipment-item-desc">
+                  <strong>Troubleshooting Focus:</strong> Inspect the connection status, verify device interfaces, and examine the relevant switch and endpoint configuration.
+                </p>
+              </div>
+            </div>
+            <div class="verification-notice" style="margin-top: 1.15rem;" role="note">
+              <em>Note: These scenarios describe the intended troubleshooting exercises. Only scenarios that were actually introduced, diagnosed, and corrected should be marked as completed practical exercises.</em>
+            </div>
+          </article>
+
+          <!-- 7. Troubleshooting Process -->
+          <article id="section-7" class="case-section">
+            <div class="case-section-header">
+              <span class="case-section-num">07</span>
+              <h2 class="case-section-title">Troubleshooting Process</h2>
+            </div>
+            <p style="margin-bottom: 0.9rem;">
+              The following table summarizes the diagnostic approach used for the network troubleshooting exercises.
+            </p>
+            <div class="diag-table-wrap">
+              <table class="diag-table">
+                <thead>
+                  <tr>
+                    <th scope="col">Network Problem</th>
+                    <th scope="col">Diagnostic Check</th>
+                    <th scope="col">Possible Corrective Action</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>DHCP failure</strong></td>
+                    <td>Check client IP configuration and DHCP service settings.</td>
+                    <td>Correct DHCP configuration and verify the available address pool.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Incorrect gateway</strong></td>
+                    <td>Check the default gateway using <code>ipconfig</code> and test it with <code>ping</code>.</td>
+                    <td>Configure the correct gateway address or restore router interface connectivity.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>DNS failure</strong></td>
+                    <td>Test the server using its IP address and inspect hostname resolution using <code>nslookup</code>.</td>
+                    <td>Correct the DNS server address or the relevant DNS record.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Duplicate IP</strong></td>
+                    <td>Compare device addresses against the IP addressing table.</td>
+                    <td>Assign a unique IP address and review DHCP allocation ranges.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Connection failure</strong></td>
+                    <td>Inspect link status, interface configuration, and physical or simulated connections.</td>
+                    <td>Restore the connection or correct the affected interface configuration.</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <p style="margin-top: 1.35rem; margin-bottom: 0.65rem;">
+              The troubleshooting process follows a structured sequence:
+            </p>
+            <ol style="list-style: decimal; padding-left: 1.4rem; display: grid; gap: 0.35rem; font-size: 0.95rem; line-height: 1.6; color: var(--color-slate-700);">
+              <li>Check physical or simulated link connectivity.</li>
+              <li>Inspect the client's IP configuration.</li>
+              <li>Test communication with the local gateway.</li>
+              <li>Test communication with the intended destination.</li>
+              <li>Check DNS resolution when hostname access fails.</li>
+              <li>Apply the appropriate correction.</li>
+              <li>Repeat connectivity tests to verify the result.</li>
+            </ol>
+          </article>
+
+          <!-- 8. Testing & Results -->
+          <article id="section-8" class="case-section">
+            <div class="case-section-header">
+              <span class="case-section-num">08</span>
+              <h2 class="case-section-title">Testing &amp; Results</h2>
+            </div>
+            <p>
+              This section records the actual results of the network simulation and troubleshooting exercises.
+            </p>
+            <p style="margin-bottom: 0.85rem;">
+              The following verification points should be documented:
+            </p>
+            <ul class="case-list">
+              <li><strong>DHCP Verification:</strong> Confirm that client devices receive the expected IP configuration automatically.</li>
+              <li><strong>Local Network Connectivity:</strong> Verify communication between devices within the office LAN.</li>
+              <li><strong>Gateway Connectivity:</strong> Test whether clients can reach the default gateway.</li>
+              <li><strong>Internal Server Access:</strong> Verify communication with the internal server.</li>
+              <li><strong>DNS Verification:</strong> Confirm that the configured hostname resolves to the correct server IP address.</li>
+              <li><strong>Network Printer Connectivity:</strong> Verify that employee devices can reach the simulated network printer.</li>
+              <li><strong>Wireless Connectivity:</strong> Confirm that employee and guest wireless clients can connect according to the configured network settings.</li>
+              <li><strong>External Network Connectivity:</strong> Test whether internal clients can reach the simulated external network.</li>
+              <li><strong>Troubleshooting Verification:</strong> Record the symptoms, diagnostic findings, corrective actions, and test results for each completed fault scenario.</li>
+            </ul>
+            <div class="verification-notice" style="margin-top: 1.15rem;" role="note">
+              <em>Note: Actual results, IP addresses, command outputs, and successful test outcomes should be added based on the saved Cisco Packet Tracer simulation and practice evidence.</em>
+            </div>
+          </article>
+
+          <!-- 9. Documentation Gallery -->
+          <article id="section-9" class="case-section">
+            <div class="case-section-header">
+              <span class="case-section-num">09</span>
+              <h2 class="case-section-title">Documentation Gallery</h2>
+            </div>
+            <p style="margin-bottom: 1rem;">
+              The following documentation can be added to demonstrate the network configuration and troubleshooting activities.
+            </p>
+            <div class="gallery-grid">
+              <figure class="gallery-card" data-lightbox-item data-title="Figure 1 — Small Office Star Topology" data-caption="Screenshot showing the complete simulated office network, including the gateway router, central switch, workstations, access points, printer, and internal server.">
+                <div class="gallery-preview-box">
+                  <i data-lucide="network" aria-hidden="true"></i>
+                  <span class="gallery-preview-tag">[Placeholder: assets/images/networking/small-office-star-topology.png]</span>
+                </div>
+                <figcaption class="gallery-caption-box">
+                  <span class="gallery-caption-title">Figure 1 — Small Office Star Topology</span>
+                  <span class="gallery-caption-text">Screenshot showing the complete simulated office network, including the gateway router, central switch, workstations, access points, printer, and internal server.</span>
+                </figcaption>
+              </figure>
+
+              <figure class="gallery-card" data-lightbox-item data-title="Figure 2 — IP Addressing and DHCP Configuration" data-caption="Screenshot showing the DHCP configuration and an example of a client receiving its IP address automatically.">
+                <div class="gallery-preview-box">
+                  <i data-lucide="sliders" aria-hidden="true"></i>
+                  <span class="gallery-preview-tag">[Placeholder: assets/images/networking/dhcp-ip-configuration.png]</span>
+                </div>
+                <figcaption class="gallery-caption-box">
+                  <span class="gallery-caption-title">Figure 2 — IP Addressing and DHCP Configuration</span>
+                  <span class="gallery-caption-text">Screenshot showing the DHCP configuration and an example of a client receiving its IP address automatically.</span>
+                </figcaption>
+              </figure>
+
+              <figure class="gallery-card" data-lightbox-item data-title="Figure 3 — Wireless Network Configuration" data-caption="Screenshot showing the employee and guest wireless access point configuration.">
+                <div class="gallery-preview-box">
+                  <i data-lucide="wifi" aria-hidden="true"></i>
+                  <span class="gallery-preview-tag">[Placeholder: assets/images/networking/wireless-network-configuration.png]</span>
+                </div>
+                <figcaption class="gallery-caption-box">
+                  <span class="gallery-caption-title">Figure 3 — Wireless Network Configuration</span>
+                  <span class="gallery-caption-text">Screenshot showing the employee and guest wireless access point configuration.</span>
+                </figcaption>
+              </figure>
+
+              <figure class="gallery-card" data-lightbox-item data-title="Figure 4 — Internal Server and DNS Configuration" data-caption="Screenshot showing the internal server configuration and DNS records.">
+                <div class="gallery-preview-box">
+                  <i data-lucide="globe" aria-hidden="true"></i>
+                  <span class="gallery-preview-tag">[Placeholder: assets/images/networking/server-dns-configuration.png]</span>
+                </div>
+                <figcaption class="gallery-caption-box">
+                  <span class="gallery-caption-title">Figure 4 — Internal Server and DNS Configuration</span>
+                  <span class="gallery-caption-text">Screenshot showing the internal server configuration and DNS records.</span>
+                </figcaption>
+              </figure>
+
+              <figure class="gallery-card" data-lightbox-item data-title="Figure 5 — Connectivity Verification" data-caption="Screenshot showing command-line connectivity tests such as ipconfig, ping, or nslookup.">
+                <div class="gallery-preview-box">
+                  <i data-lucide="terminal" aria-hidden="true"></i>
+                  <span class="gallery-preview-tag">[Placeholder: assets/images/networking/network-connectivity-test.png]</span>
+                </div>
+                <figcaption class="gallery-caption-box">
+                  <span class="gallery-caption-title">Figure 5 — Connectivity Verification</span>
+                  <span class="gallery-caption-text">Screenshot showing command-line connectivity tests such as ipconfig, ping, or nslookup.</span>
+                </figcaption>
+              </figure>
+
+              <figure class="gallery-card" data-lightbox-item data-title="Figure 6 — Network Troubleshooting Practice" data-caption="Screenshot showing an intentionally introduced network fault and the corresponding diagnostic or corrective configuration.">
+                <div class="gallery-preview-box">
+                  <i data-lucide="wrench" aria-hidden="true"></i>
+                  <span class="gallery-preview-tag">[Placeholder: assets/images/networking/network-troubleshooting.png]</span>
+                </div>
+                <figcaption class="gallery-caption-box">
+                  <span class="gallery-caption-title">Figure 6 — Network Troubleshooting Practice</span>
+                  <span class="gallery-caption-text">Screenshot showing an intentionally introduced network fault and the corresponding diagnostic or corrective configuration.</span>
+                </figcaption>
+              </figure>
+            </div>
+            <div class="verification-notice" style="margin-top: 1.25rem;" role="note">
+              <em>Note: These are suggested filenames. Only use actual screenshots captured from your own practice.</em>
+            </div>
+          </article>
+
+          <!-- 10. Lessons Learned -->
+          <article id="section-10" class="case-section">
+            <div class="case-section-header">
+              <span class="case-section-num">10</span>
+              <h2 class="case-section-title">Lessons Learned</h2>
+            </div>
+            <ul class="case-list">
+              <li><strong>Network Design Requires Planning:</strong> A structured topology and IP addressing plan help organize network devices and simplify future troubleshooting.</li>
+              <li><strong>DHCP Reduces Manual Configuration:</strong> Automatic IP address allocation makes it easier to manage multiple workstations in an office environment.</li>
+              <li><strong>DNS Makes Network Services Easier to Access:</strong> Domain name resolution allows users to access internal services using readable names instead of numeric IP addresses.</li>
+              <li><strong>The Default Gateway Is Essential:</strong> Incorrect gateway configuration can prevent clients from reaching destinations outside their local subnet.</li>
+              <li><strong>Troubleshooting Should Be Systematic:</strong> Checking link connectivity, IP configuration, gateway reachability, and DNS resolution helps narrow down the source of network problems.</li>
+              <li><strong>Documentation Supports Maintenance:</strong> Recording network configurations, IP assignments, and troubleshooting results makes future network maintenance easier.</li>
+              <li><strong>Simulation Provides a Safe Learning Environment:</strong> Cisco Packet Tracer allows network configurations and common connectivity faults to be practiced without modifying a live office network.</li>
+            </ul>
+          </article>
+
+          <!-- Related Learning -->
+          <article id="related-learning" class="case-section">
+            <div class="case-section-header">
+              <h2 class="case-section-title">Related Learning</h2>
+            </div>
+            <p style="margin-bottom: 0.85rem;">
+              This exercise provides a foundation for further networking practice, including:
+            </p>
+            <ul class="case-list">
+              <li>VLAN configuration and network segmentation.</li>
+              <li>Inter-VLAN routing.</li>
+              <li>Access control lists (ACL).</li>
+              <li>Router and switch configuration.</li>
+              <li>DHCP and DNS service management.</li>
+              <li>Network printer configuration.</li>
+              <li>Multi-floor office network design.</li>
+            </ul>
+          </article>
+
+          <!-- Previous / Next Case Study Navigation -->
+          <nav class="project-pager" aria-label="Case study navigation">
+            <a href="printer-troubleshooting.html" class="pager-link">
+  <span class="pager-direction">
+    <i data-lucide="arrow-left" aria-hidden="true"></i>
+    <span>Previous Case Study</span>
+  </span>
+  <span class="pager-title">Windows Printer Configuration &amp; Troubleshooting Lab</span>
+</a>
+
+            <a href="remote-support.html" class="pager-link pager-link--next">
+              <span class="pager-direction">
+                <span>Next Case Study</span>
+                <i data-lucide="arrow-right" aria-hidden="true"></i>
+              </span>
+              <span class="pager-title">Remote Support Workflow</span>
+            </a>
+          </nav>
+        </div>
+
+        <!-- Sticky Sidebar Table of Contents -->
+        <aside class="case-study-sidebar" aria-label="Case study sections">
+          <div class="toc-card">
+            <h2 class="toc-title">Page Contents</h2>
+            <ol class="toc-list">
+              <li><a href="#section-1" class="toc-link"><span class="toc-num">01</span><span>Project Overview</span></a></li>
+              <li><a href="#section-2" class="toc-link"><span class="toc-num">02</span><span>Project Objectives</span></a></li>
+              <li><a href="#section-3" class="toc-link"><span class="toc-num">03</span><span>Tools &amp; Equipment</span></a></li>
+              <li><a href="#section-4" class="toc-link"><span class="toc-num">04</span><span>Technical Background</span></a></li>
+              <li><a href="#section-5" class="toc-link"><span class="toc-num">05</span><span>Implementation Steps</span></a></li>
+              <li><a href="#section-6" class="toc-link"><span class="toc-num">06</span><span>Network Troubleshooting Scenarios</span></a></li>
+              <li><a href="#section-7" class="toc-link"><span class="toc-num">07</span><span>Troubleshooting Process</span></a></li>
+              <li><a href="#section-8" class="toc-link"><span class="toc-num">08</span><span>Testing &amp; Results</span></a></li>
+              <li><a href="#section-9" class="toc-link"><span class="toc-num">09</span><span>Documentation Gallery</span></a></li>
+              <li><a href="#section-10" class="toc-link"><span class="toc-num">10</span><span>Lessons Learned</span></a></li>
+            </ol>
+            <div style="margin-top: 0.75rem; padding-top: 0.75rem; border-top: 1px solid var(--color-slate-100);">
+              <a href="#related-learning" class="toc-link">
+                <i data-lucide="compass" style="width: 15px; height: 15px; color: var(--color-blue-600); flex-shrink: 0;" aria-hidden="true"></i>
+                <span>Related Learning</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="sidebar-doc-card">
+            <h2 class="toc-title">Related Document</h2>
+            <p style="font-size: 0.85rem; color: var(--color-slate-600); margin-bottom: 0.85rem;">
+              Network topology documentation entry (<code>small-office-network-topology.pdf</code>) referenced for this simulation.
+            </p>
+            <a href="../pages/documentation.html" class="btn btn--outline-dark btn--sm" style="width: 100%;">
+              <i data-lucide="file-text" aria-hidden="true"></i>
+              <span>Open Documentation Page</span>
+            </a>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <!-- ====================================================================
+       FOOTER
+       ==================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-brand">Rizwanda — IT Support &amp; Technical Support Portfolio</p>
+          <p class="footer-text">
+            A personal technical portfolio showcasing IT knowledge, practical exercises, troubleshooting case studies, and technical documentation.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Navigation</h3>
+          <ul class="footer-links">
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="../pages/about.html">About Me</a></li>
+            <li><a href="../pages/projects.html">Projects</a></li>
+            <li><a href="../pages/skills.html">Technical Skills</a></li>
+            <li><a href="../pages/documentation.html">Documentation</a></li>
+            <li><a href="../pages/contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Featured Case Studies</h3>
+          <ul class="footer-links">
+            <li><a href="pc-hardware.html">PC Hardware &amp; Maintenance</a></li>
+            <li><a href="windows-installation.html">Windows Installation &amp; Configuration</a></li>
+            <li><a href="printer-troubleshooting.html">Printer Troubleshooting</a></li>
+            <li><a href="network-configuration.html">Network Configuration</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 Rizwanda. All rights reserved.</span>
+        <span>Built with HTML5, CSS3, and Vanilla JavaScript.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- External Icon Library & Modular JavaScript -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="../js/navigation.js"></script>
+  <script src="../js/lightbox.js"></script>
+  <script src="../js/main.js"></script>
+</body>
+</html>

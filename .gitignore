@@ -1,0 +1,15 @@
+# Sampah sistem operasi Windows & macOS
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+
+# Pengaturan editor lokal
+.vscode/
+.idea/
+
+# File backup / sementara
+*.bak
+*.tmp
+*.log
+*.zip

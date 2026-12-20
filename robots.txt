@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Update the Sitemap URL below to match your live GitHub Pages URL before deploying
+Sitemap: https://rizwandamn.github.io/it-support-portfolio/sitemap.xml

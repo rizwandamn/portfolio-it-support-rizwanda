@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Rizwanda — IT Support &amp; Technical Support Portfolio showcasing foundational knowledge and practical exercises in computer hardware, operating systems, software installation, printer troubleshooting, Cisco Packet Tracer networking, and technical documentation.">
+  <meta name="author" content="Rizwanda">
+  <title>Rizwanda | IT Support &amp; Technical Support Portfolio</title>
+
+  <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- ====================================================================
+       SITE HEADER & NAVIGATION
+       ==================================================================== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo" aria-label="Rizwanda — IT Support & Technical Support Portfolio Home">
+        <span class="brand-icon" aria-hidden="true">
+          <i data-lucide="server"></i>
+        </span>
+        <span>
+          Rizwanda
+          <span class="brand-subtitle">IT Support &amp; Technical Support Portfolio</span>
+        </span>
+      </a>
+
+      <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle navigation menu">
+        <i data-lucide="menu"></i>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link active" aria-current="page">Home</a></li>
+          <li><a href="pages/about.html" class="nav-link">About</a></li>
+          <li><a href="pages/projects.html" class="nav-link">Projects</a></li>
+          <li><a href="pages/skills.html" class="nav-link">Skills</a></li>
+          <li><a href="pages/documentation.html" class="nav-link">Documentation</a></li>
+          <li><a href="pages/contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- ====================================================================
+         1. HERO SECTION
+         ==================================================================== -->
+    <section class="hero-section" aria-labelledby="hero-heading" style="background-color: var(--color-navy-900); color: var(--color-white); padding-block: 4.5rem;">
+      <div class="container" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr)); gap: 2.5rem; align-items: center;">
+        <div>
+          <span style="display: inline-flex; align-items: center; gap: 0.45rem; background-color: rgba(37, 99, 235, 0.22); border: 1px solid rgba(147, 197, 253, 0.35); color: #bfdbfe; font-size: 0.8rem; font-weight: 600; padding: 0.35rem 0.75rem; border-radius: 999px; margin-bottom: 1rem;">
+            <i data-lucide="shield-check" style="width: 15px; height: 15px;" aria-hidden="true"></i>
+            <span>Entry-Level IT Support Professional</span>
+          </span>
+          <h1 id="hero-heading" style="font-family: var(--font-heading); font-size: clamp(1.85rem, 3.6vw, 2.65rem); font-weight: 700; line-height: 1.2; margin-bottom: 1rem;">
+            Supporting IT Systems Through Troubleshooting, Maintenance &amp; Technical Problem-Solving
+          </h1>
+          <p style="color: #cbd5e1; font-size: 1.02rem; line-height: 1.65; margin-bottom: 1.75rem; max-width: 60ch;">
+            D3 Informatics Engineering graduate (GPA 3.66) with foundational knowledge and practical learning experience in computer hardware, operating systems, software installation, printer troubleshooting, and computer networking. Interested in supporting IT operations through systematic troubleshooting, technical problem-solving, and clear documentation.
+          </p>
+          <div style="display: flex; flex-wrap: wrap; gap: 0.85rem;">
+            <a href="pages/projects.html" class="btn btn--primary">
+              <i data-lucide="folder-kanban" aria-hidden="true"></i>
+              <span>Explore Projects</span>
+            </a>
+            <a href="pages/documentation.html" class="btn btn--outline" style="color: var(--color-white); border-color: rgba(255, 255, 255, 0.35);">
+              <i data-lucide="file-text" aria-hidden="true"></i>
+              <span>View Documentation</span>
+            </a>
+          </div>
+        </div>
+
+        <aside aria-label="Core Readiness Snapshot" style="background-color: rgba(255, 255, 255, 0.06); border: 1px solid rgba(255, 255, 255, 0.14); border-radius: var(--radius-md); padding: 1.5rem;">
+          <h2 style="font-family: var(--font-heading); font-size: 1rem; font-weight: 700; color: var(--color-white); padding-bottom: 0.75rem; margin-bottom: 1rem; border-bottom: 1px solid rgba(255, 255, 255, 0.12);">
+            Core Readiness Snapshot
+          </h2>
+          <ul style="display: flex; flex-direction: column; gap: 0.7rem; font-size: 0.875rem; line-height: 1.5; color: #e2e8f0;">
+            <li style="display: flex; align-items: flex-start; gap: 0.6rem;">
+              <i data-lucide="graduation-cap" style="width: 18px; height: 18px; color: #60a5fa; flex-shrink: 0; margin-top: 2px;" aria-hidden="true"></i>
+              <span><strong>Education:</strong> D3 Informatics Engineering (GPA 3.66)</span>
+            </li>
+            <li style="display: flex; align-items: flex-start; gap: 0.6rem;">
+              <i data-lucide="cpu" style="width: 18px; height: 18px; color: #60a5fa; flex-shrink: 0; margin-top: 2px;" aria-hidden="true"></i>
+              <span><strong>Hardware Support:</strong> Desktop PC and notebook components, inspection, and basic maintenance.</span>
+            </li>
+            <li style="display: flex; align-items: flex-start; gap: 0.6rem;">
+              <i data-lucide="monitor" style="width: 18px; height: 18px; color: #60a5fa; flex-shrink: 0; margin-top: 2px;" aria-hidden="true"></i>
+              <span><strong>Operating Systems:</strong> Windows installation, configuration, driver management, and basic Linux knowledge.</span>
+            </li>
+            <li style="display: flex; align-items: flex-start; gap: 0.6rem;">
+              <i data-lucide="printer" style="width: 18px; height: 18px; color: #60a5fa; flex-shrink: 0; margin-top: 2px;" aria-hidden="true"></i>
+              <span><strong>Technical Support:</strong> Basic printer troubleshooting, software installation, and peripheral configuration.</span>
+            </li>
+            <li style="display: flex; align-items: flex-start; gap: 0.6rem;">
+              <i data-lucide="network" style="width: 18px; height: 18px; color: #60a5fa; flex-shrink: 0; margin-top: 2px;" aria-hidden="true"></i>
+              <span><strong>Networking:</strong> LAN, WAN, TCP/IP, DNS, IP addressing, and basic network troubleshooting.</span>
+            </li>
+            <li style="display: flex; align-items: flex-start; gap: 0.6rem;">
+              <i data-lucide="wrench" style="width: 18px; height: 18px; color: #60a5fa; flex-shrink: 0; margin-top: 2px;" aria-hidden="true"></i>
+              <span><strong>Tools &amp; Documentation:</strong> VirtualBox, Cisco Packet Tracer, Microsoft Office, and technical reporting.</span>
+            </li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         2. PROFESSIONAL PROFILE
+         ==================================================================== -->
+    <section class="section" aria-labelledby="intro-heading">
+      <div class="container" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 2rem; align-items: center;">
+        <div>
+          <span style="display: block; font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: var(--color-blue-600); margin-bottom: 0.4rem;">
+            Professional Profile
+          </span>
+          <h2 id="intro-heading" style="font-family: var(--font-heading); font-size: 1.65rem; font-weight: 700; color: var(--color-navy-900); margin-bottom: 1rem;">
+            A Practical Approach to IT Support &amp; Technical Problem-Solving
+          </h2>
+          <p style="color: var(--color-slate-700); margin-bottom: 0.9rem;">
+            IT Support requires a combination of technical knowledge, systematic troubleshooting, and the ability to identify and resolve everyday technology issues.
+          </p>
+          <p style="color: var(--color-slate-700); margin-bottom: 0.9rem;">
+            My learning and practical experience cover computer hardware inspection, operating system installation, software configuration, printer troubleshooting, and basic network connectivity. I approach technical problems by checking symptoms, identifying possible causes, performing appropriate tests, and evaluating the results before determining the next steps.
+          </p>
+          <p style="color: var(--color-slate-700); margin-bottom: 1.35rem;">
+            In addition to my technical background, I have experience handling administrative tasks and working with Microsoft Office applications. This has helped me develop attention to detail, organized data management, and an understanding of the importance of accurate documentation.
+          </p>
+          <a href="pages/about.html" class="btn btn--outline-dark btn--sm">
+            <span>Read Full Background</span>
+            <i data-lucide="arrow-right" aria-hidden="true"></i>
+          </a>
+        </div>
+
+        <div style="background-color: var(--color-slate-50); border: 1px solid var(--color-slate-200); border-radius: var(--radius-md); padding: 1.75rem 1.5rem; text-align: center;">
+          <img
+            src="assets/images/profile/profile-photo.jpg"
+            alt="Rizwanda — IT Support &amp; Technical Support Portfolio"
+            width="140"
+            height="140"
+            style="width: 140px; height: 140px; margin: 0 auto 1rem; border-radius: 50%; object-fit: cover; object-position: center top; border: 3px solid var(--color-blue-600); box-shadow: 0 6px 16px rgba(15, 35, 66, 0.14); display: block;"
+          >
+          <p style="font-family: var(--font-heading); font-size: 1.1rem; font-weight: 700; color: var(--color-navy-900); margin-bottom: 0.25rem;">
+            Rizwanda
+          </p>
+          <p style="font-size: 0.85rem; color: var(--color-slate-600); margin-bottom: 0.6rem;">
+            D3 Informatics Engineering &bull; GPA 3.66
+          </p>
+          <span style="display: inline-block; font-size: 0.78rem; font-weight: 600; color: var(--color-blue-600); background-color: var(--color-blue-50); padding: 0.25rem 0.75rem; border-radius: 999px;">
+            Pontianak, West Kalimantan
+          </span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         3. TECHNICAL COMPETENCIES
+         ==================================================================== -->
+    <section class="section" aria-labelledby="skills-heading" style="background-color: var(--color-slate-50); border-top: 1px solid var(--color-slate-200); border-bottom: 1px solid var(--color-slate-200);">
+      <div class="container">
+        <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 1rem; margin-bottom: 2rem;">
+          <div>
+            <span style="display: block; font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: var(--color-blue-600); margin-bottom: 0.35rem;">
+              Technical Competencies
+            </span>
+            <h2 id="skills-heading" style="font-family: var(--font-heading); font-size: 1.65rem; font-weight: 700; color: var(--color-navy-900);">
+              Core IT Support Skill Areas
+            </h2>
+          </div>
+          <a href="pages/skills.html" class="btn btn--outline-dark btn--sm">
+            <span>View Full Skill Matrix</span>
+            <i data-lucide="arrow-right" aria-hidden="true"></i>
+          </a>
+        </div>
+
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 1.25rem;">
+          <article style="background-color: var(--color-white); border: 1px solid var(--color-slate-200); border-radius: var(--radius-md); padding: 1.35rem; box-shadow: var(--shadow-sm);">
+            <h3 style="font-family: var(--font-heading); font-size: 1.02rem; font-weight: 700; color: var(--color-navy-900); margin-bottom: 0.45rem;">
+              PC &amp; Notebook Hardware
+            </h3>
+            <p style="font-size: 0.8875rem; color: var(--color-slate-600);">
+              Understanding of computer components, hardware identification, RAM and storage inspection, basic maintenance, and hardware troubleshooting procedures.
+            </p>
+          </article>
+
+          <article style="background-color: var(--color-white); border: 1px solid var(--color-slate-200); border-radius: var(--radius-md); padding: 1.35rem; box-shadow: var(--shadow-sm);">
+            <h3 style="font-family: var(--font-heading); font-size: 1.02rem; font-weight: 700; color: var(--color-navy-900); margin-bottom: 0.45rem;">
+              Operating Systems &amp; Software
+            </h3>
+            <p style="font-size: 0.8875rem; color: var(--color-slate-600);">
+              Windows installation and configuration, partition management, driver installation, software setup, basic Linux knowledge, and virtualization using Oracle VirtualBox.
+            </p>
+          </article>
+
+          <article style="background-color: var(--color-white); border: 1px solid var(--color-slate-200); border-radius: var(--radius-md); padding: 1.35rem; box-shadow: var(--shadow-sm);">
+            <h3 style="font-family: var(--font-heading); font-size: 1.02rem; font-weight: 700; color: var(--color-navy-900); margin-bottom: 0.45rem;">
+              Printer &amp; Peripheral Support
+            </h3>
+            <p style="font-size: 0.8875rem; color: var(--color-slate-600);">
+              Basic printer troubleshooting, print queue management, Windows Print Spooler, connection checks, driver verification, and common printing issues.
+            </p>
+          </article>
+
+          <article style="background-color: var(--color-white); border: 1px solid var(--color-slate-200); border-radius: var(--radius-md); padding: 1.35rem; box-shadow: var(--shadow-sm);">
+            <h3 style="font-family: var(--font-heading); font-size: 1.02rem; font-weight: 700; color: var(--color-navy-900); margin-bottom: 0.45rem;">
+              Computer Networking
+            </h3>
+            <p style="font-size: 0.8875rem; color: var(--color-slate-600);">
+              Fundamentals of LAN, WAN, TCP/IP, IPv4 addressing, subnetting, DHCP, DNS, gateway configuration, and network connectivity troubleshooting.
+            </p>
+          </article>
+
+          <article style="background-color: var(--color-white); border: 1px solid var(--color-slate-200); border-radius: var(--radius-md); padding: 1.35rem; box-shadow: var(--shadow-sm);">
+            <h3 style="font-family: var(--font-heading); font-size: 1.02rem; font-weight: 700; color: var(--color-navy-900); margin-bottom: 0.45rem;">
+              IT Tools &amp; Documentation
+            </h3>
+            <p style="font-size: 0.8875rem; color: var(--color-slate-600);">
+              Microsoft Word, Excel, Device Manager, Windows administrative tools, Cisco Packet Tracer, VirtualBox, and technical documentation.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         4. FEATURED PROJECTS & PRACTICAL EXERCISES
+         ==================================================================== -->
+    <section class="section" aria-labelledby="featured-projects-heading">
+      <div class="container">
+        <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 1rem; margin-bottom: 2rem;">
+          <div style="flex: 1 1 320px;">
+            <span style="display: block; font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: var(--color-blue-600); margin-bottom: 0.35rem;">
+              Featured Projects &amp; Practical Exercises
+            </span>
+            <h2 id="featured-projects-heading" style="font-family: var(--font-heading); font-size: 1.65rem; font-weight: 700; color: var(--color-navy-900); margin-bottom: 0.5rem;">
+              Technical Practice &amp; Troubleshooting Case Studies
+            </h2>
+            <p style="font-size: 0.95rem; color: var(--color-slate-600); max-width: 65ch;">
+              A collection of practical exercises, technical simulations, and troubleshooting documentation developed to strengthen my IT Support knowledge and problem-solving skills.
+            </p>
+          </div>
+          <a href="pages/projects.html" class="btn btn--primary btn--sm">
+            <span>View All Project Categories</span>
+            <i data-lucide="arrow-right" aria-hidden="true"></i>
+          </a>
+        </div>
+
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 1.25rem;">
+          <!-- Featured 1 -->
+          <article class="project-card" style="background-color: var(--color-white); border: 1px solid var(--color-slate-200); border-radius: var(--radius-md); padding: 1.4rem; box-shadow: var(--shadow-sm); display: flex; flex-direction: column; justify-content: space-between; gap: 1rem;">
+            <div>
+              <span style="display: inline-block; font-family: var(--font-mono); font-size: 0.75rem; font-weight: 600; color: var(--color-blue-600); background-color: var(--color-blue-50); padding: 0.2rem 0.55rem; border-radius: var(--radius-sm); margin-bottom: 0.65rem;">
+                01 &mdash; Hardware &amp; Maintenance
+              </span>
+              <h3 style="font-family: var(--font-heading); font-size: 1.05rem; font-weight: 700; color: var(--color-navy-900); margin-bottom: 0.5rem;">
+                PC &amp; Notebook Hardware Inspection
+              </h3>
+              <p style="font-size: 0.8875rem; color: var(--color-slate-600);">
+                Practice involving computer component identification, RAM and storage inspection, internal component handling, basic maintenance, and BIOS/POST verification.
+              </p>
+            </div>
+            <a href="projects/pc-hardware.html" class="btn btn--outline-dark btn--sm" style="align-self: flex-start;">
+              <span>Open Case Study</span>
+              <i data-lucide="arrow-right" aria-hidden="true"></i>
+            </a>
+          </article>
+
+          <!-- Featured 2 -->
+          <article class="project-card" style="background-color: var(--color-white); border: 1px solid var(--color-slate-200); border-radius: var(--radius-md); padding: 1.4rem; box-shadow: var(--shadow-sm); display: flex; flex-direction: column; justify-content: space-between; gap: 1rem;">
+            <div>
+              <span style="display: inline-block; font-family: var(--font-mono); font-size: 0.75rem; font-weight: 600; color: var(--color-blue-600); background-color: var(--color-blue-50); padding: 0.2rem 0.55rem; border-radius: var(--radius-sm); margin-bottom: 0.65rem;">
+                02 &mdash; Operating Systems &amp; Software
+              </span>
+              <h3 style="font-family: var(--font-heading); font-size: 1.05rem; font-weight: 700; color: var(--color-navy-900); margin-bottom: 0.5rem;">
+                Windows Installation &amp; Software Configuration
+              </h3>
+              <p style="font-size: 0.8875rem; color: var(--color-slate-600);">
+                Practical exercises involving Windows installation, disk partitioning, driver installation, software configuration, and operating system virtualization using Oracle VirtualBox.
+              </p>
+            </div>
+            <a href="projects/windows-installation.html" class="btn btn--outline-dark btn--sm" style="align-self: flex-start;">
+              <span>Open Case Study</span>
+              <i data-lucide="arrow-right" aria-hidden="true"></i>
+            </a>
+          </article>
+
+          <!-- Featured 3 -->
+          <article class="project-card" style="background-color: var(--color-white); border: 1px solid var(--color-slate-200); border-radius: var(--radius-md); padding: 1.4rem; box-shadow: var(--shadow-sm); display: flex; flex-direction: column; justify-content: space-between; gap: 1rem;">
+            <div>
+              <span style="display: inline-block; font-family: var(--font-mono); font-size: 0.75rem; font-weight: 600; color: var(--color-blue-600); background-color: var(--color-blue-50); padding: 0.2rem 0.55rem; border-radius: var(--radius-sm); margin-bottom: 0.65rem;">
+                03 &mdash; Printer &amp; Peripherals
+              </span>
+              <h3 style="font-family: var(--font-heading); font-size: 1.05rem; font-weight: 700; color: var(--color-navy-900); margin-bottom: 0.5rem;">
+                Printer Troubleshooting &amp; Configuration
+              </h3>
+              <p style="font-size: 0.8875rem; color: var(--color-slate-600);">
+                Technical exercises covering Windows Print Spooler management, print queue troubleshooting, printer connection checks, driver verification, and common printing issues.
+              </p>
+            </div>
+            <a href="projects/printer-troubleshooting.html" class="btn btn--outline-dark btn--sm" style="align-self: flex-start;">
+              <span>Open Case Study</span>
+              <i data-lucide="arrow-right" aria-hidden="true"></i>
+            </a>
+          </article>
+
+          <!-- Featured 4 -->
+          <article class="project-card" style="background-color: var(--color-white); border: 1px solid var(--color-slate-200); border-radius: var(--radius-md); padding: 1.4rem; box-shadow: var(--shadow-sm); display: flex; flex-direction: column; justify-content: space-between; gap: 1rem;">
+            <div>
+              <span style="display: inline-block; font-family: var(--font-mono); font-size: 0.75rem; font-weight: 600; color: var(--color-blue-600); background-color: var(--color-blue-50); padding: 0.2rem 0.55rem; border-radius: var(--radius-sm); margin-bottom: 0.65rem;">
+                04 &mdash; Networking
+              </span>
+              <h3 style="font-family: var(--font-heading); font-size: 1.05rem; font-weight: 700; color: var(--color-navy-900); margin-bottom: 0.5rem;">
+                Network Configuration &amp; Connectivity Troubleshooting
+              </h3>
+              <p style="font-size: 0.8875rem; color: var(--color-slate-600);">
+                Cisco Packet Tracer simulation involving network topology design, IPv4 addressing, subnetting, gateway configuration, network connectivity, and basic troubleshooting.
+              </p>
+            </div>
+            <a href="projects/network-configuration.html" class="btn btn--outline-dark btn--sm" style="align-self: flex-start;">
+              <span>Open Case Study</span>
+              <i data-lucide="arrow-right" aria-hidden="true"></i>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         5. TECHNICAL DOCUMENTATION
+         ==================================================================== -->
+    <section class="section" aria-labelledby="docs-preview-heading" style="background-color: var(--color-slate-50); border-top: 1px solid var(--color-slate-200); border-bottom: 1px solid var(--color-slate-200);">
+      <div class="container">
+        <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 1rem; margin-bottom: 2rem;">
+          <div style="flex: 1 1 320px;">
+            <span style="display: block; font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: var(--color-blue-600); margin-bottom: 0.35rem;">
+              Technical Documentation
+            </span>
+            <h2 id="docs-preview-heading" style="font-family: var(--font-heading); font-size: 1.65rem; font-weight: 700; color: var(--color-navy-900); margin-bottom: 0.5rem;">
+              Technical Reports, Checklists &amp; Learning Documentation
+            </h2>
+            <p style="font-size: 0.95rem; color: var(--color-slate-600); max-width: 65ch;">
+              Documentation created to organize technical procedures, record troubleshooting activities, and demonstrate an understanding of IT Support workflows.
+            </p>
+          </div>
+          <a href="pages/documentation.html" class="btn btn--outline-dark btn--sm">
+            <span>Browse All Documentation</span>
+            <i data-lucide="arrow-right" aria-hidden="true"></i>
+          </a>
+        </div>
+
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: 1rem;">
+          <article style="background-color: var(--color-white); border: 1px solid var(--color-slate-200); border-radius: var(--radius-sm); padding: 1.2rem;">
+            <h3 style="font-family: var(--font-heading); font-size: 0.98rem; font-weight: 700; color: var(--color-navy-900); margin-bottom: 0.35rem;">
+              Troubleshooting Reports
+            </h3>
+            <p style="font-size: 0.85rem; color: var(--color-slate-600);">
+              Technical records covering problem symptoms, troubleshooting procedures, test results, and possible solutions.
+            </p>
+          </article>
+
+          <article style="background-color: var(--color-white); border: 1px solid var(--color-slate-200); border-radius: var(--radius-sm); padding: 1.2rem;">
+            <h3 style="font-family: var(--font-heading); font-size: 0.98rem; font-weight: 700; color: var(--color-navy-900); margin-bottom: 0.35rem;">
+              Maintenance Checklists
+            </h3>
+            <p style="font-size: 0.85rem; color: var(--color-slate-600);">
+              Inspection checklists for computer hardware, workstation maintenance, and basic equipment condition checks.
+            </p>
+          </article>
+
+          <article style="background-color: var(--color-white); border: 1px solid var(--color-slate-200); border-radius: var(--radius-sm); padding: 1.2rem;">
+            <h3 style="font-family: var(--font-heading); font-size: 0.98rem; font-weight: 700; color: var(--color-navy-900); margin-bottom: 0.35rem;">
+              Network Diagrams
+            </h3>
+            <p style="font-size: 0.85rem; color: var(--color-slate-600);">
+              Network topology diagrams, IP addressing plans, and network configuration documentation created using Cisco Packet Tracer.
+            </p>
+          </article>
+
+          <article style="background-color: var(--color-white); border: 1px solid var(--color-slate-200); border-radius: var(--radius-sm); padding: 1.2rem;">
+            <h3 style="font-family: var(--font-heading); font-size: 0.98rem; font-weight: 700; color: var(--color-navy-900); margin-bottom: 0.35rem;">
+              Technical Guides &amp; Procedures
+            </h3>
+            <p style="font-size: 0.85rem; color: var(--color-slate-600);">
+              Step-by-step documentation covering operating system installation, software configuration, troubleshooting procedures, and basic IT maintenance.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         6. EDUCATION & WORK EXPERIENCE
+         ==================================================================== -->
+    <section class="section" aria-labelledby="experience-edu-heading">
+      <div class="container">
+        <span style="display: block; font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: var(--color-blue-600); margin-bottom: 0.35rem;">
+          Credentials &amp; Track Record
+        </span>
+        <h2 id="experience-edu-heading" style="font-family: var(--font-heading); font-size: 1.65rem; font-weight: 700; color: var(--color-navy-900); margin-bottom: 1.75rem;">
+          Education &amp; Work Experience
+        </h2>
+
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 1.5rem;">
+          <article style="background-color: var(--color-white); border: 1px solid var(--color-slate-200); border-radius: var(--radius-md); padding: 1.5rem; box-shadow: var(--shadow-sm);">
+            <span style="font-family: var(--font-mono); font-size: 0.78rem; font-weight: 600; color: var(--color-blue-600);">
+              Work Experience
+            </span>
+            <h3 style="font-family: var(--font-heading); font-size: 1.12rem; font-weight: 700; color: var(--color-navy-900); margin-top: 0.3rem; margin-bottom: 0.25rem;">
+              Administrative Staff
+            </h3>
+            <p style="font-size: 0.875rem; font-weight: 600; color: var(--color-slate-500); margin-bottom: 0.75rem;">
+              PT. Indomarco Prismatama
+            </p>
+            <p style="font-size: 0.9rem; color: var(--color-slate-700); margin-bottom: 0.65rem;">
+              Experience handling daily administrative operations, managing and processing data using Microsoft Excel and Word, and supporting office activities.
+            </p>
+            <p style="font-size: 0.9rem; color: var(--color-slate-700);">
+              Also involved in basic office printer troubleshooting, including print queue management, connection checks, and common ink or paper-feeding issues.
+            </p>
+          </article>
+
+          <article style="background-color: var(--color-white); border: 1px solid var(--color-slate-200); border-radius: var(--radius-md); padding: 1.5rem; box-shadow: var(--shadow-sm);">
+            <span style="font-family: var(--font-mono); font-size: 0.78rem; font-weight: 600; color: var(--color-blue-600);">
+              Education
+            </span>
+            <h3 style="font-family: var(--font-heading); font-size: 1.12rem; font-weight: 700; color: var(--color-navy-900); margin-top: 0.3rem; margin-bottom: 0.25rem;">
+              Diploma III (D3) in Informatics Engineering
+            </h3>
+            <p style="font-size: 0.875rem; font-weight: 600; color: var(--color-slate-500); margin-bottom: 0.25rem;">
+              Politeknik Negeri Pontianak
+            </p>
+            <p style="font-size: 0.875rem; font-weight: 700; color: var(--color-navy-900); margin-bottom: 0.75rem;">
+              GPA: 3.66 / 4.00
+            </p>
+            <p style="font-size: 0.9rem; color: var(--color-slate-700);">
+              Academic foundation in computer hardware, operating systems, computer networking, virtualization, and information technology.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         7. LET'S CONNECT (CONTACT CTA)
+         ==================================================================== -->
+    <section class="section" aria-labelledby="home-contact-heading" style="background-color: var(--color-navy-900); color: var(--color-white);">
+      <div class="container" style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1.5rem;">
+        <div style="flex: 1 1 320px;">
+          <span style="display: block; font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: #93c5fd; margin-bottom: 0.35rem;">
+            Let's Connect
+          </span>
+          <h2 id="home-contact-heading" style="font-family: var(--font-heading); font-size: 1.55rem; font-weight: 700; margin-bottom: 0.55rem;">
+            Open to IT Support &amp; Technical Support Opportunities
+          </h2>
+          <p style="color: #cbd5e1; max-width: 60ch; margin-bottom: 0.4rem;">
+            Interested in opportunities related to IT Support, Technical Support, Helpdesk, Desktop Support, and other entry-level IT positions.
+          </p>
+          <p style="color: #cbd5e1; max-width: 60ch;">
+            Available for interviews, technical assessments, and discussions about my practical exercises and technical documentation.
+          </p>
+        </div>
+        <div style="display: flex; flex-wrap: wrap; gap: 0.75rem;">
+          <a href="pages/contact.html" class="btn btn--primary">
+            <i data-lucide="mail" aria-hidden="true"></i>
+            <span>Contact Me</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ====================================================================
+       FOOTER
+       ==================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-brand">Rizwanda — IT Support &amp; Technical Support Portfolio</p>
+          <p class="footer-text">
+            A personal technical portfolio showcasing IT knowledge, practical exercises, troubleshooting case studies, and technical documentation.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Navigation</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="pages/about.html">About Me</a></li>
+            <li><a href="pages/projects.html">Projects</a></li>
+            <li><a href="pages/skills.html">Technical Skills</a></li>
+            <li><a href="pages/documentation.html">Documentation</a></li>
+            <li><a href="pages/contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Featured Case Studies</h3>
+          <ul class="footer-links">
+            <li><a href="projects/pc-hardware.html">PC Hardware &amp; Maintenance</a></li>
+            <li><a href="projects/windows-installation.html">Windows Installation &amp; Configuration</a></li>
+            <li><a href="projects/printer-troubleshooting.html">Printer Troubleshooting</a></li>
+            <li><a href="projects/network-configuration.html">Network Configuration</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 Rizwanda. All rights reserved.</span>
+        <span>Built with HTML5, CSS3, and Vanilla JavaScript.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- External Icon Library & Modular JavaScript -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="js/navigation.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

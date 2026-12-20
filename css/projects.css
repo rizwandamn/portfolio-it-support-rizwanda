@@ -1,0 +1,516 @@
+/* ==========================================================================
+   IT Support & Technical Portfolio — Project Detail & Case Study Styles
+   File: css/projects.css
+   Requires: css/style.css (CSS Custom Properties)
+   ========================================================================== */
+
+/* ==========================================================================
+   1. Project Metadata Strip
+   ========================================================================== */
+.project-meta-strip {
+  background-color: var(--color-slate-50);
+  border-bottom: 1px solid var(--color-slate-200);
+  padding-block: 1.25rem;
+}
+
+.meta-strip-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--space-md);
+}
+
+.meta-strip-item {
+  background-color: var(--color-white);
+  border: 1px solid var(--color-slate-200);
+  border-radius: var(--radius-sm);
+  padding: 0.75rem 1rem;
+}
+
+.meta-strip-label {
+  display: block;
+  font-size: 0.72rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--color-slate-500);
+  margin-bottom: 0.2rem;
+}
+
+.meta-strip-value {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--color-navy-900);
+}
+
+/* ==========================================================================
+   2. Two-Column Case Study Layout & Sticky TOC Sidebar
+   ========================================================================== */
+.case-study-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 290px;
+  gap: var(--space-2xl);
+  align-items: start;
+}
+
+.case-study-main {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xl);
+}
+
+.case-study-sidebar {
+  position: sticky;
+  top: calc(var(--header-height) + 1.5rem);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+}
+
+.toc-card,
+.sidebar-doc-card {
+  background-color: var(--color-white);
+  border: 1px solid var(--color-slate-200);
+  border-radius: var(--radius-md);
+  padding: var(--space-lg);
+  box-shadow: var(--shadow-sm);
+}
+
+.toc-title {
+  font-family: var(--font-heading);
+  font-size: 0.925rem;
+  font-weight: 700;
+  color: var(--color-navy-900);
+  padding-bottom: 0.65rem;
+  margin-bottom: 0.75rem;
+  border-bottom: 1px solid var(--color-slate-200);
+}
+
+.toc-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.toc-link {
+  display: flex;
+  align-items: baseline;
+  gap: 0.5rem;
+  font-size: 0.825rem;
+  color: var(--color-slate-600);
+  padding: 0.25rem 0.4rem;
+  border-radius: var(--radius-sm);
+  transition: color var(--transition-base), background-color var(--transition-base);
+}
+
+.toc-link:hover {
+  color: var(--color-blue-600);
+  background-color: var(--color-blue-50);
+}
+
+.toc-num {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--color-blue-600);
+}
+
+/* ==========================================================================
+   3. Case Study 10-Section Content Blocks
+   ========================================================================== */
+.case-section {
+  background-color: var(--color-white);
+  border: 1px solid var(--color-slate-200);
+  border-radius: var(--radius-md);
+  padding: var(--space-xl);
+  box-shadow: var(--shadow-sm);
+  scroll-margin-top: calc(var(--header-height) + 1.5rem);
+}
+
+.case-section-header {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: var(--space-md);
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid var(--color-slate-100);
+}
+
+.case-section-num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: var(--radius-sm);
+  background-color: var(--color-navy-900);
+  color: var(--color-white);
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.case-section-title {
+  font-family: var(--font-heading);
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--color-navy-900);
+}
+
+.case-section p {
+  color: var(--color-slate-700);
+  font-size: 0.9625rem;
+}
+
+.case-section p + p {
+  margin-top: var(--space-md);
+}
+
+/* Bullet Lists inside Case Study */
+.case-list {
+  list-style: disc;
+  padding-left: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  color: var(--color-slate-700);
+  font-size: 0.95rem;
+}
+
+.case-list li strong {
+  color: var(--color-navy-900);
+}
+
+/* Tools & Equipment Grid */
+.equipment-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-md);
+}
+
+.equipment-item {
+  background-color: var(--color-slate-50);
+  border: 1px solid var(--color-slate-200);
+  border-radius: var(--radius-sm);
+  padding: 0.9rem 1rem;
+}
+
+.equipment-item-title {
+  font-family: var(--font-heading);
+  font-size: 0.925rem;
+  font-weight: 700;
+  color: var(--color-navy-900);
+  margin-bottom: 0.25rem;
+}
+
+.equipment-item-desc {
+  font-size: 0.85rem;
+  color: var(--color-slate-600);
+}
+
+/* Implementation Ordered Steps */
+.step-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.step-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.9rem;
+  background-color: var(--color-slate-50);
+  border: 1px solid var(--color-slate-200);
+  border-radius: var(--radius-sm);
+  padding: 1rem 1.15rem;
+}
+
+.step-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background-color: var(--color-blue-600);
+  color: var(--color-white);
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  font-weight: 700;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.step-content h4 {
+  font-family: var(--font-heading);
+  font-size: 0.975rem;
+  font-weight: 700;
+  color: var(--color-navy-900);
+  margin-bottom: 0.25rem;
+}
+
+.step-content p {
+  font-size: 0.8875rem;
+  color: var(--color-slate-600);
+}
+
+/* Diagnostic & Troubleshooting Table */
+.diag-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  border: 1px solid var(--color-slate-200);
+  border-radius: var(--radius-sm);
+}
+
+.diag-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 0.875rem;
+}
+
+.diag-table th,
+.diag-table td {
+  padding: 0.85rem 1rem;
+  border-bottom: 1px solid var(--color-slate-200);
+  vertical-align: top;
+}
+
+.diag-table th {
+  background-color: var(--color-navy-900);
+  color: var(--color-white);
+  font-family: var(--font-heading);
+  font-size: 0.825rem;
+  font-weight: 600;
+}
+
+.diag-table tr:last-child td {
+  border-bottom: none;
+}
+
+.diag-table tr:nth-child(even) td {
+  background-color: var(--color-slate-50);
+}
+
+/* Verification & Testing Box */
+.verification-notice {
+  background-color: var(--color-amber-50);
+  border: 1px solid var(--color-amber-200);
+  border-left: 4px solid #d97706;
+  border-radius: var(--radius-sm);
+  padding: 1rem 1.15rem;
+  margin-bottom: var(--space-md);
+  font-size: 0.875rem;
+  color: var(--color-amber-800);
+}
+
+.verification-notice strong {
+  display: block;
+  margin-bottom: 0.2rem;
+}
+
+/* ==========================================================================
+   4. Documentation Gallery & Lightbox Triggers
+   ========================================================================== */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-md);
+}
+
+.gallery-card {
+  border: 1px solid var(--color-slate-200);
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  background-color: var(--color-slate-50);
+  display: flex;
+  flex-direction: column;
+}
+
+.gallery-preview-box {
+  min-height: 165px;
+  padding: var(--space-lg);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 0.5rem;
+  background-color: var(--color-slate-100);
+  border-bottom: 1px dashed var(--color-slate-300);
+  color: var(--color-slate-600);
+}
+
+.gallery-preview-box svg {
+  width: 30px;
+  height: 30px;
+  color: var(--color-navy-700);
+}
+
+.gallery-preview-tag {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--color-slate-600);
+  word-break: break-all;
+}
+
+.gallery-caption-box {
+  padding: 0.85rem 1rem;
+  background-color: var(--color-white);
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  flex: 1;
+}
+
+.gallery-caption-title {
+  font-family: var(--font-heading);
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--color-navy-900);
+}
+
+.gallery-caption-text {
+  font-size: 0.825rem;
+  color: var(--color-slate-600);
+}
+
+/* ==========================================================================
+   5. Previous / Next Project Pager & Lightbox Modal Styling
+   ========================================================================== */
+.project-pager {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-md);
+  margin-top: var(--space-lg);
+}
+
+.pager-link {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  padding: 1rem 1.25rem;
+  background-color: var(--color-white);
+  border: 1px solid var(--color-slate-200);
+  border-radius: var(--radius-md);
+  transition: border-color var(--transition-base), background-color var(--transition-base);
+}
+
+.pager-link:hover {
+  border-color: var(--color-blue-600);
+  background-color: var(--color-blue-50);
+}
+
+.pager-link--next {
+  text-align: right;
+  align-items: flex-end;
+}
+
+.pager-direction {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.775rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--color-blue-600);
+}
+
+.pager-title {
+  font-family: var(--font-heading);
+  font-size: 0.975rem;
+  font-weight: 700;
+  color: var(--color-navy-900);
+}
+
+/* Lightbox Overlay (Activated in Stage 5 via js/lightbox.js) */
+.lightbox-overlay {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(8, 18, 32, 0.88);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-lg);
+  z-index: 1100;
+}
+
+.lightbox-overlay.is-open {
+  display: flex;
+}
+
+.lightbox-dialog {
+  background-color: var(--color-white);
+  border-radius: var(--radius-md);
+  max-width: 780px;
+  width: 100%;
+  padding: var(--space-lg);
+  box-shadow: var(--shadow-lg);
+  position: relative;
+}
+
+.lightbox-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-bottom: 0.75rem;
+  margin-bottom: 1rem;
+  border-bottom: 1px solid var(--color-slate-200);
+}
+
+.lightbox-close {
+  width: 34px;
+  height: 34px;
+  border-radius: var(--radius-sm);
+  background-color: var(--color-slate-100);
+  color: var(--color-navy-900);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.lightbox-close:hover {
+  background-color: var(--color-slate-200);
+}
+
+/* ==========================================================================
+   6. Project Detail Responsive Adjustments
+   ========================================================================== */
+@media (max-width: 992px) {
+  .meta-strip-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .case-study-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .case-study-sidebar {
+    position: static;
+  }
+}
+
+@media (max-width: 768px) {
+  .equipment-grid,
+  .gallery-grid,
+  .project-pager {
+    grid-template-columns: 1fr;
+  }
+
+  .case-section {
+    padding: var(--space-lg);
+  }
+
+  .pager-link--next {
+    text-align: left;
+    align-items: flex-start;
+  }
+}
+
+@media (max-width: 480px) {
+  .meta-strip-grid {
+    grid-template-columns: 1fr;
+  }
+}

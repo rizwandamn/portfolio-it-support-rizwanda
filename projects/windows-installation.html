@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="IT Support Case Study: Windows Installation & Software Configuration — clean OS deployment, VirtualBox lab testing, driver verification, and Microsoft Office setup.">
+  <meta name="author" content="Rizwanda">
+  <title>Windows Installation &amp; Software Configuration | Rizwanda — IT Support Portfolio</title>
+
+  <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet">
+
+  <!-- Stylesheets (Relative Paths from projects/) -->
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+  <link rel="stylesheet" href="../css/projects.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- ====================================================================
+       SITE HEADER & NAVIGATION
+       ==================================================================== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="../index.html" class="brand-logo" aria-label="IT Support & Technical Portfolio Home">
+        <span class="brand-icon" aria-hidden="true">
+          <i data-lucide="server"></i>
+        </span>
+        <span>
+          Rizwanda
+          <span class="brand-subtitle">IT Support &amp; Technical Portfolio</span>
+        </span>
+      </a>
+
+      <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle navigation menu">
+        <i data-lucide="menu"></i>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="../index.html" class="nav-link">Home</a></li>
+          <li><a href="../pages/about.html" class="nav-link">About</a></li>
+          <li><a href="../pages/projects.html" class="nav-link active" aria-current="page">Projects</a></li>
+          <li><a href="../pages/skills.html" class="nav-link">Skills</a></li>
+          <li><a href="../pages/documentation.html" class="nav-link">Documentation</a></li>
+          <li><a href="../pages/contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- ====================================================================
+         PAGE HEADER
+         ==================================================================== -->
+    <section class="page-header" aria-labelledby="project-title">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="../index.html">Home</a>
+          <span aria-hidden="true">/</span>
+          <a href="../pages/projects.html">Projects</a>
+          <span aria-hidden="true">/</span>
+          <span>Windows Installation &amp; Software</span>
+        </nav>
+        <h1 id="project-title" class="page-title">Operating System Installation &amp; Standard Software Configuration</h1>
+        <p class="page-description">
+          End-to-end clean OS installation workflow across physical workstations and Oracle VM VirtualBox test environments, including storage partitioning, driver checks, and office productivity setup.
+        </p>
+      </div>
+    </section>
+
+    <!-- Metadata Strip -->
+    <div class="project-meta-strip">
+      <div class="container meta-strip-grid">
+        <div class="meta-strip-item">
+          <span class="meta-strip-label">Domain Category</span>
+          <span class="meta-strip-value">02. OS &amp; Software Configuration</span>
+        </div>
+        <div class="meta-strip-item">
+          <span class="meta-strip-label">Platforms &amp; Lab</span>
+          <span class="meta-strip-value">Windows, Linux Basics, VirtualBox</span>
+        </div>
+        <div class="meta-strip-item">
+          <span class="meta-strip-label">Documentation File</span>
+          <span class="meta-strip-value">windows-os-installation-report.pdf</span>
+        </div>
+        <div class="meta-strip-item">
+          <span class="meta-strip-label">Evidence Status</span>
+          <span class="meta-strip-value">Placeholders Ready for Screenshots</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ====================================================================
+         CASE STUDY CONTENT (10 STANDARDIZED SECTIONS)
+         ==================================================================== -->
+    <section class="section">
+      <div class="container case-study-layout">
+        <div class="case-study-main">
+          <!-- 1. Project Overview -->
+          <article id="section-1" class="case-section">
+            <div class="case-section-header">
+              <span class="case-section-num">01</span>
+              <h2 class="case-section-title">Project Overview</h2>
+            </div>
+            <p>
+              Preparing a workstation for daily office productivity requires a clean, predictable operating system baseline free of corrupted system files, missing hardware drivers, or unconfigured applications. This case study documents a standardized operating system installation and software setup procedure practiced on both bare-metal systems and Oracle VM VirtualBox environments.
+            </p>
+            <p>
+              The workflow covers pre-installation data checks, bootable ISO media preparation, partition layout planning, Out-of-Box Experience (OOBE) account configuration, Device Manager driver verification, and standard office application installation.
+            </p>
+          </article>
+
+          <!-- 2. Project Objectives -->
+          <article id="section-2" class="case-section">
+            <div class="case-section-header">
+              <span class="case-section-num">02</span>
+              <h2 class="case-section-title">Project Objectives</h2>
+            </div>
+            <ul class="case-list">
+              <li><strong>Execute Clean OS Installations:</strong> Install Windows (and foundational Linux test guests in VirtualBox) cleanly without residual configuration conflicts.</li>
+              <li><strong>Configure Structured Disk Partitions:</strong> Separate the primary system partition (<code>C:</code>) from local data storage where required to simplify future maintenance.</li>
+              <li><strong>Validate Hardware Drivers:</strong> Confirm that chipset, display, network adapter, and audio drivers operate without warning flags in Device Manager.</li>
+              <li><strong>Provision Standard Office Software:</strong> Install and verify essential workplace applications including Microsoft Office (Word, Excel), web browsers, and PDF viewers.</li>
+            </ul>
+          </article>
+
+          <!-- 3. Tools & Equipment -->
+          <article id="section-3" class="case-section">
+            <div class="case-section-header">
+              <span class="case-section-num">03</span>
+              <h2 class="case-section-title">Tools &amp; Equipment</h2>
+            </div>
+            <div class="equipment-grid">
+              <div class="equipment-item">
+                <h3 class="equipment-item-title">Official OS ISO Images</h3>
+                <p class="equipment-item-desc">Verified Windows installation ISO and standard Linux distribution ISO images for lab testing.</p>
+              </div>
+              <div class="equipment-item">
+                <h3 class="equipment-item-title">Bootable USB &amp; Rufus / Media Tool</h3>
+                <p class="equipment-item-desc">8GB+ USB flash drive formatted with GPT/UEFI or MBR/Legacy partition schemes matching target firmware.</p>
+              </div>
+              <div class="equipment-item">
+                <h3 class="equipment-item-title">Oracle VM VirtualBox</h3>
+                <p class="equipment-item-desc">Type-2 hypervisor used to practice clean OS installations, virtual disk partitioning, and snapshot rollbacks safely.</p>
+              </div>
+              <div class="equipment-item">
+                <h3 class="equipment-item-title">Driver &amp; Office Installers</h3>
+                <p class="equipment-item-desc">Offline network/chipset driver packages and Microsoft Office installation media for immediate post-OS readiness.</p>
+              </div>
+            </div>
+          </article>
+
+          <!-- 4. Technical Background -->
+          <article id="section-4" class="case-section">
+            <div class="case-section-header">
+              <span class="case-section-num">04</span>
+              <h2 class="case-section-title">Technical Background</h2>
+            </div>
+            <p>
+              Modern workstations typically use <strong>UEFI firmware</strong> paired with <strong>GPT (GUID Partition Table)</strong> disks, which automatically create an EFI System Partition (ESP), a Microsoft Reserved Partition (MSR), and the primary NTFS OS volume during Windows setup.
+            </p>
+            <p>
+              Using <strong>Oracle VM VirtualBox</strong> allows an IT Support technician to replicate the exact boot order, virtual disk allocation (VDI), and post-install configuration sequence in an isolated sandbox before applying changes to production user machines.
+            </p>
+          </article>
+
+          <!-- 5. Implementation Steps -->
+          <article id="section-5" class="case-section">
+            <div class="case-section-header">
+              <span class="case-section-num">05</span>
+              <h2 class="case-section-title">Implementation Steps</h2>
+            </div>
+            <ol class="step-list">
+              <li class="step-item">
+                <span class="step-badge">1</span>
+                <div class="step-content">
+                  <h4>Pre-Installation Backup &amp; License Check</h4>
+                  <p>Confirm that user documents have been backed up to external or network storage and record existing OS edition/activation details prior to formatting.</p>
+                </div>
+              </li>
+              <li class="step-item">
+                <span class="step-badge">2</span>
+                <div class="step-content">
+                  <h4>Bootable Media / Virtual Machine Setup</h4>
+                  <p>Prepare a UEFI-compatible bootable USB drive (or configure a VirtualBox VM with appropriate vCPU, RAM, and virtual storage) and set the boot order accordingly.</p>
+                </div>
+              </li>
+              <li class="step-item">
+                <span class="step-badge">3</span>
+                <div class="step-content">
+                  <h4>Disk Partitioning &amp; Core OS File Copy</h4>
+                  <p>Select custom installation, initialize or format target partitions cleanly, and allow the installer to expand system files and complete initial restarts.</p>
+                </div>
+              </li>
+              <li class="step-item">
+                <span class="step-badge">4</span>
+                <div class="step-content">
+                  <h4>Local Account, Timezone &amp; Hostname Setup</h4>
+                  <p>Complete OOBE setup with standardized workstation naming, regional timezone (UTC+7 / WIB), and appropriate local user account privileges.</p>
+                </div>
+              </li>
+              <li class="step-item">
+                <span class="step-badge">5</span>
+                <div class="step-content">
+                  <h4>Driver Verification &amp; Application Rollout</h4>
+                  <p>Open Device Manager to confirm all hardware devices have working drivers, run baseline OS updates, and install Microsoft Office and standard office utilities.</p>
+                </div>
+              </li>
+            </ol>
+          </article>
+
+          <!-- 6. Problems Encountered -->
+          <article id="section-6" class="case-section">
+            <div class="case-section-header">
+              <span class="case-section-num">06</span>
+              <h2 class="case-section-title">Problems Encountered</h2>
+            </div>
+            <p>
+              Typical setup issues addressed during OS deployment workflows include:
+            </p>
+            <ul class="case-list">
+              <li><strong>Issue A — Partition Style Mismatch (MBR vs. GPT):</strong> Windows installer halts at disk selection with a message stating Windows cannot be installed to the selected disk due to MBR/GPT mismatch with UEFI boot mode.</li>
+              <li><strong>Issue B — Missing Network Adapter Driver Post-Install:</strong> Newly installed workstation cannot connect to LAN/Wi-Fi because the NIC driver is not included in the base OS image.</li>
+              <li><strong>Issue C — VirtualBox Guest Display Resolution Lock:</strong> Virtual machine screen remains locked at low resolution (e.g., 1024x768) until Guest Additions drivers are mounted and installed.</li>
+            </ul>
+          </article>
+
+          <!-- 7. Troubleshooting Process -->
+          <article id="section-7" class="case-section">
+            <div class="case-section-header">
+              <span class="case-section-num">07</span>
+              <h2 class="case-section-title">Troubleshooting Process</h2>
+            </div>
+            <div class="diag-table-wrap">
+              <table class="diag-table">
+                <thead>
+                  <tr>
+                    <th scope="col">Installation Issue</th>
+                    <th scope="col">Diagnostic Check</th>
+                    <th scope="col">Resolution Applied</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>MBR / GPT partition style error</td>
+                    <td>Check firmware boot mode (UEFI vs. Legacy) and inspect existing disk partition table.</td>
+                    <td>Recreate bootable media matching UEFI/GPT or clean unallocated disk space (after confirming full data backup) so setup initializes GPT automatically.</td>
+                  </tr>
+                  <tr>
+                    <td>No network connectivity after clean OS install</td>
+                    <td>Open Device Manager (<code>devmgmt.msc</code>) and check "Other devices" for yellow exclamation marks on Ethernet/Network Controller.</td>
+                    <td>Install pre-downloaded vendor LAN/Wi-Fi driver from USB storage and verify IP lease via <code>ipconfig</code>.</td>
+                  </tr>
+                  <tr>
+                    <td>Fixed small display resolution in VirtualBox</td>
+                    <td>Check VirtualBox Devices menu and Guest OS display adapter driver status.</td>
+                    <td>Insert VirtualBox Guest Additions CD image, run the guest driver installer, reboot the VM, and enable auto-resize guest display.</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </article>
+
+          <!-- 8. Testing & Results -->
+          <article id="section-8" class="case-section">
+            <div class="case-section-header">
+              <span class="case-section-num">08</span>
+              <h2 class="case-section-title">Testing &amp; Results</h2>
+            </div>
+            <div class="verification-notice">
+              <strong>[Placeholder Notice — Installation Screenshots &amp; Report Pending]</strong>
+              Exact VirtualBox build screenshots, Device Manager captures, and the signed PDF installation report will be linked once uploaded to <code>assets/images/windows/</code>.
+            </div>
+            <ul class="case-list">
+              <li><strong>Device Manager Clean Check:</strong> Zero unknown devices or driver error icons present in Device Manager.</li>
+              <li><strong>Application Launch Test:</strong> Microsoft Word, Excel, and browser applications launch cleanly and open test documents without errors.</li>
+              <li><strong>Documentation Record:</strong> Installation steps and configuration checklist recorded for <code>assets/documents/technical-guides/windows-os-installation-report.pdf</code>.</li>
+            </ul>
+          </article>
+
+          <!-- 9. Documentation Gallery -->
+          <article id="section-9" class="case-section">
+            <div class="case-section-header">
+              <span class="case-section-num">09</span>
+              <h2 class="case-section-title">Documentation Gallery</h2>
+            </div>
+            <p style="margin-bottom: 1rem;">
+              Reserved slots for VirtualBox OS installation screenshots, partition configuration, and post-setup Device Manager verification.
+            </p>
+            <div class="gallery-grid">
+              <figure class="gallery-card" data-lightbox-item data-title="OS Partitioning & VirtualBox Setup" data-caption="Placeholder for disk partition layout and VirtualBox VM configuration screenshot.">
+                <div class="gallery-preview-box">
+                  <i data-lucide="hard-drive" aria-hidden="true"></i>
+                  <span class="gallery-preview-tag">[Placeholder: assets/images/windows/os-partition-setup.png]</span>
+                </div>
+                <figcaption class="gallery-caption-box">
+                  <span class="gallery-caption-title">Figure 2.1 — Disk Partition &amp; Installer Setup</span>
+                  <span class="gallery-caption-text">Clean partition initialization prior to copying operating system files.</span>
+                </figcaption>
+              </figure>
+
+              <figure class="gallery-card" data-lightbox-item data-title="Device Manager & Office Readiness Check" data-caption="Placeholder for post-installation Device Manager and Microsoft Office verification screenshot.">
+                <div class="gallery-preview-box">
+                  <i data-lucide="check-circle" aria-hidden="true"></i>
+                  <span class="gallery-preview-tag">[Placeholder: assets/images/windows/device-manager-verified.png]</span>
+                </div>
+                <figcaption class="gallery-caption-box">
+                  <span class="gallery-caption-title">Figure 2.2 — Driver &amp; Software Verification</span>
+                  <span class="gallery-caption-text">Confirmation of clean driver status and standard office suite installation.</span>
+                </figcaption>
+              </figure>
+            </div>
+          </article>
+
+          <!-- 10. Lessons Learned -->
+          <article id="section-10" class="case-section">
+            <div class="case-section-header">
+              <span class="case-section-num">10</span>
+              <h2 class="case-section-title">Lessons Learned</h2>
+            </div>
+            <ul class="case-list">
+              <li><strong>Keep Offline NIC Drivers Ready:</strong> Storing Ethernet and Wi-Fi drivers on the installation USB eliminates delays when a clean OS lacks built-in network drivers.</li>
+              <li><strong>Verify Firmware Mode Early:</strong> Checking UEFI vs. Legacy BIOS settings before booting the installer prevents partition table errors during disk selection.</li>
+              <li><strong>VirtualBox Snapshots Save Time:</strong> Taking a clean post-install snapshot in VirtualBox enables rapid testing of software configurations without repeating the entire OS setup.</li>
+            </ul>
+          </article>
+
+          <!-- Previous / Next Case Study Navigation -->
+          <nav class="project-pager" aria-label="Case study navigation">
+            <a href="pc-hardware.html" class="pager-link">
+              <span class="pager-direction">
+                <i data-lucide="arrow-left" aria-hidden="true"></i>
+                <span>Previous Case Study</span>
+              </span>
+              <span class="pager-title">01. PC Hardware &amp; Maintenance</span>
+            </a>
+            <a href="printer-troubleshooting.html" class="pager-link pager-link--next">
+              <span class="pager-direction">
+                <span>Next Case Study</span>
+                <i data-lucide="arrow-right" aria-hidden="true"></i>
+              </span>
+              <span class="pager-title">03. Printer &amp; Peripheral Troubleshooting</span>
+            </a>
+          </nav>
+        </div>
+
+        <!-- Sticky Sidebar Table of Contents -->
+        <aside class="case-study-sidebar" aria-label="Case study sections">
+          <div class="toc-card">
+            <h2 class="toc-title">Case Study Structure</h2>
+            <ol class="toc-list">
+              <li><a href="#section-1" class="toc-link"><span class="toc-num">01</span><span>Project Overview</span></a></li>
+              <li><a href="#section-2" class="toc-link"><span class="toc-num">02</span><span>Project Objectives</span></a></li>
+              <li><a href="#section-3" class="toc-link"><span class="toc-num">03</span><span>Tools &amp; Equipment</span></a></li>
+              <li><a href="#section-4" class="toc-link"><span class="toc-num">04</span><span>Technical Background</span></a></li>
+              <li><a href="#section-5" class="toc-link"><span class="toc-num">05</span><span>Implementation Steps</span></a></li>
+              <li><a href="#section-6" class="toc-link"><span class="toc-num">06</span><span>Problems Encountered</span></a></li>
+              <li><a href="#section-7" class="toc-link"><span class="toc-num">07</span><span>Troubleshooting Process</span></a></li>
+              <li><a href="#section-8" class="toc-link"><span class="toc-num">08</span><span>Testing &amp; Results</span></a></li>
+              <li><a href="#section-9" class="toc-link"><span class="toc-num">09</span><span>Documentation Gallery</span></a></li>
+              <li><a href="#section-10" class="toc-link"><span class="toc-num">10</span><span>Lessons Learned</span></a></li>
+            </ol>
+          </div>
+
+          <div class="sidebar-doc-card">
+            <h2 class="toc-title">Related Document</h2>
+            <p style="font-size: 0.85rem; color: var(--color-slate-600); margin-bottom: 0.85rem;">
+              OS &amp; office suite installation report entry in the documentation repository.
+            </p>
+            <a href="../pages/documentation.html" class="btn btn--outline-dark btn--sm" style="width: 100%;">
+              <i data-lucide="file-text" aria-hidden="true"></i>
+              <span>Open Documentation Page</span>
+            </a>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <!-- ====================================================================
+       FOOTER
+       ==================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-brand">Rizwanda — IT Support &amp; Technical Portfolio</p>
+          <p class="footer-text">
+            Static technical portfolio built with semantic HTML5, modular CSS3, and Vanilla JavaScript to present verifiable IT Support skills and documentation.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Navigation</h3>
+          <ul class="footer-links">
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="../pages/about.html">About Me</a></li>
+            <li><a href="../pages/projects.html">Projects (8 Categories)</a></li>
+            <li><a href="../pages/skills.html">Technical Skills</a></li>
+            <li><a href="../pages/documentation.html">Documentation</a></li>
+            <li><a href="../pages/contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Featured Case Studies</h3>
+          <ul class="footer-links">
+            <li><a href="pc-hardware.html">PC Hardware &amp; Maintenance</a></li>
+            <li><a href="windows-installation.html">Windows &amp; OS Setup</a></li>
+            <li><a href="printer-troubleshooting.html">Printer Troubleshooting</a></li>
+            <li><a href="network-configuration.html">Network Configuration</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 Rizwanda. Built for IT Support &amp; Technical Operations roles.</span>
+        <span>Hosted on GitHub Pages</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- External Icon Library & Modular JavaScript -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="../js/navigation.js"></script>
+  <script src="../js/lightbox.js"></script>
+  <script src="../js/main.js"></script>
+</body>
+</html>

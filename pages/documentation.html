@@ -1,0 +1,739 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Technical Documentation &amp; IT Support Resources by Rizwanda: troubleshooting reports, Windows 10 installation reports, small office network diagrams, maintenance checklists, and SOP guides.">
+  <meta name="author" content="Rizwanda">
+  <title>Documentation | Rizwanda — IT Support &amp; Technical Support Portfolio</title>
+
+  <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet">
+
+  <!-- Stylesheets (Relative Paths from pages/) -->
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+  <style>
+    .page-description + .page-description {
+      margin-top: 0.75rem;
+    }
+
+    .doc-notice-banner {
+      background-color: var(--color-blue-50);
+      border: 1px solid var(--color-slate-200);
+      border-left: 4px solid var(--color-blue-600);
+      border-radius: var(--radius-sm);
+      padding: 1rem 1.2rem;
+      margin-bottom: 2rem;
+      font-size: 0.9rem;
+      line-height: 1.6;
+      color: var(--color-slate-700);
+    }
+
+    .doc-notice-title {
+      display: block;
+      font-family: var(--font-heading);
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: var(--color-navy-900);
+      margin-bottom: 0.3rem;
+    }
+
+    .doc-category-block + .doc-category-block {
+      margin-top: 2.25rem;
+    }
+
+    .doc-category-header {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      margin-bottom: 1rem;
+    }
+
+    .doc-category-header i,
+    .doc-category-header svg {
+      width: 22px;
+      height: 22px;
+      color: var(--color-blue-600);
+      flex-shrink: 0;
+    }
+
+    .doc-category-title {
+      font-family: var(--font-heading);
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--color-navy-900);
+    }
+
+    .doc-cards-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.25rem;
+    }
+
+    .doc-item-card {
+      background-color: var(--color-white);
+      border: 1px solid var(--color-slate-200);
+      border-radius: var(--radius-md);
+      padding: 1.45rem;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 1.15rem;
+    }
+
+    .doc-item-card code {
+      font-family: var(--font-mono);
+      font-size: 0.85em;
+      background-color: var(--color-slate-100);
+      padding: 0.08rem 0.32rem;
+      border-radius: 3px;
+      color: var(--color-navy-900);
+    }
+
+    .doc-meta-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.5rem;
+      margin-bottom: 0.65rem;
+    }
+
+    .doc-file-badge {
+      display: inline-block;
+      max-width: 100%;
+      word-break: break-word;
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      font-weight: 600;
+      color: var(--color-navy-900);
+      background-color: var(--color-slate-100);
+      border: 1px solid var(--color-slate-200);
+      padding: 0.22rem 0.6rem;
+      border-radius: var(--radius-sm);
+    }
+
+    .doc-status-badge {
+      display: inline-flex;
+      align-items: center;
+      font-size: 0.72rem;
+      font-weight: 600;
+      padding: 0.22rem 0.55rem;
+      border-radius: var(--radius-sm);
+      white-space: nowrap;
+    }
+
+    .doc-status-badge--available {
+      background-color: #dcfce7;
+      border: 1px solid #86efac;
+      color: #166534;
+    }
+
+    .doc-item-title {
+      font-family: var(--font-heading);
+      font-size: 1.06rem;
+      font-weight: 700;
+      line-height: 1.35;
+      color: var(--color-navy-900);
+      margin-bottom: 0.45rem;
+    }
+
+    .doc-item-desc {
+      font-size: 0.9rem;
+      line-height: 1.6;
+      color: var(--color-slate-600);
+    }
+
+    .doc-contents-heading {
+      font-family: var(--font-heading);
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--color-navy-900);
+      margin-top: 1rem;
+      margin-bottom: 0.45rem;
+    }
+
+    .doc-contents-list {
+      list-style: disc;
+      padding-left: 1.2rem;
+      display: block;
+      font-size: 0.875rem;
+      line-height: 1.55;
+      color: var(--color-slate-700);
+    }
+
+    .doc-contents-list li {
+      margin-bottom: 0.3rem;
+      break-inside: avoid;
+    }
+
+    .doc-contents-list li:last-child {
+      margin-bottom: 0;
+    }
+
+    .doc-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.6rem;
+      padding-top: 0.85rem;
+      border-top: 1px solid var(--color-slate-100);
+    }
+
+    .doc-standards-section {
+      background-color: var(--color-slate-50);
+      border-top: 1px solid var(--color-slate-200);
+    }
+
+    .section-eyebrow {
+      display: block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--color-blue-600);
+      margin-bottom: 0.35rem;
+    }
+
+    .doc-standards-heading {
+      font-family: var(--font-heading);
+      font-size: 1.45rem;
+      font-weight: 700;
+      color: var(--color-navy-900);
+      margin-bottom: 0.6rem;
+    }
+
+    .doc-standards-intro {
+      font-size: 0.95rem;
+      line-height: 1.6;
+      color: var(--color-slate-700);
+      max-width: 70ch;
+    }
+
+    .doc-standards-intro + .doc-standards-intro {
+      margin-top: 0.45rem;
+    }
+
+    .standards-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+      gap: 1.1rem;
+      margin-top: 1.25rem;
+    }
+
+    .standard-card {
+      background-color: var(--color-white);
+      border: 1px solid var(--color-slate-200);
+      border-radius: var(--radius-md);
+      padding: 1.2rem 1.3rem;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .standard-card h3 {
+      font-family: var(--font-heading);
+      font-size: 0.98rem;
+      font-weight: 700;
+      color: var(--color-navy-900);
+      margin-bottom: 0.35rem;
+    }
+
+    .standard-card p {
+      font-size: 0.8875rem;
+      line-height: 1.55;
+      color: var(--color-slate-600);
+    }
+
+    .doc-standards-note {
+      margin-top: 1.35rem;
+      background-color: var(--color-white);
+      border: 1px solid var(--color-slate-200);
+      border-left: 4px solid var(--color-blue-600);
+      border-radius: var(--radius-sm);
+      padding: 0.95rem 1.15rem;
+      font-size: 0.88rem;
+      line-height: 1.6;
+      color: var(--color-slate-700);
+    }
+
+    @media (min-width: 768px) {
+      /* Grid 2x2 simetris khusus kategori berisi 4 checklist */
+      .doc-cards-grid--two-col {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      /* Kartu tunggal selebar container: daftar isi dibagi 2 kolom agar ringkas */
+      .doc-item-card--wide .doc-contents-list {
+        column-count: 2;
+        column-gap: 2.25rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- ====================================================================
+       SITE HEADER & NAVIGATION
+       ==================================================================== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="../index.html" class="brand-logo" aria-label="Rizwanda — IT Support &amp; Technical Support Portfolio Home">
+        <span class="brand-icon" aria-hidden="true">
+          <i data-lucide="server"></i>
+        </span>
+        <span>
+          Rizwanda
+          <span class="brand-subtitle">IT Support &amp; Technical Support Portfolio</span>
+        </span>
+      </a>
+
+      <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle navigation menu">
+        <i data-lucide="menu"></i>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="../index.html" class="nav-link">Home</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="projects.html" class="nav-link">Projects</a></li>
+          <li><a href="skills.html" class="nav-link">Skills</a></li>
+          <li><a href="documentation.html" class="nav-link active" aria-current="page">Documentation</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- ====================================================================
+         PAGE HEADER
+         ==================================================================== -->
+    <section class="page-header" aria-labelledby="docs-page-title">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="../index.html">Home</a>
+          <span aria-hidden="true">/</span>
+          <span>Documentation</span>
+        </nav>
+        <h1 id="docs-page-title" class="page-title">Technical Documentation &amp; IT Support Resources</h1>
+        <p class="page-description">
+          A collection of technical reports, troubleshooting records, installation guides, network diagrams, maintenance checklists, and IT Support documentation templates.
+        </p>
+        <p class="page-description">
+          These documents are designed to demonstrate my ability to organize technical information, document troubleshooting procedures, and prepare structured references for common IT Support tasks.
+        </p>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         DOCUMENTATION REPOSITORY (5 CATEGORIES)
+         ==================================================================== -->
+    <section class="section" aria-label="Categorized IT Documentation">
+      <div class="container">
+        <div class="doc-notice-banner" role="note">
+          <strong class="doc-notice-title">Documentation Repository Note</strong>
+          <p>
+            All PDF reports and guides open in a new tab, while Excel (XLSX) checklists and templates download directly. Use <strong>View Related Case Study</strong> on each card to review the full step-by-step workflow and background context.
+          </p>
+        </div>
+
+        <!-- 1. Troubleshooting Reports -->
+        <div class="doc-category-block" id="doc-troubleshooting">
+          <div class="doc-category-header">
+            <i data-lucide="file-warning" aria-hidden="true"></i>
+            <h2 class="doc-category-title">1. Troubleshooting Reports</h2>
+          </div>
+          <div class="doc-cards-grid">
+            <article class="doc-item-card doc-item-card--wide">
+              <div>
+                <div class="doc-meta-row">
+                  <span class="doc-file-badge">PDF | printer-spooler-incident-report.pdf</span>
+                  <span class="doc-status-badge doc-status-badge--available">In Preparation</span>
+                </div>
+                <h3 class="doc-item-title">Windows Printer Configuration &amp; Troubleshooting Report</h3>
+                <p class="doc-item-desc">
+                  A structured lab report covering virtual local and simulated TCP/IP network printer installation, advanced printer properties, sharing, permissions, printer pooling, and stuck Print Spooler queue recovery in Windows 10 Pro x64.
+                </p>
+                <h4 class="doc-contents-heading">Document Contents:</h4>
+                <ul class="doc-contents-list">
+                  <li>Lab environment and virtual printer setup (<code>Win10-Lab-ITSupport</code>, <code>Microsoft Print to PDF</code>, <code>PRN-LAB-FILE01</code>).</li>
+                  <li>Simulated TCP/IP network printers (<code>PRN-LAB-NET01</code> and <code>PRN-LAB-NET02</code>), RAW/LPR protocols, and SNMP settings.</li>
+                  <li>Advanced properties, printer pooling, sharing (<code>PRN-LAB-SHARE01</code>), and <code>SMB-In</code> firewall checks.</li>
+                  <li>Stuck print queue simulation (<code>.SPL</code>/<code>.SHD</code> spool files) and <code>Print Spooler</code> reset steps.</li>
+                  <li>PowerShell audit output (<code>03_final_printer_audit.txt</code>) and ordered object cleanup.</li>
+                  <li>Verification notes and troubleshooting takeaways.</li>
+                </ul>
+              </div>
+              <div class="doc-actions">
+                <a href="../assets/documents/printer-spooler-incident-report.pdf" target="_blank" rel="noopener noreferrer" class="btn btn--primary btn--sm" aria-label="Open or download printer-spooler-incident-report.pdf">
+                  <i data-lucide="external-link" aria-hidden="true"></i>
+                  <span>Open / Download PDF</span>
+                </a>
+                <a href="../projects/printer-troubleshooting.html" class="btn btn--outline-dark btn--sm">
+                  <span>View Related Case Study</span>
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- 2. Installation Reports -->
+        <div class="doc-category-block" id="doc-installation">
+          <div class="doc-category-header">
+            <i data-lucide="file-check" aria-hidden="true"></i>
+            <h2 class="doc-category-title">2. Installation Reports</h2>
+          </div>
+          <div class="doc-cards-grid">
+            <article class="doc-item-card doc-item-card--wide">
+              <div>
+                <div class="doc-meta-row">
+                  <span class="doc-file-badge">PDF | windows-os-installation-report.pdf</span>
+                  <span class="doc-status-badge doc-status-badge--available">Available</span>
+                </div>
+                <h3 class="doc-item-title">Windows 10 Installation &amp; Configuration Report</h3>
+                <p class="doc-item-desc">
+                  A technical report documenting Windows 10 installation and initial configuration exercises performed in a virtualized lab environment using Oracle VM VirtualBox.
+                </p>
+                <h4 class="doc-contents-heading">Document Contents:</h4>
+                <ul class="doc-contents-list">
+                  <li>Virtual machine preparation and configuration in Oracle VM VirtualBox.</li>
+                  <li>Windows 10 operating system installation procedure and initial setup.</li>
+                  <li>Disk partitioning and basic system configuration.</li>
+                  <li>Device Manager and driver status inspection.</li>
+                  <li>Basic software installation and configuration.</li>
+                  <li>Installation results, verification notes, and observations.</li>
+                </ul>
+              </div>
+              <div class="doc-actions">
+                <a href="../assets/documents/windows-os-installation-report.pdf" target="_blank" rel="noopener noreferrer" class="btn btn--primary btn--sm" aria-label="Open or download windows-os-installation-report.pdf">
+                  <i data-lucide="external-link" aria-hidden="true"></i>
+                  <span>Open / Download PDF</span>
+                </a>
+                <a href="../projects/windows-installation.html" class="btn btn--outline-dark btn--sm">
+                  <span>View Related Case Study</span>
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- 3. Network Diagrams -->
+        <div class="doc-category-block" id="doc-network">
+          <div class="doc-category-header">
+            <i data-lucide="network" aria-hidden="true"></i>
+            <h2 class="doc-category-title">3. Network Diagrams</h2>
+          </div>
+          <div class="doc-cards-grid">
+            <article class="doc-item-card doc-item-card--wide">
+              <div>
+                <div class="doc-meta-row">
+                  <span class="doc-file-badge">PDF | small-office-network-topology.pdf</span>
+                  <span class="doc-status-badge doc-status-badge--available">Available</span>
+                </div>
+                <h3 class="doc-item-title">Small Office Network Topology &amp; IP Addressing Plan</h3>
+                <p class="doc-item-desc">
+                  A simulated small office network design for a 20-employee office using a star topology, illustrating device placement, cabling connections, IP addressing, and basic connectivity verification.
+                </p>
+                <h4 class="doc-contents-heading">Document Contents:</h4>
+                <ul class="doc-contents-list">
+                  <li>Small office star network topology diagram (20-employee scenario).</li>
+                  <li>Network device identification, placement, and cabling connections.</li>
+                  <li>IPv4 addressing scheme, subnet allocation, and default gateway plan.</li>
+                  <li>Basic gateway, switching, and connectivity checks.</li>
+                  <li>Simulated connectivity testing and troubleshooting scenarios.</li>
+                  <li>Simulation results, notes, and verification checklist.</li>
+                </ul>
+              </div>
+              <div class="doc-actions">
+                <a href="../assets/documents/small-office-network-topology.pdf" target="_blank" rel="noopener noreferrer" class="btn btn--primary btn--sm" aria-label="Open or download small-office-network-topology.pdf">
+                  <i data-lucide="external-link" aria-hidden="true"></i>
+                  <span>Open / Download PDF</span>
+                </a>
+                <a href="../projects/network-configuration.html" class="btn btn--outline-dark btn--sm">
+                  <span>View Related Case Study</span>
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- 4. Maintenance & IT Support Checklists -->
+        <div class="doc-category-block" id="doc-checklists">
+          <div class="doc-category-header">
+            <i data-lucide="file-spreadsheet" aria-hidden="true"></i>
+            <h2 class="doc-category-title">4. Maintenance &amp; IT Support Checklists</h2>
+          </div>
+          <div class="doc-cards-grid doc-cards-grid--two-col">
+            <!-- 4.1 -->
+            <article class="doc-item-card">
+              <div>
+                <div class="doc-meta-row">
+                  <span class="doc-file-badge">PDF | pc-preventive-maintenance-checklist.pdf</span>
+                  <span class="doc-status-badge doc-status-badge--available">Available</span>
+                </div>
+                <h3 class="doc-item-title">PC &amp; Notebook Hardware Inspection &amp; Maintenance Checklist</h3>
+                <p class="doc-item-desc">
+                  An inspection checklist for recording computer hardware identification, diagnostic health checks, and basic preventive maintenance notes.
+                </p>
+                <h4 class="doc-contents-heading">Checklist Contents:</h4>
+                <ul class="doc-contents-list">
+                  <li>Physical condition, safety checks (ESD/power), and external inspection.</li>
+                  <li>Core component identification (motherboard, CPU, RAM, storage, GPU, PSU).</li>
+                  <li>Cooling system, ventilation, external ports, and peripheral checks.</li>
+                  <li>BIOS/POST and diagnostics (Device Manager, <code>msinfo32</code>, <code>dxdiag</code>, CPU-Z).</li>
+                  <li>Basic storage, memory, battery, and system event health checks.</li>
+                  <li>Maintenance notes, observations, and inspection records.</li>
+                </ul>
+              </div>
+              <div class="doc-actions">
+               <a href="../assets/documents/pc-preventive-maintenance-checklist.pdf" target="_blank" rel="noopener noreferrer" class="btn btn--primary btn--sm" aria-label="Open or download pc-preventive-maintenance-checklist.pdf">
+                <i data-lucide="external-link" aria-hidden="true"></i>
+                <span>Open / Download PDF</span>
+              </a>
+
+                <a href="../projects/pc-hardware.html" class="btn btn--outline-dark btn--sm">
+                  <span>View Related Case Study</span>
+                </a>
+              </div>
+            </article>
+
+            <!-- 4.2 -->
+            <article class="doc-item-card">
+              <div>
+                <div class="doc-meta-row">
+                  <span class="doc-file-badge">XLSX | security-backup-checklist.xlsx</span>
+                  <span class="doc-status-badge doc-status-badge--available">In Preparation</span>
+                </div>
+                <h3 class="doc-item-title">IT Security &amp; Data Backup Checklist</h3>
+                <p class="doc-item-desc">
+                  A checklist for reviewing basic Windows security settings and preparing verified user data backups before maintenance activities.
+                </p>
+                <h4 class="doc-contents-heading">Checklist Contents:</h4>
+                <ul class="doc-contents-list">
+                  <li>Windows user account and privilege checks (Standard vs. Administrator).</li>
+                  <li>Windows Defender and Windows Defender Firewall profile status.</li>
+                  <li>Windows security update and definition checks.</li>
+                  <li>Important user data discovery (including custom folders outside <code>C:\Users</code>).</li>
+                  <li>Backup preparation and execution logs (<code>YYYY-MM-DD_Hostname_User</code>).</li>
+                  <li>Verification records (file counts, byte totals, sample readability).</li>
+                </ul>
+              </div>
+              <div class="doc-actions">
+                <a href="../assets/documents/security-backup-checklist.xlsx" download class="btn btn--primary btn--sm" aria-label="Download security-backup-checklist.xlsx">
+                  <i data-lucide="download" aria-hidden="true"></i>
+                  <span>Download XLSX</span>
+                </a>
+                <a href="../projects/security-backup.html" class="btn btn--outline-dark btn--sm">
+                  <span>View Related Case Study</span>
+                </a>
+              </div>
+            </article>
+
+            <!-- 4.3 -->
+            <article class="doc-item-card">
+              <div>
+                <div class="doc-meta-row">
+                  <span class="doc-file-badge">XLSX | it-incident-log-template.xlsx</span>
+                  <span class="doc-status-badge doc-status-badge--available">In Preparation</span>
+                </div>
+                <h3 class="doc-item-title">IT Support Incident Log Template</h3>
+                <p class="doc-item-desc">
+                  A Microsoft Excel template for recording and organizing technical issues, troubleshooting activities, and resolution notes using controlled fields.
+                </p>
+                <h4 class="doc-contents-heading">Template Contents:</h4>
+                <ul class="doc-contents-list">
+                  <li>Ticket ID, date (<code>YYYY-MM-DD</code>), requester unit, and asset identification.</li>
+                  <li>Problem description and reported symptoms.</li>
+                  <li>Controlled Category, Priority, and Status dropdowns (Data Validation).</li>
+                  <li>Troubleshooting actions and diagnostic notes.</li>
+                  <li>Three-part closure notes (Cause + Action Taken + Verification Result).</li>
+                  <li>Incident status tracking, summary counts, and follow-up records.</li>
+                </ul>
+              </div>
+              <div class="doc-actions">
+                <a href="../assets/documents/it-incident-log-template.xlsx" download class="btn btn--primary btn--sm" aria-label="Download it-incident-log-template.xlsx">
+                  <i data-lucide="download" aria-hidden="true"></i>
+                  <span>Download XLSX</span>
+                </a>
+                <a href="../projects/it-documentation.html" class="btn btn--outline-dark btn--sm">
+                  <span>View Related Case Study</span>
+                </a>
+              </div>
+            </article>
+
+            <!-- 4.4 -->
+            <article class="doc-item-card">
+              <div>
+                <div class="doc-meta-row">
+                  <span class="doc-file-badge">XLSX | workstation-deployment-checklist.xlsx</span>
+                  <span class="doc-status-badge doc-status-badge--available">In Preparation</span>
+                </div>
+                <h3 class="doc-item-title">Workstation Setup &amp; Handover Checklist</h3>
+                <p class="doc-item-desc">
+                  A workstation provisioning checklist covering hardware verification, OS and security baseline, desk-side LAN/printer checks, and user handover documentation.
+                </p>
+                <h4 class="doc-contents-heading">Checklist Contents:</h4>
+                <ul class="doc-contents-list">
+                  <li>Hardware inspection, reassignment backup check, and asset/hostname registration.</li>
+                  <li>Operating system baseline, driver verification, and standard software checks.</li>
+                  <li>Account separation (IT Admin vs. Standard User) and security baseline review.</li>
+                  <li>Desk-side LAN/DNS and wall-port connectivity verification.</li>
+                  <li>Per-user printer mapping and peripheral checks inside the Standard User profile.</li>
+                  <li>Final inspection, handover sign-off, and scheduled maintenance reminders.</li>
+                </ul>
+              </div>
+              <div class="doc-actions">
+                <a href="../assets/documents/workstation-deployment-checklist.xlsx" download class="btn btn--primary btn--sm" aria-label="Download workstation-deployment-checklist.xlsx">
+                  <i data-lucide="download" aria-hidden="true"></i>
+                  <span>Download XLSX</span>
+                </a>
+                <a href="../projects/workstation-deployment.html" class="btn btn--outline-dark btn--sm">
+                  <span>View Related Case Study</span>
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- 5. Technical Guides & Standard Operating Procedures (SOPs) -->
+        <div class="doc-category-block" id="doc-guides">
+          <div class="doc-category-header">
+            <i data-lucide="book-open" aria-hidden="true"></i>
+            <h2 class="doc-category-title">5. Technical Guides &amp; Standard Operating Procedures (SOPs)</h2>
+          </div>
+          <div class="doc-cards-grid">
+            <article class="doc-item-card doc-item-card--wide">
+              <div>
+                <div class="doc-meta-row">
+                  <span class="doc-file-badge">PDF | remote-support-user-guide.pdf</span>
+                  <span class="doc-status-badge doc-status-badge--available">In Preparation</span>
+                </div>
+                <h3 class="doc-item-title">Remote Support Preparation &amp; User Guide</h3>
+                <p class="doc-item-desc">
+                  A technical guide outlining basic preparation and procedures for remote assistance, with an emphasis on user communication, authorization, privacy, and clean session termination.
+                </p>
+                <h4 class="doc-contents-heading">Guide Contents:</h4>
+                <ul class="doc-contents-list">
+                  <li>Collecting problem descriptions and error information.</li>
+                  <li>Preparing the computer before remote assistance.</li>
+                  <li>Protecting sensitive files and personal information.</li>
+                  <li>Understanding remote access authorization (Quick Assist / authorized RDP).</li>
+                  <li>Basic remote troubleshooting procedures.</li>
+                  <li>Proper session termination and incident recording.</li>
+                </ul>
+              </div>
+              <div class="doc-actions">
+                <a href="../assets/documents/remote-support-user-guide.pdf" target="_blank" rel="noopener noreferrer" class="btn btn--primary btn--sm" aria-label="Open or download remote-support-user-guide.pdf">
+                  <i data-lucide="external-link" aria-hidden="true"></i>
+                  <span>Open / Download PDF</span>
+                </a>
+                <a href="../projects/remote-support.html" class="btn btn--outline-dark btn--sm">
+                  <span>View Related Case Study</span>
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         DOCUMENTATION STANDARDS
+         ==================================================================== -->
+    <section class="section doc-standards-section" aria-labelledby="doc-standards-heading">
+      <div class="container">
+        <p class="section-eyebrow">Documentation Standards</p>
+        <h2 id="doc-standards-heading" class="doc-standards-heading">Approach to Technical Documentation</h2>
+        <p class="doc-standards-intro">
+          My documentation approach focuses on clarity, consistency, and practical usability.
+        </p>
+        <p class="doc-standards-intro">
+          Each technical document is intended to include relevant information such as:
+        </p>
+
+        <div class="standards-grid">
+          <article class="standard-card">
+            <h3>Purpose</h3>
+            <p>What the document is intended to explain or record.</p>
+          </article>
+
+          <article class="standard-card">
+            <h3>Scope</h3>
+            <p>The equipment, system, or technical issue covered.</p>
+          </article>
+
+          <article class="standard-card">
+            <h3>Procedures</h3>
+            <p>The steps required to perform the task.</p>
+          </article>
+
+          <article class="standard-card">
+            <h3>Results</h3>
+            <p>Findings, observations, and verification results.</p>
+          </article>
+
+          <article class="standard-card">
+            <h3>Notes</h3>
+            <p>Additional information and recommendations where necessary.</p>
+          </article>
+        </div>
+
+        <p class="doc-standards-note">
+          The documentation is developed through independent learning, practical exercises, and software-based simulations. Simulated activities are identified accordingly and are not presented as actual workplace deployment records.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <!-- ====================================================================
+       FOOTER
+       ==================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-brand">Rizwanda — IT Support &amp; Technical Support Portfolio</p>
+          <p class="footer-text">
+            A personal technical portfolio showcasing IT knowledge, practical exercises, troubleshooting case studies, and technical documentation.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Navigation</h3>
+          <ul class="footer-links">
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="about.html">About Me</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="skills.html">Technical Skills</a></li>
+            <li><a href="documentation.html">Documentation</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Featured Case Studies</h3>
+          <ul class="footer-links">
+            <li><a href="../projects/pc-hardware.html">PC Hardware &amp; Maintenance</a></li>
+            <li><a href="../projects/windows-installation.html">Windows Installation &amp; Configuration</a></li>
+            <li><a href="../projects/printer-troubleshooting.html">Printer Troubleshooting</a></li>
+            <li><a href="../projects/network-configuration.html">Network Configuration</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 Rizwanda. All rights reserved.</span>
+        <span>Built with HTML5, CSS3, and Vanilla JavaScript.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- External Icon Library & Modular JavaScript -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="../js/navigation.js"></script>
+  <script src="../js/main.js"></script>
+</body>
+</html>

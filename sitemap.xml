@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <!-- Main Landing Page -->
+  <url>
+    <loc>https://rizwandamn.github.io/it-support-portfolio/index.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>1.0</priority>
+  </url>
+
+  <!-- Primary Portfolio Pages -->
+  <url>
+    <loc>https://rizwandamn.github.io/it-support-portfolio/pages/about.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rizwandamn.github.io/it-support-portfolio/pages/projects.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://rizwandamn.github.io/it-support-portfolio/pages/skills.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rizwandamn.github.io/it-support-portfolio/pages/documentation.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rizwandamn.github.io/it-support-portfolio/pages/contact.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- 8 IT Support Case Study Pages -->
+  <url>
+    <loc>https://rizwandamn.github.io/it-support-portfolio/projects/pc-hardware.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rizwandamn.github.io/it-support-portfolio/projects/windows-installation.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rizwandamn.github.io/it-support-portfolio/projects/printer-troubleshooting.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rizwandamn.github.io/it-support-portfolio/projects/network-configuration.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rizwandamn.github.io/it-support-portfolio/projects/remote-support.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rizwandamn.github.io/it-support-portfolio/projects/security-backup.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rizwandamn.github.io/it-support-portfolio/projects/it-documentation.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rizwandamn.github.io/it-support-portfolio/projects/workstation-deployment.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.8</priority>
+  </url>
+</urlset>

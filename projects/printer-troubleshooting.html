@@ -1,0 +1,618 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Independent IT Support lab practice by Rizwanda: installing, configuring, verifying, and troubleshooting virtual local and simulated network printers in Windows 10 Pro x64 without physical printer hardware.">
+  <meta name="author" content="Rizwanda">
+  <title>Windows Printer Configuration &amp; Troubleshooting Lab | Rizwanda — IT Support &amp; Technical Support Portfolio</title>
+
+  <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet">
+
+  <!-- Stylesheets (Relative Paths from projects/) -->
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+  <link rel="stylesheet" href="../css/projects.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- ====================================================================
+       SITE HEADER & NAVIGATION
+       ==================================================================== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="../index.html" class="brand-logo" aria-label="Rizwanda — IT Support &amp; Technical Support Portfolio Home">
+        <span class="brand-icon" aria-hidden="true">
+          <i data-lucide="server"></i>
+        </span>
+        <span>
+          Rizwanda
+          <span class="brand-subtitle">IT Support &amp; Technical Support Portfolio</span>
+        </span>
+      </a>
+
+      <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle navigation menu">
+        <i data-lucide="menu"></i>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="../index.html" class="nav-link">Home</a></li>
+          <li><a href="../pages/about.html" class="nav-link">About</a></li>
+          <li><a href="../pages/projects.html" class="nav-link active" aria-current="page">Projects</a></li>
+          <li><a href="../pages/skills.html" class="nav-link">Skills</a></li>
+          <li><a href="../pages/documentation.html" class="nav-link">Documentation</a></li>
+          <li><a href="../pages/contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- ====================================================================
+         PAGE HEADER
+         ==================================================================== -->
+    <section class="page-header" aria-labelledby="project-title">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="../index.html">Home</a>
+          <span aria-hidden="true">/</span>
+          <a href="../pages/projects.html">Projects</a>
+          <span aria-hidden="true">/</span>
+          <span>Printer Configuration &amp; Troubleshooting</span>
+        </nav>
+        <h1 id="project-title" class="page-title">Windows Printer Configuration &amp; Troubleshooting Lab</h1>
+        <p class="page-description">
+          An independent virtualized lab exercise practicing local and simulated network printer installation, advanced printer properties, sharing, permissions, pooling, and stuck print queue recovery without physical printer hardware.
+        </p>
+      </div>
+    </section>
+
+    <!-- Metadata Strip -->
+    <div class="project-meta-strip">
+      <div class="container meta-strip-grid">
+        <div class="meta-strip-item">
+          <span class="meta-strip-label">Project Type</span>
+          <span class="meta-strip-value">Independent Technical Practice (Lab)</span>
+        </div>
+        <div class="meta-strip-item">
+          <span class="meta-strip-label">Practice Category</span>
+          <span class="meta-strip-value">03. Printer &amp; Peripherals</span>
+        </div>
+        <div class="meta-strip-item">
+          <span class="meta-strip-label">Lab Environment</span>
+          <span class="meta-strip-value">Win10-Lab-ITSupport (Windows 10 Pro x64)</span>
+        </div>
+        <div class="meta-strip-item">
+          <span class="meta-strip-label">Baseline Snapshot</span>
+          <span class="meta-strip-value">Clean-Install-Verified-Win10</span>
+        </div>
+        <div class="meta-strip-item">
+          <span class="meta-strip-label">Test Output Folder</span>
+          <span class="meta-strip-value">C:\Lab_Printer</span>
+        </div>
+        <div class="meta-strip-item">
+          <span class="meta-strip-label">Documentation File</span>
+          <span class="meta-strip-value">printer-spooler-incident-report.pdf</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ====================================================================
+         CASE STUDY CONTENT (10 SECTIONS + RELATED LEARNING)
+         ==================================================================== -->
+    <section class="section">
+      <div class="container case-study-layout">
+        <div class="case-study-main">
+          <!-- 1. Project Overview -->
+          <article id="section-1" class="case-section">
+            <div class="case-section-header">
+              <span class="case-section-num">01</span>
+              <h2 class="case-section-title">Project Overview</h2>
+            </div>
+            <p>
+              This practical exercise focuses on understanding how the Windows printing subsystem operates by installing, configuring, and troubleshooting virtual local and simulated network printers without requiring physical printer hardware.
+            </p>
+            <p>
+              Performed inside an isolated Windows 10 Pro x64 virtual machine (<code>Win10-Lab-ITSupport</code>) built from the <code>Clean-Install-Verified-Win10</code> baseline snapshot, the lab avoids any risk to production printers while replicating standard IT Support naming conventions, driver management, and diagnostic workflows.
+            </p>
+            <p>
+              All simulated print outputs (<code>.pdf</code> and <code>.prn</code>) and PowerShell verification logs are stored in a dedicated folder (<code>C:\Lab_Printer</code>) so artifacts remain easy to inspect, audit, and clean up after the exercise concludes.
+            </p>
+          </article>
+
+          <!-- 2. Learning Objectives & Target Outcomes -->
+          <article id="section-2" class="case-section">
+            <div class="case-section-header">
+              <span class="case-section-num">02</span>
+              <h2 class="case-section-title">Learning Objectives &amp; Target Outcomes</h2>
+            </div>
+            <p style="margin-bottom: 0.85rem;">
+              The objectives and expected outcomes of this practical exercise are:
+            </p>
+            <ul class="case-list">
+              <li>Understand how the Windows printing subsystem manages drivers, ports, spool files, and print queues.</li>
+              <li>Deploy simulated local and network printers using consistent IT Support naming conventions (<code>Microsoft Print to PDF</code>, <code>PRN-LAB-FILE01</code>, <code>PRN-LAB-NET01</code>, <code>PRN-LAB-NET02</code>, and <code>PRN-LAB-SHARE01</code>).</li>
+              <li>Configure advanced printer properties, including sharing, security permissions, scheduling, default paper settings, and printer pooling.</li>
+              <li>Verify installed printers, drivers, and TCP/IP ports through both the Windows GUI and Windows PowerShell.</li>
+              <li>Generate virtual print output files (<code>.pdf</code> and <code>.prn</code>) inside <code>C:\Lab_Printer</code>.</li>
+              <li>Diagnose and clear stuck print queues safely, then remove test printer objects and ports cleanly without leaving broken configurations behind.</li>
+            </ul>
+          </article>
+
+          <!-- 3. Lab Requirements & Preparation -->
+          <article id="section-3" class="case-section">
+            <div class="case-section-header">
+              <span class="case-section-num">03</span>
+              <h2 class="case-section-title">Lab Requirements &amp; Preparation</h2>
+            </div>
+            <div class="equipment-grid">
+              <div class="equipment-item">
+                <h3 class="equipment-item-title">Operating System &amp; Isolation</h3>
+                <p class="equipment-item-desc">
+                  One Windows 10 or Windows 11 workstation (recommended inside an isolated lab VM). This practice assumes Windows 10 Pro x64 on <code>Win10-Lab-ITSupport</code> with the <code>Clean-Install-Verified-Win10</code> snapshot. Where Windows 11 places printer settings in different menus, those navigation differences are noted during the relevant steps.
+                </p>
+              </div>
+              <div class="equipment-item">
+                <h3 class="equipment-item-title">Access Privileges &amp; Storage</h3>
+                <p class="equipment-item-desc">
+                  Local Administrator account privileges to install printer ports, modify Print Spooler services, and adjust security/sharing settings, plus at least 100 MB of free disk space for in-box drivers and test output files.
+                </p>
+              </div>
+              <div class="equipment-item">
+                <h3 class="equipment-item-title">Built-in Windows Utilities</h3>
+                <p class="equipment-item-desc">
+                  Notepad, File Explorer, Control Panel, Services (<code>services.msc</code>), and Windows PowerShell — no third-party management tools required.
+                </p>
+              </div>
+              <div class="equipment-item">
+                <h3 class="equipment-item-title">Offline Drivers &amp; Test Folder</h3>
+                <p class="equipment-item-desc">
+                  No internet connection is required because the primary workflow relies entirely on built-in (in-box) Windows printer drivers (such as <code>Generic / Text Only</code> and <code>Microsoft Print to PDF</code>). All outputs are saved inside <code>C:\Lab_Printer</code>.
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <!-- 4. Technical Background -->
+          <article id="section-4" class="case-section">
+            <div class="case-section-header">
+              <span class="case-section-num">04</span>
+              <h2 class="case-section-title">Technical Background</h2>
+            </div>
+            <div class="equipment-grid">
+              <div class="equipment-item">
+                <h3 class="equipment-item-title">Windows Print Spooler &amp; Spool Files</h3>
+                <p class="equipment-item-desc">
+                  When a document is printed, the <code>Print Spooler</code> service queues job metadata and rendered data as temporary <code>.SHD</code> and <code>.SPL</code> files in <code>C:\Windows\System32\spool\PRINTERS</code> before sending them to the target port.
+                </p>
+              </div>
+              <div class="equipment-item">
+                <h3 class="equipment-item-title">Properties vs. Preferences Menus</h3>
+                <p class="equipment-item-desc">
+                  IT Support distinguishes between <strong>Properties</strong> (object summary), <strong>Printer properties</strong> (admin-level ports, sharing, security, and Printing Defaults), and <strong>Printing preferences</strong> (per-user layout defaults such as paper size).
+                </p>
+              </div>
+              <div class="equipment-item">
+                <h3 class="equipment-item-title">Standard TCP/IP Port (RAW vs. LPR)</h3>
+                <p class="equipment-item-desc">
+                  Network printers typically communicate via <strong>RAW (TCP 9100)</strong> or <strong>LPR (TCP 515)</strong>. In simulated labs without real devices, disabling SNMP status monitoring prevents Windows from falsely reporting an unreachable printer as offline during configuration exercises.
+                </p>
+              </div>
+              <div class="equipment-item">
+                <h3 class="equipment-item-title">RFC 5737 Test Addresses &amp; Pooling</h3>
+                <p class="equipment-item-desc">
+                  Documentation-reserved IPv4 addresses (<code>192.0.2.50</code> and <code>192.0.2.51</code>) safely represent two network endpoints without colliding with live LAN devices. <strong>Printer pooling</strong> binds multiple identical ports to one logical printer queue to distribute jobs across devices.
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <!-- 5. Implementation Steps -->
+          <article id="section-5" class="case-section">
+            <div class="case-section-header">
+              <span class="case-section-num">05</span>
+              <h2 class="case-section-title">Implementation Steps</h2>
+            </div>
+            <ol class="step-list">
+              <li class="step-item">
+                <span class="step-badge">1</span>
+                <div class="step-content">
+                  <h4>Step 1: Prepare Lab Environment &amp; Test Folder</h4>
+                  <p>
+                    Start the isolated VM <code>Win10-Lab-ITSupport</code> from the baseline snapshot <code>Clean-Install-Verified-Win10</code>, log in with a local Administrator account, and create the output directory <code>C:\Lab_Printer</code> in File Explorer.
+                  </p>
+                </div>
+              </li>
+              <li class="step-item">
+                <span class="step-badge">2</span>
+                <div class="step-content">
+                  <h4>Step 2: Configure Local Virtual Printers &amp; Global Paper Defaults</h4>
+                  <p>
+                    Verify the built-in <code>Microsoft Print to PDF</code> printer and add a local file-output printer named <code>PRN-LAB-FILE01</code>. Use Notepad to test virtual printing into <code>.pdf</code> and <code>.prn</code> files stored in <code>C:\Lab_Printer</code>, and set the global default paper size to <code>A4</code> through <strong>Printing Defaults</strong> on <code>PRN-LAB-FILE01</code>.
+                  </p>
+                </div>
+              </li>
+              <li class="step-item">
+                <span class="step-badge">3</span>
+                <div class="step-content">
+                  <h4>Step 3: Deploy Simulated Network Printers</h4>
+                  <p>
+                    Create Standard TCP/IP Ports pointing to RFC 5737 test addresses <code>192.0.2.50</code> and <code>192.0.2.51</code> using the in-box <code>Generic / Text Only</code> driver. Name the printers <code>PRN-LAB-NET01</code> and <code>PRN-LAB-NET02</code>, review <strong>RAW (TCP 9100)</strong> versus <strong>LPR (TCP 515)</strong> port protocol settings, disable SNMP status checks, and verify both objects via PowerShell.
+                  </p>
+                </div>
+              </li>
+              <li class="step-item">
+                <span class="step-badge">4</span>
+                <div class="step-content">
+                  <h4>Step 4: Configure Metadata, Spooling &amp; Security Permissions</h4>
+                  <p>
+                    Open <strong>Printer properties</strong> on <code>PRN-LAB-NET01</code> to populate descriptive metadata (location and comment), review spooling and scheduling behavior, and inspect role-based printing permissions under the Security tab.
+                  </p>
+                </div>
+              </li>
+              <li class="step-item">
+                <span class="step-badge">5</span>
+                <div class="step-content">
+                  <h4>Step 5: Enable Printer Pooling Across Simulated IP Ports</h4>
+                  <p>
+                    Demonstrate logical load distribution by enabling <strong>printer pooling</strong> across both configured IP ports (<code>192.0.2.50</code> and <code>192.0.2.51</code>) using compatible driver configurations.
+                  </p>
+                </div>
+              </li>
+              <li class="step-item">
+                <span class="step-badge">6</span>
+                <div class="step-content">
+                  <h4>Step 6: Configure Printer Sharing &amp; Firewall Verification</h4>
+                  <p>
+                    Share <code>PRN-LAB-SHARE01</code> locally to inspect access through <code>\\localhost</code>, then verify the active Windows network profile and inbound <code>SMB-In</code> firewall rules needed for network printer sharing.
+                  </p>
+                </div>
+              </li>
+              <li class="step-item">
+                <span class="step-badge">7</span>
+                <div class="step-content">
+                  <h4>Step 7: Simulate Stuck Print Jobs &amp; Reset Print Spooler</h4>
+                  <p>
+                    Generate paused/stuck print jobs against a non-responsive simulated endpoint, inspect the resulting <code>.SPL</code> and <code>.SHD</code> spool files, then stop the <code>Print Spooler</code> service, clear stale queue files, and restart the service cleanly.
+                  </p>
+                </div>
+              </li>
+              <li class="step-item">
+                <span class="step-badge">8</span>
+                <div class="step-content">
+                  <h4>Step 8: Export Audit Log, Ordered Cleanup &amp; Snapshot Rollback</h4>
+                  <p>
+                    Save a final PowerShell inventory audit to <code>C:\Lab_Printer\03_final_printer_audit.txt</code>. Remove test objects in the required order — delete <code>PRN-LAB-*</code> printer objects <em>before</em> deleting <code>IP_192.0.2.*</code> ports — and optionally revert to <code>Clean-Install-Verified-Win10</code> to leave the VM clean.
+                  </p>
+                </div>
+              </li>
+            </ol>
+            <div class="verification-notice" style="margin-top: 1.15rem;" role="note">
+              <em>Windows 11 Note:</em> In Windows 11, printer management shortcuts live under <strong>Settings &rarr; Bluetooth &amp; devices &rarr; Printers &amp; scanners</strong> rather than the classic Windows 10 Control Panel path, though <code>services.msc</code>, <code>Print Spooler</code> behavior, and PowerShell cmdlets operate consistently.
+            </div>
+          </article>
+
+          <!-- 6. Potential Printing Issues -->
+          <article id="section-6" class="case-section">
+            <div class="case-section-header">
+              <span class="case-section-num">06</span>
+              <h2 class="case-section-title">Potential Printing Issues</h2>
+            </div>
+            <p style="margin-bottom: 0.85rem;">
+              The following issues represent common Windows printing faults addressed conceptually and in lab simulations. They are included as diagnostic study scenarios:
+            </p>
+            <ul class="case-list">
+              <li><strong>Issue A — Stuck Print Jobs Blocking Queue:</strong> Corrupted or paused jobs remain frozen in the queue and prevent subsequent jobs from processing.</li>
+              <li><strong>Issue B — False "Offline" Status on TCP/IP Printer:</strong> SNMP status queries fail or time out, causing Windows to mark a reachable or test TCP/IP printer as offline.</li>
+              <li><strong>Issue C — Port Protocol Mismatch (RAW vs. LPR):</strong> A print server expects LPR (TCP 515) or RAW (TCP 9100), causing jobs sent over the wrong protocol or queue name to stall.</li>
+              <li><strong>Issue D — Shared Printer Inaccessible:</strong> Client devices cannot reach a shared printer because the host network profile is set to Public or inbound <code>SMB-In</code> firewall rules are disabled.</li>
+              <li><strong>Issue E — Port Deletion Blocked During Cleanup:</strong> Attempting to remove an <code>IP_192.0.2.*</code> port fails while a <code>PRN-LAB-*</code> printer object is still bound to that port.</li>
+            </ul>
+          </article>
+
+          <!-- 7. Troubleshooting Reference -->
+          <article id="section-7" class="case-section">
+            <div class="case-section-header">
+              <span class="case-section-num">07</span>
+              <h2 class="case-section-title">Troubleshooting Reference</h2>
+            </div>
+            <div class="diag-table-wrap">
+              <table class="diag-table">
+                <thead>
+                  <tr>
+                    <th scope="col">Observed Symptom</th>
+                    <th scope="col">Diagnostic Check</th>
+                    <th scope="col">Corrective Action</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Queue frozen with stuck jobs</td>
+                    <td>Check <code>Print Spooler</code> status in <code>services.msc</code> and inspect <code>System32\spool\PRINTERS</code> for locked files.</td>
+                    <td>Stop <code>Spooler</code>, delete stale <code>.SPL</code> and <code>.SHD</code> files, restart the service, and resend a clean test job.</td>
+                  </tr>
+                  <tr>
+                    <td>TCP/IP printer stays "Offline"</td>
+                    <td>Inspect Standard TCP/IP Port configuration, protocol selection, and SNMP Status Enabled checkbox.</td>
+                    <td>Confirm IP address, match RAW (TCP 9100) or LPR (TCP 515) settings, and disable SNMP when diagnosing or simulating non-SNMP targets.</td>
+                  </tr>
+                  <tr>
+                    <td>Users keep printing on wrong paper size</td>
+                    <td>Compare user-level <strong>Printing preferences</strong> against global <strong>Printing Defaults</strong> in Printer properties.</td>
+                    <td>Set <code>A4</code> inside <strong>Printing Defaults</strong> under Printer properties so new user profiles inherit the correct default.</td>
+                  </tr>
+                  <tr>
+                    <td>Shared printer unreachable over LAN/localhost</td>
+                    <td>Verify printer sharing settings, Windows network profile, and inbound <code>SMB-In</code> firewall rules.</td>
+                    <td>Enable sharing on the intended object, confirm appropriate network profile (e.g., Private), and allow required File and Printer Sharing (<code>SMB-In</code>) rules.</td>
+                  </tr>
+                  <tr>
+                    <td>Cannot delete Standard TCP/IP port</td>
+                    <td>Check which printer objects still reference the port in GUI or via PowerShell.</td>
+                    <td>Delete or reassign every bound <code>PRN-LAB-*</code> printer first, then delete the unused <code>IP_192.0.2.*</code> port.</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <p style="margin-top: 1.35rem; margin-bottom: 0.65rem;">
+              Structured troubleshooting sequence:
+            </p>
+            <ol style="list-style: decimal; padding-left: 1.4rem; display: grid; gap: 0.35rem; font-size: 0.95rem; line-height: 1.6; color: var(--color-slate-700);">
+              <li>Confirm whether the issue affects one user/application or all print jobs on the system.</li>
+              <li>Inspect the printer object status, active queue, and global vs. user paper defaults.</li>
+              <li>Verify port type, IP address, protocol (RAW/LPR), and SNMP status.</li>
+              <li>Check sharing permissions, network profile, and <code>SMB-In</code> firewall rules for shared printers.</li>
+              <li>Reset <code>Print Spooler</code> and clear orphaned <code>.SPL</code>/<code>.SHD</code> files if jobs remain locked.</li>
+              <li>Run a clean verification print and log the outcome in the audit file.</li>
+            </ol>
+          </article>
+
+          <!-- 8. Testing & Results -->
+          <article id="section-8" class="case-section">
+            <div class="case-section-header">
+              <span class="case-section-num">08</span>
+              <h2 class="case-section-title">Testing &amp; Results</h2>
+            </div>
+            <p style="margin-bottom: 0.85rem;">
+              Use the following checklist to document verified outcomes from the completed lab run:
+            </p>
+            <ul class="case-list">
+              <li><strong>Local Virtual Output:</strong> Confirm <code>Microsoft Print to PDF</code> and <code>PRN-LAB-FILE01</code> generate valid <code>.pdf</code> and <code>.prn</code> files inside <code>C:\Lab_Printer</code>, with <code>A4</code> set globally via Printing Defaults.</li>
+              <li><strong>Simulated Network Printers:</strong> Confirm <code>PRN-LAB-NET01</code> and <code>PRN-LAB-NET02</code> are visible in both GUI and PowerShell with their respective <code>192.0.2.50</code> / <code>192.0.2.51</code> ports and <code>Generic / Text Only</code> driver.</li>
+              <li><strong>Advanced Properties &amp; Pooling:</strong> Record metadata, spooling/scheduling, security permissions, and dual-port printer pooling configuration.</li>
+              <li><strong>Sharing &amp; Firewall Check:</strong> Record <code>PRN-LAB-SHARE01</code> sharing behavior via <code>\\localhost</code>, active network profile, and <code>SMB-In</code> rule state.</li>
+              <li><strong>Spooler Recovery:</strong> Record confirmation that locked <code>.SPL</code>/<code>.SHD</code> files were cleared and <code>Print Spooler</code> restarted cleanly.</li>
+              <li><strong>Audit &amp; Cleanup:</strong> Save PowerShell inventory evidence in <code>C:\Lab_Printer\03_final_printer_audit.txt</code> and confirm ordered deletion of <code>PRN-LAB-*</code> printers before <code>IP_192.0.2.*</code> ports.</li>
+            </ul>
+            <div class="verification-notice" style="margin-top: 1.15rem;" role="note">
+              <strong>Documentation Availability Notice</strong>
+              Actual audit outputs, incident report PDF (<code>printer-spooler-incident-report.pdf</code>), and lab screenshots should be attached only after direct verification from the completed VM run. Do not mark an item as verified until evidence has been captured.
+            </div>
+          </article>
+
+          <!-- 9. Documentation Gallery -->
+          <article id="section-9" class="case-section">
+            <div class="case-section-header">
+              <span class="case-section-num">09</span>
+              <h2 class="case-section-title">Documentation Gallery</h2>
+            </div>
+            <p style="margin-bottom: 1rem;">
+              Suggested evidence slots for actual screenshots captured from <code>Win10-Lab-ITSupport</code> during the lab exercise:
+            </p>
+            <div class="gallery-grid">
+              <figure class="gallery-card" data-lightbox-item data-title="Figure 1 — Lab Folder &amp; Local Virtual Printers" data-caption="Screenshot showing C:\Lab_Printer with generated .pdf/.prn outputs and PRN-LAB-FILE01 global A4 default configuration.">
+                <div class="gallery-preview-box">
+                  <i data-lucide="folder" aria-hidden="true"></i>
+                  <span class="gallery-preview-tag">[Placeholder: assets/images/printer/01-lab-folder-and-local-printers.png]</span>
+                </div>
+                <figcaption class="gallery-caption-box">
+                  <span class="gallery-caption-title">Figure 1 — Lab Folder &amp; Local Virtual Printers</span>
+                  <span class="gallery-caption-text">Screenshot showing <code>C:\Lab_Printer</code> with <code>.pdf</code>/<code>.prn</code> outputs and <code>PRN-LAB-FILE01</code> configuration.</span>
+                </figcaption>
+              </figure>
+
+              <figure class="gallery-card" data-lightbox-item data-title="Figure 2 — Simulated TCP/IP Network Printers" data-caption="Screenshot showing Standard TCP/IP Port setup for PRN-LAB-NET01 and PRN-LAB-NET02 on 192.0.2.50 and 192.0.2.51 with SNMP disabled.">
+                <div class="gallery-preview-box">
+                  <i data-lucide="printer" aria-hidden="true"></i>
+                  <span class="gallery-preview-tag">[Placeholder: assets/images/printer/02-tcpip-network-printer-config.png]</span>
+                </div>
+                <figcaption class="gallery-caption-box">
+                  <span class="gallery-caption-title">Figure 2 — Simulated TCP/IP Network Printers</span>
+                  <span class="gallery-caption-text">Standard TCP/IP Port settings (RAW/LPR, SNMP disabled) for <code>PRN-LAB-NET01</code> and <code>PRN-LAB-NET02</code>.</span>
+                </figcaption>
+              </figure>
+
+              <figure class="gallery-card" data-lightbox-item data-title="Figure 3 — Advanced Properties &amp; Printer Pooling" data-caption="Screenshot showing metadata, spooling, security permissions, and dual-port printer pooling enabled across both IP ports.">
+                <div class="gallery-preview-box">
+                  <i data-lucide="layers" aria-hidden="true"></i>
+                  <span class="gallery-preview-tag">[Placeholder: assets/images/printer/03-advanced-properties-pooling.png]</span>
+                </div>
+                <figcaption class="gallery-caption-box">
+                  <span class="gallery-caption-title">Figure 3 — Advanced Properties &amp; Printer Pooling</span>
+                  <span class="gallery-caption-text">Printer properties metadata, security permissions, and pooling across both test IP ports.</span>
+                </figcaption>
+              </figure>
+
+              <figure class="gallery-card" data-lightbox-item data-title="Figure 4 — Sharing &amp; SMB-In Firewall Check" data-caption="Screenshot showing PRN-LAB-SHARE01 accessed via \\localhost alongside network profile and SMB-In firewall rule checks.">
+                <div class="gallery-preview-box">
+                  <i data-lucide="shield" aria-hidden="true"></i>
+                  <span class="gallery-preview-tag">[Placeholder: assets/images/printer/04-sharing-firewall-check.png]</span>
+                </div>
+                <figcaption class="gallery-caption-box">
+                  <span class="gallery-caption-title">Figure 4 — Sharing &amp; SMB-In Firewall Check</span>
+                  <span class="gallery-caption-text">Verification of <code>PRN-LAB-SHARE01</code> sharing, network profile, and inbound <code>SMB-In</code> rules.</span>
+                </figcaption>
+              </figure>
+
+              <figure class="gallery-card" data-lightbox-item data-title="Figure 5 — Spooler Reset &amp; Stuck Job Cleanup" data-caption="Screenshot showing .SPL/.SHD spool file inspection and Print Spooler restart in services.msc or PowerShell.">
+                <div class="gallery-preview-box">
+                  <i data-lucide="settings" aria-hidden="true"></i>
+                  <span class="gallery-preview-tag">[Placeholder: assets/images/printer/05-spooler-reset-stuck-job.png]</span>
+                </div>
+                <figcaption class="gallery-caption-box">
+                  <span class="gallery-caption-title">Figure 5 — Spooler Reset &amp; Stuck Job Cleanup</span>
+                  <span class="gallery-caption-text">Inspecting <code>.SPL</code>/<code>.SHD</code> spool files and restarting the <code>Print Spooler</code> service.</span>
+                </figcaption>
+              </figure>
+
+              <figure class="gallery-card" data-lightbox-item data-title="Figure 6 — PowerShell Audit &amp; Clean Removal" data-caption="Screenshot showing 03_final_printer_audit.txt output and ordered deletion of PRN-LAB-* printers before IP_192.0.2.* ports.">
+                <div class="gallery-preview-box">
+                  <i data-lucide="terminal" aria-hidden="true"></i>
+                  <span class="gallery-preview-tag">[Placeholder: assets/images/printer/06-powershell-audit-cleanup.png]</span>
+                </div>
+                <figcaption class="gallery-caption-box">
+                  <span class="gallery-caption-title">Figure 6 — PowerShell Audit &amp; Clean Removal</span>
+                  <span class="gallery-caption-text">Final inventory audit (<code>03_final_printer_audit.txt</code>) and ordered cleanup verification.</span>
+                </figcaption>
+              </figure>
+            </div>
+            <div class="verification-notice" style="margin-top: 1.25rem;" role="note">
+              <em>Note: Documentation images should be actual screenshots captured from the completed lab practice, not illustrative images presented as personal evidence.</em>
+            </div>
+          </article>
+
+          <!-- 10. Lessons Learned -->
+          <article id="section-10" class="case-section">
+            <div class="case-section-header">
+              <span class="case-section-num">10</span>
+              <h2 class="case-section-title">Lessons Learned</h2>
+            </div>
+            <ul class="case-list">
+              <li><strong>Standardized Naming Simplifies Support:</strong> Prefixing lab objects cleanly (<code>PRN-LAB-FILE01</code>, <code>PRN-LAB-NET01</code>, <code>PRN-LAB-SHARE01</code>) makes audits, permissions reviews, and cleanup unambiguous.</li>
+              <li><strong>In-Box Drivers Enable Offline Testing:</strong> Windows built-in drivers allow full simulation of queues, ports, sharing, and pooling inside an isolated VM without internet access or physical hardware.</li>
+              <li><strong>Menu Context Matters:</strong> Knowing the difference between per-user <strong>Printing preferences</strong> and global <strong>Printing Defaults</strong> prevents recurring paper-size or layout tickets.</li>
+              <li><strong>Clear Spooler Files Before Reinstalling:</strong> Most frozen print queues resolve cleanly by stopping <code>Print Spooler</code> and removing stuck <code>.SPL</code>/<code>.SHD</code> files instead of reinstalling drivers.</li>
+              <li><strong>Respect Dependency Order on Cleanup:</strong> Always delete bound printer objects before removing their Standard TCP/IP ports, and rely on baseline VM snapshots for clean rollbacks.</li>
+            </ul>
+          </article>
+
+          <!-- Related Learning -->
+          <article id="related-learning" class="case-section">
+            <div class="case-section-header">
+              <h2 class="case-section-title">Related Learning</h2>
+            </div>
+            <p style="margin-bottom: 0.85rem;">
+              This virtualized lab builds a foundation for hands-on physical printer support, including:
+            </p>
+            <ul class="case-list">
+              <li>Physical USB and Ethernet/Wi-Fi printer setup in office environments.</li>
+              <li>Ink tank/cartridge maintenance, nozzle checks, and print head cleaning routines.</li>
+              <li>Paper pickup roller inspection and paper-jam clearing procedures.</li>
+              <li>Installing vendor-specific PCL/PostScript drivers and print management consoles.</li>
+            </ul>
+          </article>
+
+          <!-- Previous / Next Case Study Navigation -->
+          <nav class="project-pager" aria-label="Case study navigation">
+            <a href="windows-installation.html" class="pager-link">
+              <span class="pager-direction">
+                <i data-lucide="arrow-left" aria-hidden="true"></i>
+                <span>Previous Case Study</span>
+              </span>
+              <span class="pager-title">Windows 10 Installation Using Oracle VM VirtualBox</span>
+            </a>
+            <a href="network-configuration.html" class="pager-link pager-link--next">
+              <span class="pager-direction">
+                <span>Next Case Study</span>
+                <i data-lucide="arrow-right" aria-hidden="true"></i>
+              </span>
+              <span class="pager-title">Small Office Network Configuration &amp; Troubleshooting Simulation</span>
+            </a>
+          </nav>
+        </div>
+
+        <!-- Sticky Sidebar Table of Contents -->
+        <aside class="case-study-sidebar" aria-label="Case study sections">
+          <div class="toc-card">
+            <h2 class="toc-title">Page Contents</h2>
+            <ol class="toc-list">
+              <li><a href="#section-1" class="toc-link"><span class="toc-num">01</span><span>Project Overview</span></a></li>
+              <li><a href="#section-2" class="toc-link"><span class="toc-num">02</span><span>Learning Objectives &amp; Outcomes</span></a></li>
+              <li><a href="#section-3" class="toc-link"><span class="toc-num">03</span><span>Lab Requirements &amp; Preparation</span></a></li>
+              <li><a href="#section-4" class="toc-link"><span class="toc-num">04</span><span>Technical Background</span></a></li>
+              <li><a href="#section-5" class="toc-link"><span class="toc-num">05</span><span>Implementation Steps</span></a></li>
+              <li><a href="#section-6" class="toc-link"><span class="toc-num">06</span><span>Potential Printing Issues</span></a></li>
+              <li><a href="#section-7" class="toc-link"><span class="toc-num">07</span><span>Troubleshooting Reference</span></a></li>
+              <li><a href="#section-8" class="toc-link"><span class="toc-num">08</span><span>Testing &amp; Results</span></a></li>
+              <li><a href="#section-9" class="toc-link"><span class="toc-num">09</span><span>Documentation Gallery</span></a></li>
+              <li><a href="#section-10" class="toc-link"><span class="toc-num">10</span><span>Lessons Learned</span></a></li>
+            </ol>
+            <div style="margin-top: 0.75rem; padding-top: 0.75rem; border-top: 1px solid var(--color-slate-100);">
+              <a href="#related-learning" class="toc-link">
+                <i data-lucide="compass" style="width: 15px; height: 15px; color: var(--color-blue-600); flex-shrink: 0;" aria-hidden="true"></i>
+                <span>Related Learning</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="sidebar-doc-card">
+            <h2 class="toc-title">Related Document</h2>
+            <p style="font-size: 0.85rem; color: var(--color-slate-600); margin-bottom: 0.85rem;">
+              Printer troubleshooting &amp; incident report entry (<code>printer-spooler-incident-report.pdf</code>) stored in the documentation repository.
+            </p>
+            <a href="../pages/documentation.html" class="btn btn--outline-dark btn--sm" style="width: 100%;">
+              <i data-lucide="file-text" aria-hidden="true"></i>
+              <span>Open Documentation Page</span>
+            </a>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <!-- ====================================================================
+       FOOTER
+       ==================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-brand">Rizwanda — IT Support &amp; Technical Support Portfolio</p>
+          <p class="footer-text">
+            A personal technical portfolio showcasing IT knowledge, practical exercises, troubleshooting case studies, and technical documentation.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Navigation</h3>
+          <ul class="footer-links">
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="../pages/about.html">About Me</a></li>
+            <li><a href="../pages/projects.html">Projects</a></li>
+            <li><a href="../pages/skills.html">Technical Skills</a></li>
+            <li><a href="../pages/documentation.html">Documentation</a></li>
+            <li><a href="../pages/contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Featured Case Studies</h3>
+          <ul class="footer-links">
+            <li><a href="pc-hardware.html">PC Hardware &amp; Maintenance</a></li>
+            <li><a href="windows-installation.html">Windows Installation &amp; Configuration</a></li>
+            <li><a href="printer-troubleshooting.html">Printer Troubleshooting</a></li>
+            <li><a href="network-configuration.html">Network Configuration</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 Rizwanda. All rights reserved.</span>
+        <span>Built with HTML5, CSS3, and Vanilla JavaScript.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- External Icon Library & Modular JavaScript -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="../js/navigation.js"></script>
+  <script src="../js/lightbox.js"></script>
+  <script src="../js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="IT Support SOP &amp; checklist study by Rizwanda: Workstation Access Hygiene &amp; Structured Data Backup Procedure — least-privilege local accounts, Windows Defender and Firewall verification, security update checks, and verified pre-service backups.">
+  <meta name="author" content="Rizwanda">
+  <title>IT Security &amp; Data Backup | Rizwanda — IT Support &amp; Technical Support Portfolio</title>
+
+  <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet">
+
+  <!-- Stylesheets (Relative Paths from projects/) -->
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+  <link rel="stylesheet" href="../css/projects.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- ====================================================================
+       SITE HEADER & NAVIGATION
+       ==================================================================== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="../index.html" class="brand-logo" aria-label="Rizwanda — IT Support &amp; Technical Support Portfolio Home">
+        <span class="brand-icon" aria-hidden="true">
+          <i data-lucide="server"></i>
+        </span>
+        <span>
+          Rizwanda
+          <span class="brand-subtitle">IT Support &amp; Technical Support Portfolio</span>
+        </span>
+      </a>
+
+      <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle navigation menu">
+        <i data-lucide="menu"></i>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="../index.html" class="nav-link">Home</a></li>
+          <li><a href="../pages/about.html" class="nav-link">About</a></li>
+          <li><a href="../pages/projects.html" class="nav-link active" aria-current="page">Projects</a></li>
+          <li><a href="../pages/skills.html" class="nav-link">Skills</a></li>
+          <li><a href="../pages/documentation.html" class="nav-link">Documentation</a></li>
+          <li><a href="../pages/contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- ====================================================================
+         PAGE HEADER
+         ==================================================================== -->
+    <section class="page-header" aria-labelledby="project-title">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="../index.html">Home</a>
+          <span aria-hidden="true">/</span>
+          <a href="../pages/projects.html">Projects</a>
+          <span aria-hidden="true">/</span>
+          <span>IT Security &amp; Data Backup</span>
+        </nav>
+        <h1 id="project-title" class="page-title">Workstation Access Hygiene &amp; Structured Data Backup Procedure</h1>
+        <p class="page-description">
+          A repeatable endpoint security baseline and pre-maintenance data backup workflow covering local account privilege separation, Windows Defender &amp; Firewall checks, security update reviews, and verified user file backups.
+        </p>
+      </div>
+    </section>
+
+    <!-- Metadata Strip -->
+    <div class="project-meta-strip">
+      <div class="container meta-strip-grid">
+        <div class="meta-strip-item">
+          <span class="meta-strip-label">Project Type</span>
+          <span class="meta-strip-value">SOP Study &amp; Checklist Practice</span>
+        </div>
+        <div class="meta-strip-item">
+          <span class="meta-strip-label">Practice Category</span>
+          <span class="meta-strip-value">06. IT Security &amp; Data Backup</span>
+        </div>
+        <div class="meta-strip-item">
+          <span class="meta-strip-label">Focus Areas</span>
+          <span class="meta-strip-value">Access Hygiene, Firewall &amp; File Backup</span>
+        </div>
+        <div class="meta-strip-item">
+          <span class="meta-strip-label">Documentation File</span>
+          <span class="meta-strip-value">security-backup-checklist.xlsx</span>
+        </div>
+        <div class="meta-strip-item">
+          <span class="meta-strip-label">Evidence Status</span>
+          <span class="meta-strip-value">Documentation in Preparation</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ====================================================================
+         CASE STUDY CONTENT (10 SECTIONS + RELATED LEARNING)
+         ==================================================================== -->
+    <section class="section">
+      <div class="container case-study-layout">
+        <div class="case-study-main">
+          <!-- 1. Project Overview -->
+          <article id="section-1" class="case-section">
+            <div class="case-section-header">
+              <span class="case-section-num">01</span>
+              <h2 class="case-section-title">Project Overview</h2>
+            </div>
+            <p>
+              Front-line IT Support plays an essential role in protecting workstation data against accidental deletion, unauthorized system changes, and common malware threats. This workflow study outlines a repeatable endpoint security hygiene and pre-maintenance backup procedure intended for routine health audits or preparations before OS reinstallations and drive servicing.
+            </p>
+            <p>
+              The procedure focuses on foundational, verifiable controls: separating everyday Standard User accounts from password-protected Administrator accounts, verifying Windows Defender and Windows Defender Firewall status, reviewing pending security updates, and confirming complete user folder backups before modifying system partitions or profiles.
+            </p>
+            <p>
+              It aligns directly with the planned Excel template <code>security-backup-checklist.xlsx</code> as part of my independent IT Support learning.
+            </p>
+          </article>
+
+          <!-- 2. Project Objectives -->
+          <article id="section-2" class="case-section">
+            <div class="case-section-header">
+              <span class="case-section-num">02</span>
+              <h2 class="case-section-title">Project Objectives</h2>
+            </div>
+            <ul class="case-list">
+              <li><strong>Enforce Least-Privilege Workstation Accounts:</strong> Configure daily operator profiles as Standard Users while reserving password-protected Administrator accounts for authorized IT maintenance.</li>
+              <li><strong>Verify Endpoint Protection Baseline:</strong> Confirm Windows Security real-time antivirus scanning, security intelligence definitions, pending OS security updates, and Windows Defender Firewall profiles (Domain, Private, Public) are checked and enabled where appropriate.</li>
+              <li><strong>Prevent Data Loss Before Maintenance:</strong> Identify and back up critical user directories (<code>Documents</code>, <code>Desktop</code>, <code>Downloads</code>, <code>Pictures</code>, and custom work folders) prior to system repairs.</li>
+              <li><strong>Validate Backup Integrity:</strong> Verify file counts, total folder sizes, and sample document readability on the destination storage rather than assuming copy completion.</li>
+            </ul>
+          </article>
+
+          <!-- 3. Tools & Equipment -->
+          <article id="section-3" class="case-section">
+            <div class="case-section-header">
+              <span class="case-section-num">03</span>
+              <h2 class="case-section-title">Tools &amp; Equipment</h2>
+            </div>
+            <div class="equipment-grid">
+              <div class="equipment-item">
+                <h3 class="equipment-item-title">Windows Security &amp; Firewall Console</h3>
+                <p class="equipment-item-desc">
+                  Built-in Virus &amp; Threat Protection, Account Protection, Windows Update, and Windows Defender Firewall with Advanced Security.
+                </p>
+              </div>
+              <div class="equipment-item">
+                <h3 class="equipment-item-title">Local Users &amp; Groups / Account Settings</h3>
+                <p class="equipment-item-desc">
+                  Windows Settings &rarr; Accounts and <code>net user</code> / <code>net localgroup</code> across editions, plus <code>lusrmgr.msc</code> on supported Windows Pro/Enterprise editions for verifying privilege levels.
+                </p>
+              </div>
+              <div class="equipment-item">
+                <h3 class="equipment-item-title">Dedicated External Backup Drive</h3>
+                <p class="equipment-item-desc">
+                  Formatted external HDD/SSD (NTFS or exFAT) or designated network share organized with date-stamped backup folders (<code>YYYY-MM-DD_Hostname_User</code>).
+                </p>
+              </div>
+              <div class="equipment-item">
+                <h3 class="equipment-item-title">Robocopy / File Explorer Verification</h3>
+                <p class="equipment-item-desc">
+                  Command-line <code>robocopy</code> (with copy logging) or structured folder comparison in File Explorer to transfer user directories and catch skipped or locked files.
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <!-- 4. Technical Background -->
+          <article id="section-4" class="case-section">
+            <div class="case-section-header">
+              <span class="case-section-num">04</span>
+              <h2 class="case-section-title">Technical Background</h2>
+            </div>
+            <div class="equipment-grid">
+              <div class="equipment-item">
+                <h3 class="equipment-item-title">Principle of Least Privilege</h3>
+                <p class="equipment-item-desc">
+                  Running a daily workstation under a <strong>Standard User</strong> account ensures that untrusted installers or scripts prompt for User Account Control (UAC) elevation instead of silently modifying system directories or registry settings.
+                </p>
+              </div>
+              <div class="equipment-item">
+                <h3 class="equipment-item-title">Host Antivirus &amp; Firewall</h3>
+                <p class="equipment-item-desc">
+                  <strong>Microsoft Defender Antivirus</strong> scans files and running processes for threats, while a host-based <strong>firewall</strong> inspects inbound and outbound packets across Domain, Private, and Public profiles to block unsolicited connections.
+                </p>
+              </div>
+              <div class="equipment-item">
+                <h3 class="equipment-item-title">Security Updates &amp; Patch Hygiene</h3>
+                <p class="equipment-item-desc">
+                  Cumulative OS updates and security intelligence definitions address known vulnerabilities. Recording patch status before maintenance helps separate pre-existing issues from post-service changes.
+                </p>
+              </div>
+              <div class="equipment-item">
+                <h3 class="equipment-item-title">Backup Verification &amp; 3-2-1 Concept</h3>
+                <p class="equipment-item-desc">
+                  As a general reference, the <strong>3-2-1 rule</strong> recommends 3 copies of important data on 2 storage media types, with 1 copy off-site. Even for routine pre-service backups, a copy is only reliable after counts, sizes, and sample files are verified.
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <!-- 5. Implementation Steps -->
+          <article id="section-5" class="case-section">
+            <div class="case-section-header">
+              <span class="case-section-num">05</span>
+              <h2 class="case-section-title">Implementation Steps</h2>
+            </div>
+            <ol class="step-list">
+              <li class="step-item">
+                <span class="step-badge">1</span>
+                <div class="step-content">
+                  <h4>Step 1: User Data Inventory &amp; Custom Folder Check</h4>
+                  <p>
+                    Review standard profile folders (<code>C:\Users\&lt;username&gt;\Documents</code>, <code>Desktop</code>, <code>Downloads</code>, and <code>Pictures</code>) and confirm directly with the user whether active files reside outside the profile (such as <code>D:\Work</code> or root-level directories).
+                  </p>
+                </div>
+              </li>
+              <li class="step-item">
+                <span class="step-badge">2</span>
+                <div class="step-content">
+                  <h4>Step 2: Structured Backup Execution &amp; Integrity Check</h4>
+                  <p>
+                    Confirm adequate destination free space, then copy user directories into a labeled backup folder (<code>YYYY-MM-DD_Hostname_User</code>) using File Explorer or logged <code>robocopy</code> without deleting the source. Compare file counts and byte sizes, review any skipped-file warnings, and test-open sample non-sensitive Office/PDF files.
+                  </p>
+                </div>
+              </li>
+              <li class="step-item">
+                <span class="step-badge">3</span>
+                <div class="step-content">
+                  <h4>Step 3: Local Account Privilege Audit</h4>
+                  <p>
+                    Verify that a dedicated, password-protected IT Admin account exists, review active local accounts via Settings or <code>lusrmgr.msc</code> / <code>net user</code>, and plan everyday operator logins as Standard User accounts where application requirements allow.
+                  </p>
+                </div>
+              </li>
+              <li class="step-item">
+                <span class="step-badge">4</span>
+                <div class="step-content">
+                  <h4>Step 4: Antivirus, Firewall &amp; OS Update Verification</h4>
+                  <p>
+                    Open <strong>Windows Security</strong> to confirm real-time protection is active (or identify an authorized third-party antivirus), update security intelligence definitions, verify Windows Defender Firewall is enabled across Domain, Private, and Public profiles, and check pending patches in <strong>Windows Update</strong>.
+                  </p>
+                </div>
+              </li>
+              <li class="step-item">
+                <span class="step-badge">5</span>
+                <div class="step-content">
+                  <h4>Step 5: Checklist Logging &amp; User Sign-Off</h4>
+                  <p>
+                    Record source/destination paths, backup verification status, account/security check timestamps, pending items, and restoration confirmation inside <code>security-backup-checklist.xlsx</code>.
+                  </p>
+                </div>
+              </li>
+            </ol>
+            <div class="verification-notice" style="margin-top: 1.15rem;" role="note">
+              <em>Privacy Reminder:</em> Avoid opening personal or confidential document contents beyond checking folder paths, filenames, counts, and sample readability of non-sensitive files. Protect backup drives containing workplace data and remove temporary technician copies only after confirmed handover and authorization.
+            </div>
+          </article>
+
+          <!-- 6. Potential Security & Backup Gaps -->
+          <article id="section-6" class="case-section">
+            <div class="case-section-header">
+              <span class="case-section-num">06</span>
+              <h2 class="case-section-title">Potential Security &amp; Backup Gaps</h2>
+            </div>
+            <p style="margin-bottom: 1rem;">
+              The following scenarios represent common endpoint security and data protection gaps addressed by this procedure. They are included as diagnostic study material:
+            </p>
+            <div style="display: grid; gap: 1rem;">
+              <div class="equipment-item">
+                <h3 class="equipment-item-title">Gap A — Work Files Stored Outside Standard Profile Folders</h3>
+                <p class="equipment-item-desc" style="margin-bottom: 0.35rem;">
+                  <strong>Risk:</strong> Critical spreadsheets or project folders saved directly on <code>C:\</code> or <code>D:\Work</code> may be omitted if only <code>Documents</code> is copied.
+                </p>
+                <p class="equipment-item-desc">
+                  <strong>Review Focus:</strong> Inspect root drives and confirm recent working directories with the user before wiping or re-imaging any disk.
+                </p>
+              </div>
+
+              <div class="equipment-item">
+                <h3 class="equipment-item-title">Gap B — Shared Workstation Using Unprotected Admin Login</h3>
+                <p class="equipment-item-desc" style="margin-bottom: 0.35rem;">
+                  <strong>Risk:</strong> Everyday office PC configured with a single auto-login Administrator account allows unintended software installs or system modifications.
+                </p>
+                <p class="equipment-item-desc">
+                  <strong>Review Focus:</strong> Verify whether any legacy software truly requires elevation, then document the transition to a separate password-protected IT Admin account plus Standard User daily login.
+                </p>
+              </div>
+
+              <div class="equipment-item">
+                <h3 class="equipment-item-title">Gap C — Firewall or Protection Left Disabled</h3>
+                <p class="equipment-item-desc" style="margin-bottom: 0.35rem;">
+                  <strong>Risk:</strong> Host firewall or real-time protection left turned off after prior network or printer troubleshooting exposes the workstation to unnecessary network threats.
+                </p>
+                <p class="equipment-item-desc">
+                  <strong>Review Focus:</strong> Check whether an authorized third-party security suite manages protection before re-enabling Defender Firewall profiles and testing normal office app access.
+                </p>
+              </div>
+
+              <div class="equipment-item">
+                <h3 class="equipment-item-title">Gap D — Incomplete Copy Due to Locked Files or Low Space</h3>
+                <p class="equipment-item-desc" style="margin-bottom: 0.35rem;">
+                  <strong>Risk:</strong> Backup stops mid-transfer because an application locks an open file or the external drive runs out of free capacity.
+                </p>
+                <p class="equipment-item-desc">
+                  <strong>Review Focus:</strong> Check destination free space first, close active Office/mail/browser apps before copying, and inspect copy logs for skipped items.
+                </p>
+              </div>
+            </div>
+            <div class="verification-notice" style="margin-top: 1.15rem;" role="note">
+              <em>Note: These scenarios serve as procedural reference material and should not be presented as personally resolved workplace incidents unless they actually occurred.</em>
+            </div>
+          </article>
+
+          <!-- 7. Troubleshooting Reference -->
+          <article id="section-7" class="case-section">
+            <div class="case-section-header">
+              <span class="case-section-num">07</span>
+              <h2 class="case-section-title">Troubleshooting Reference</h2>
+            </div>
+            <div class="diag-table-wrap">
+              <table class="diag-table">
+                <thead>
+                  <tr>
+                    <th scope="col">Identified Risk / Gap</th>
+                    <th scope="col">Verification Step</th>
+                    <th scope="col">Possible Action</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>Custom folders outside <code>C:\Users</code></strong></td>
+                    <td>Inspect root drives (<code>C:\</code>, <code>D:\</code>) and ask about recent file paths in Excel/Word before wiping any drive.</td>
+                    <td>Include all non-system custom work folders in the backup manifest and verify file counts post-copy.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Daily login running as Administrator</strong></td>
+                    <td>Check account type in Settings &rarr; Accounts (<em>Family &amp; other users</em> on Win 10 / <em>Other users</em> on Win 11) or via <code>net localgroup Administrators</code>.</td>
+                    <td>Create/verify a dedicated IT Admin account with a strong password, confirm app compatibility, then switch the daily account to Standard User.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Windows Firewall profile turned off</strong></td>
+                    <td>Open Windows Security &rarr; Firewall &amp; network protection to inspect Domain, Private, and Public states and check for third-party providers.</td>
+                    <td>Re-enable Windows Defender Firewall where no managed replacement is active and confirm legitimate office apps remain functional.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Backup transfer skips open files</strong></td>
+                    <td>Review <code>robocopy</code> log output or File Explorer warnings to identify locked files (e.g., Excel, Outlook, browser databases).</td>
+                    <td>Close the related application cleanly, re-run the copy for missed files, and compare source/destination totals.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Windows Update fails or stays pending</strong></td>
+                    <td>Inspect update history error code, free disk space on <code>C:</code>, and network connectivity.</td>
+                    <td>Record the exact error code, confirm free space, complete any pending restart, and re-check for updates.</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <p style="margin-top: 1.35rem; margin-bottom: 0.65rem;">
+              Structured pre-maintenance verification sequence:
+            </p>
+            <ol style="list-style: decimal; padding-left: 1.4rem; display: grid; gap: 0.35rem; font-size: 0.95rem; line-height: 1.6; color: var(--color-slate-700);">
+              <li>Confirm all standard and custom user data folders with the device owner.</li>
+              <li>Copy selected data to a labeled destination (<code>YYYY-MM-DD_Hostname_User</code>) with adequate free space.</li>
+              <li>Verify file counts, total byte sizes, copy logs, and sample file readability before modifying disks.</li>
+              <li>Review local user accounts and privilege assignments (Standard vs. Administrator).</li>
+              <li>Check Windows Defender, Firewall profiles, and Windows Update status.</li>
+              <li>Record findings, timestamps, and sign-off status in <code>security-backup-checklist.xlsx</code>.</li>
+            </ol>
+          </article>
+
+          <!-- 8. Testing & Results -->
+          <article id="section-8" class="case-section">
+            <div class="case-section-header">
+              <span class="case-section-num">08</span>
+              <h2 class="case-section-title">Testing &amp; Results</h2>
+            </div>
+            <p style="margin-bottom: 0.85rem;">
+              Use the following checklist when practicing this procedure in an isolated lab VM using non-sensitive test files to verify and record actual results:
+            </p>
+            <ul class="case-list">
+              <li><strong>Backup Verification:</strong> Compare source and destination folder properties (file count and total byte size) and confirm sample copied documents open cleanly without errors.</li>
+              <li><strong>Local Account Audit:</strong> Record test accounts, Standard vs. Administrator membership, and password protection status.</li>
+              <li><strong>Protection Baseline:</strong> Capture Windows Security status for Virus &amp; Threat Protection, Firewall profiles (Domain/Private/Public), and note whether local lab accounts trigger an informational Account Protection notice.</li>
+              <li><strong>Security Update Check:</strong> Record the Windows Update check timestamp and whether patches were current, pending download, or awaiting restart.</li>
+              <li><strong>Audit Record:</strong> Store the completed log inside <code>assets/documents/maintenance-checklists/security-backup-checklist.xlsx</code>.</li>
+            </ul>
+            <div class="verification-notice" style="margin-top: 1.15rem;" role="note">
+              <strong>Documentation Availability Notice</strong>
+              Completed Excel checklist templates and sanitized lab screenshots are currently being prepared for publication and will be linked under <code>assets/documents/maintenance-checklists/</code> and <code>assets/images/security/</code> once verified. Do not mark checklist items as verified until they have been tested directly.
+            </div>
+          </article>
+
+          <!-- 9. Documentation Gallery -->
+          <article id="section-9" class="case-section">
+            <div class="case-section-header">
+              <span class="case-section-num">09</span>
+              <h2 class="case-section-title">Documentation Gallery</h2>
+            </div>
+            <p style="margin-bottom: 1rem;">
+              Reserved slots for actual lab screenshots covering endpoint security baseline verification, account auditing, backup integrity comparison, and checklist logging:
+            </p>
+            <div class="gallery-grid">
+              <figure class="gallery-card" data-lightbox-item data-title="Figure 1 — Endpoint Security Baseline" data-caption="Placeholder for Windows Security dashboard showing real-time antivirus protection and active Windows Defender Firewall profiles.">
+                <div class="gallery-preview-box">
+                  <i data-lucide="shield-check" aria-hidden="true"></i>
+                  <span class="gallery-preview-tag">[Placeholder: assets/images/security/windows-security-baseline.png]</span>
+                </div>
+                <figcaption class="gallery-caption-box">
+                  <span class="gallery-caption-title">Figure 1 — Endpoint Security Baseline</span>
+                  <span class="gallery-caption-text">Verification of real-time antivirus protection and active Windows Defender Firewall profiles.</span>
+                </figcaption>
+              </figure>
+
+              <figure class="gallery-card" data-lightbox-item data-title="Figure 2 — Backup Integrity Verification" data-caption="Placeholder for source versus destination folder properties or robocopy log confirming complete file backup.">
+                <div class="gallery-preview-box">
+                  <i data-lucide="folder-check" aria-hidden="true"></i>
+                  <span class="gallery-preview-tag">[Placeholder: assets/images/security/backup-integrity-check.png]</span>
+                </div>
+                <figcaption class="gallery-caption-box">
+                  <span class="gallery-caption-title">Figure 2 — Backup Integrity Verification</span>
+                  <span class="gallery-caption-text">Comparing file counts and byte totals between test profile and backup folder (<code>YYYY-MM-DD_Hostname_User</code>).</span>
+                </figcaption>
+              </figure>
+
+              <figure class="gallery-card" data-lightbox-item data-title="Figure 3 — Local Account Privilege Audit" data-caption="Placeholder for Windows Settings or net localgroup output showing Standard User vs. Administrator accounts.">
+                <div class="gallery-preview-box">
+                  <i data-lucide="users" aria-hidden="true"></i>
+                  <span class="gallery-preview-tag">[Placeholder: assets/images/security/local-account-privilege-audit.png]</span>
+                </div>
+                <figcaption class="gallery-caption-box">
+                  <span class="gallery-caption-title">Figure 3 — Local Account Privilege Audit</span>
+                  <span class="gallery-caption-text">Inspecting Standard User versus Administrator account assignments on the lab workstation.</span>
+                </figcaption>
+              </figure>
+
+              <figure class="gallery-card" data-lightbox-item data-title="Figure 4 — Security &amp; Backup Checklist Record" data-caption="Placeholder for a sanitized sample view of security-backup-checklist.xlsx with verification status and notes.">
+                <div class="gallery-preview-box">
+                  <i data-lucide="check-circle" aria-hidden="true"></i>
+                  <span class="gallery-preview-tag">[Placeholder: assets/images/security/security-backup-checklist-log.png]</span>
+                </div>
+                <figcaption class="gallery-caption-box">
+                  <span class="gallery-caption-title">Figure 4 — Security &amp; Backup Checklist Record</span>
+                  <span class="gallery-caption-text">Sample record view of <code>security-backup-checklist.xlsx</code> documenting review status and sign-off notes.</span>
+                </figcaption>
+              </figure>
+            </div>
+            <div class="verification-notice" style="margin-top: 1.25rem;" role="note">
+              <em>Note: Documentation images should be actual screenshots captured using synthetic or non-confidential lab data, not personal user files or illustrative images presented as personal evidence.</em>
+            </div>
+          </article>
+
+          <!-- 10. Lessons Learned -->
+          <article id="section-10" class="case-section">
+            <div class="case-section-header">
+              <span class="case-section-num">10</span>
+              <h2 class="case-section-title">Lessons Learned</h2>
+            </div>
+            <ul class="case-list">
+              <li><strong>Verify Before Formatting:</strong> Never treat a file copy as complete until file counts, byte totals, copy logs, and sample files are verified on the destination drive.</li>
+              <li><strong>Always Ask About Custom Folders:</strong> Checking beyond default Windows libraries prevents accidental loss of locally saved operational spreadsheets.</li>
+              <li><strong>Simple Controls Have High Impact:</strong> Combining Standard User accounts, active Windows Firewall, and regular updates mitigates the majority of everyday workstation risks.</li>
+              <li><strong>Check Existing Security Tools First:</strong> Confirm whether a managed third-party antivirus/firewall is already active before toggling Windows Security settings.</li>
+              <li><strong>Written Checklists Prevent Missed Steps:</strong> Standardized checklists keep pre-maintenance reviews repeatable and easy to hand off to other technicians.</li>
+            </ul>
+          </article>
+
+          <!-- Related Learning -->
+          <article id="related-learning" class="case-section">
+            <div class="case-section-header">
+              <h2 class="case-section-title">Related Learning</h2>
+            </div>
+            <p style="margin-bottom: 0.85rem;">
+              This checklist workflow builds a foundation for further endpoint security and backup practice, including:
+            </p>
+            <ul class="case-list">
+              <li>Full backup-and-restore drills inside an isolated VirtualBox lab using synthetic files and <code>robocopy</code> logging.</li>
+              <li>Windows BitLocker / device encryption recovery-key precautions before BIOS or hardware changes.</li>
+              <li>Understanding basic malware triage and escalation procedures without risking production networks.</li>
+              <li>Applying backup retention and off-site copy strategies (3-2-1 rule) for small office environments.</li>
+            </ul>
+          </article>
+
+          <!-- Previous / Next Case Study Navigation -->
+          <nav class="project-pager" aria-label="Case study navigation">
+            <a href="remote-support.html" class="pager-link">
+              <span class="pager-direction">
+                <i data-lucide="arrow-left" aria-hidden="true"></i>
+                <span>Previous Case Study</span>
+              </span>
+              <span class="pager-title">Remote Support Preparation &amp; Workflow</span>
+            </a>
+            <a href="it-documentation.html" class="pager-link pager-link--next">
+              <span class="pager-direction">
+                <span>Next Case Study</span>
+                <i data-lucide="arrow-right" aria-hidden="true"></i>
+              </span>
+              <span class="pager-title">IT Documentation &amp; Ticket Management</span>
+            </a>
+          </nav>
+        </div>
+
+        <!-- Sticky Sidebar Table of Contents -->
+        <aside class="case-study-sidebar" aria-label="Case study sections">
+          <div class="toc-card">
+            <h2 class="toc-title">Page Contents</h2>
+            <ol class="toc-list">
+              <li><a href="#section-1" class="toc-link"><span class="toc-num">01</span><span>Project Overview</span></a></li>
+              <li><a href="#section-2" class="toc-link"><span class="toc-num">02</span><span>Project Objectives</span></a></li>
+              <li><a href="#section-3" class="toc-link"><span class="toc-num">03</span><span>Tools &amp; Equipment</span></a></li>
+              <li><a href="#section-4" class="toc-link"><span class="toc-num">04</span><span>Technical Background</span></a></li>
+              <li><a href="#section-5" class="toc-link"><span class="toc-num">05</span><span>Implementation Steps</span></a></li>
+              <li><a href="#section-6" class="toc-link"><span class="toc-num">06</span><span>Potential Security &amp; Backup Gaps</span></a></li>
+              <li><a href="#section-7" class="toc-link"><span class="toc-num">07</span><span>Troubleshooting Reference</span></a></li>
+              <li><a href="#section-8" class="toc-link"><span class="toc-num">08</span><span>Testing &amp; Results</span></a></li>
+              <li><a href="#section-9" class="toc-link"><span class="toc-num">09</span><span>Documentation Gallery</span></a></li>
+              <li><a href="#section-10" class="toc-link"><span class="toc-num">10</span><span>Lessons Learned</span></a></li>
+            </ol>
+            <div style="margin-top: 0.75rem; padding-top: 0.75rem; border-top: 1px solid var(--color-slate-100);">
+              <a href="#related-learning" class="toc-link">
+                <i data-lucide="compass" style="width: 15px; height: 15px; color: var(--color-blue-600); flex-shrink: 0;" aria-hidden="true"></i>
+                <span>Related Learning</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="sidebar-doc-card">
+            <h2 class="toc-title">Related Document</h2>
+            <p style="font-size: 0.85rem; color: var(--color-slate-600); margin-bottom: 0.85rem;">
+              Endpoint security &amp; pre-service backup checklist (<code>security-backup-checklist.xlsx</code>) stored in the documentation repository.
+            </p>
+            <a href="../pages/documentation.html" class="btn btn--outline-dark btn--sm" style="width: 100%;">
+              <i data-lucide="file-text" aria-hidden="true"></i>
+              <span>Open Documentation Page</span>
+            </a>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <!-- ====================================================================
+       FOOTER
+       ==================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-brand">Rizwanda — IT Support &amp; Technical Support Portfolio</p>
+          <p class="footer-text">
+            A personal technical portfolio showcasing IT knowledge, practical exercises, troubleshooting case studies, and technical documentation.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Navigation</h3>
+          <ul class="footer-links">
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="../pages/about.html">About Me</a></li>
+            <li><a href="../pages/projects.html">Projects</a></li>
+            <li><a href="../pages/skills.html">Technical Skills</a></li>
+            <li><a href="../pages/documentation.html">Documentation</a></li>
+            <li><a href="../pages/contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Featured Case Studies</h3>
+          <ul class="footer-links">
+            <li><a href="pc-hardware.html">PC Hardware &amp; Maintenance</a></li>
+            <li><a href="windows-installation.html">Windows Installation &amp; Configuration</a></li>
+            <li><a href="printer-troubleshooting.html">Printer Troubleshooting</a></li>
+            <li><a href="network-configuration.html">Network Configuration</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 Rizwanda. All rights reserved.</span>
+        <span>Built with HTML5, CSS3, and Vanilla JavaScript.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- External Icon Library & Modular JavaScript -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="../js/navigation.js"></script>
+  <script src="../js/lightbox.js"></script>
+  <script src="../js/main.js"></script>
+</body>
+</html>

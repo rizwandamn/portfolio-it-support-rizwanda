@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore 8 IT Support exercises, SOP workflows, and simulated case studies by Rizwanda covering PC hardware, Windows 10 setup, printer labs, small office networking, remote support, security &amp; backup, documentation, and workstation deployment.">
+  <meta name="author" content="Rizwanda">
+  <title>Projects | Rizwanda — IT Support &amp; Technical Support Portfolio</title>
+
+  <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet">
+
+  <!-- Stylesheets (Relative Paths from pages/) -->
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+  <style>
+    .page-description + .page-description {
+      margin-top: 0.75rem;
+    }
+
+    .categories-heading {
+      font-family: var(--font-heading);
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--color-navy-900);
+      margin-bottom: 0.9rem;
+    }
+
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.55rem;
+      margin-bottom: 0.9rem;
+    }
+
+    .filter-btn {
+      padding: 0.5rem 0.9rem;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--color-slate-300);
+      background-color: var(--color-white);
+      color: var(--color-slate-700);
+      font-size: 0.84rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background-color var(--transition-base), color var(--transition-base), border-color var(--transition-base);
+    }
+
+    .filter-btn:hover {
+      border-color: var(--color-blue-600);
+      color: var(--color-blue-600);
+    }
+
+    .filter-btn:focus-visible {
+      outline: 2px solid var(--color-blue-600);
+      outline-offset: 2px;
+    }
+
+    .filter-btn.active,
+    .filter-btn.is-active {
+      background-color: var(--color-navy-900);
+      border-color: var(--color-navy-900);
+      color: var(--color-white);
+    }
+
+    .projects-count {
+      font-size: 0.875rem;
+      font-weight: 600;
+      color: var(--color-slate-600);
+      padding-bottom: 0.75rem;
+      border-bottom: 1px solid var(--color-slate-200);
+    }
+
+    .projects-catalog-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.4rem;
+      margin-top: 1.5rem;
+    }
+
+    .project-card {
+      background-color: var(--color-white);
+      border: 1px solid var(--color-slate-200);
+      border-radius: var(--radius-md);
+      padding: 1.5rem;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 1.15rem;
+      min-width: 0;
+      transition: transform var(--transition-base), box-shadow var(--transition-base), border-color var(--transition-base);
+    }
+
+    /* Pastikan atribut hidden tetap menyembunyikan kartu meski display: flex aktif */
+    .project-card[hidden] {
+      display: none;
+    }
+
+    .project-card:hover {
+      transform: translateY(-2px);
+      border-color: var(--color-blue-600);
+      box-shadow: var(--shadow-lg);
+    }
+
+    .project-card-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.45rem;
+      margin-bottom: 0.75rem;
+    }
+
+    .project-card-badge {
+      display: inline-block;
+      max-width: 100%;
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      font-weight: 600;
+      color: var(--color-blue-600);
+      background-color: var(--color-blue-50);
+      padding: 0.22rem 0.6rem;
+      border-radius: var(--radius-sm);
+    }
+
+    .project-type-badge {
+      display: inline-block;
+      font-size: 0.72rem;
+      font-weight: 600;
+      color: var(--color-slate-700);
+      background-color: var(--color-slate-100);
+      border: 1px solid var(--color-slate-200);
+      padding: 0.2rem 0.55rem;
+      border-radius: var(--radius-sm);
+      white-space: nowrap;
+    }
+
+    .project-card-title {
+      font-family: var(--font-heading);
+      font-size: 1.08rem;
+      font-weight: 700;
+      line-height: 1.35;
+      color: var(--color-navy-900);
+      margin-bottom: 0.55rem;
+    }
+
+    .project-card-desc {
+      font-size: 0.9rem;
+      line-height: 1.6;
+      color: var(--color-slate-600);
+      margin-bottom: 0.95rem;
+    }
+
+    .project-tag-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+    }
+
+    .project-tag {
+      font-size: 0.75rem;
+      font-weight: 500;
+      color: var(--color-slate-700);
+      background-color: var(--color-slate-100);
+      border: 1px solid var(--color-slate-200);
+      padding: 0.18rem 0.5rem;
+      border-radius: var(--radius-sm);
+    }
+
+    .project-card-link {
+      align-self: flex-start;
+    }
+
+    .projects-scope-note {
+      margin-top: 2rem;
+      background-color: var(--color-slate-50);
+      border: 1px solid var(--color-slate-200);
+      border-left: 4px solid var(--color-blue-600);
+      border-radius: var(--radius-sm);
+      padding: 1rem 1.2rem;
+      font-size: 0.89rem;
+      line-height: 1.6;
+      color: var(--color-slate-700);
+    }
+
+    .projects-scope-note a {
+      color: var(--color-blue-600);
+      font-weight: 600;
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+
+    @media (min-width: 768px) {
+      /* Grid 4x2 simetris tanpa orphan slot pada 8 kartu, dan tetap proporsional saat difilter 1 kartu */
+      .projects-catalog-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+  </style>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- ====================================================================
+       SITE HEADER & NAVIGATION
+       ==================================================================== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="../index.html" class="brand-logo" aria-label="Rizwanda — IT Support &amp; Technical Support Portfolio Home">
+        <span class="brand-icon" aria-hidden="true">
+          <i data-lucide="server"></i>
+        </span>
+        <span>
+          Rizwanda
+          <span class="brand-subtitle">IT Support &amp; Technical Support Portfolio</span>
+        </span>
+      </a>
+
+      <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle navigation menu">
+        <i data-lucide="menu"></i>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="../index.html" class="nav-link">Home</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="projects.html" class="nav-link active" aria-current="page">Projects</a></li>
+          <li><a href="skills.html" class="nav-link">Skills</a></li>
+          <li><a href="documentation.html" class="nav-link">Documentation</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- ====================================================================
+         PAGE HEADER
+         ==================================================================== -->
+    <section class="page-header" aria-labelledby="projects-page-title">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="../index.html">Home</a>
+          <span aria-hidden="true">/</span>
+          <span>Projects</span>
+        </nav>
+        <h1 id="projects-page-title" class="page-title">IT Support Projects &amp; Technical Case Studies</h1>
+        <p class="page-description">
+          A collection of hands-on lab exercises, SOP workflows, troubleshooting references, and simulated IT scenarios covering computer hardware, operating systems, printers, networking, remote support, security &amp; backup, documentation, and workstation deployment.
+        </p>
+        <p class="page-description">
+          Each entry demonstrates structured diagnostic thinking and documentation discipline aligned with core entry-level IT Support responsibilities.
+        </p>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         PROJECT CATEGORIES & 8 CASE STUDY CARDS
+         ==================================================================== -->
+    <section class="section" aria-labelledby="project-categories-heading">
+      <div class="container">
+        <h2 id="project-categories-heading" class="categories-heading">Project Categories</h2>
+
+        <div class="filter-bar" role="group" aria-label="Filter case studies by technical domain">
+          <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true">All Categories (8)</button>
+          <button type="button" class="filter-btn" data-filter="hardware" aria-pressed="false">01. PC Hardware &amp; Maintenance</button>
+          <button type="button" class="filter-btn" data-filter="os" aria-pressed="false">02. Operating Systems &amp; Software</button>
+          <button type="button" class="filter-btn" data-filter="printer" aria-pressed="false">03. Printer &amp; Peripheral Support</button>
+          <button type="button" class="filter-btn" data-filter="network" aria-pressed="false">04. Networking &amp; Connectivity</button>
+          <button type="button" class="filter-btn" data-filter="remote" aria-pressed="false">05. Remote Support</button>
+          <button type="button" class="filter-btn" data-filter="security" aria-pressed="false">06. IT Security &amp; Data Backup</button>
+          <button type="button" class="filter-btn" data-filter="documentation" aria-pressed="false">07. IT Documentation &amp; Tickets</button>
+          <button type="button" class="filter-btn" data-filter="deployment" aria-pressed="false">08. Workstation Deployment</button>
+        </div>
+
+        <p id="projects-count" class="projects-count" aria-live="polite" aria-atomic="true">
+          Showing 8 of 8 Technical Case Studies
+        </p>
+
+        <div class="projects-catalog-grid">
+          <!-- Category 01 -->
+          <article class="project-card" data-category="hardware">
+            <div>
+              <div class="project-card-meta">
+                <span class="project-card-badge">01 &mdash; PC Hardware &amp; Maintenance</span>
+                <span class="project-type-badge">Practice &amp; Inspection</span>
+              </div>
+              <h3 class="project-card-title">PC &amp; Notebook Hardware Inspection and Basic Maintenance</h3>
+              <p class="project-card-desc">
+                Hands-on exercises covering computer component identification, ESD and power safety, physical inspection, RAM and storage checks, BIOS/POST verification, and built-in Windows diagnostics (Device Manager, msinfo32, dxdiag).
+              </p>
+              <ul class="project-tag-list" aria-label="Topics covered">
+                <li class="project-tag">Desktop PC</li>
+                <li class="project-tag">Notebook</li>
+                <li class="project-tag">Hardware Diagnostics</li>
+                <li class="project-tag">BIOS / POST</li>
+                <li class="project-tag">ESD Safety</li>
+              </ul>
+            </div>
+            <a href="../projects/pc-hardware.html" class="btn btn--outline-dark btn--sm project-card-link" aria-label="Open Case Study: PC and Notebook Hardware Inspection and Basic Maintenance">
+              <span>Open Case Study</span>
+              <i data-lucide="arrow-right" aria-hidden="true"></i>
+            </a>
+          </article>
+
+          <!-- Category 02 -->
+          <article class="project-card" data-category="os">
+            <div>
+              <div class="project-card-meta">
+                <span class="project-card-badge">02 &mdash; Operating Systems &amp; Software</span>
+                <span class="project-type-badge">VirtualBox Lab</span>
+              </div>
+              <h3 class="project-card-title">Windows 10 Installation and Software Configuration</h3>
+              <p class="project-card-desc">
+                Practical lab exercises covering Windows 10 installation in Oracle VM VirtualBox, disk partitioning, initial system configuration, Device Manager driver inspection, and standard software setup.
+              </p>
+              <ul class="project-tag-list" aria-label="Topics covered">
+                <li class="project-tag">Windows 10</li>
+                <li class="project-tag">VirtualBox</li>
+                <li class="project-tag">Device Manager</li>
+                <li class="project-tag">Software Setup</li>
+                <li class="project-tag">Linux Fundamentals</li>
+              </ul>
+            </div>
+            <a href="../projects/windows-installation.html" class="btn btn--outline-dark btn--sm project-card-link" aria-label="Open Case Study: Windows 10 Installation and Software Configuration">
+              <span>Open Case Study</span>
+              <i data-lucide="arrow-right" aria-hidden="true"></i>
+            </a>
+          </article>
+
+          <!-- Category 03 -->
+          <article class="project-card" data-category="printer">
+            <div>
+              <div class="project-card-meta">
+                <span class="project-card-badge">03 &mdash; Printer &amp; Peripheral Support</span>
+                <span class="project-type-badge">Virtual Lab (Windows 10)</span>
+              </div>
+              <h3 class="project-card-title">Windows Printer Configuration &amp; Troubleshooting Lab</h3>
+              <p class="project-card-desc">
+                Hands-on virtual lab covering local and simulated TCP/IP network printers, RAW/LPR ports, printer pooling, sharing and permissions, stuck Print Spooler queue recovery, PowerShell auditing, and ordered cleanup.
+              </p>
+              <ul class="project-tag-list" aria-label="Topics covered">
+                <li class="project-tag">Windows 10</li>
+                <li class="project-tag">Print Spooler</li>
+                <li class="project-tag">TCP/IP &amp; SMB</li>
+                <li class="project-tag">Printer Pooling</li>
+                <li class="project-tag">PowerShell Audit</li>
+              </ul>
+            </div>
+            <a href="../projects/printer-troubleshooting.html" class="btn btn--outline-dark btn--sm project-card-link" aria-label="Open Case Study: Windows Printer Configuration and Troubleshooting Lab">
+              <span>Open Case Study</span>
+              <i data-lucide="arrow-right" aria-hidden="true"></i>
+            </a>
+          </article>
+
+          <!-- Category 04 -->
+          <article class="project-card" data-category="network">
+            <div>
+              <div class="project-card-meta">
+                <span class="project-card-badge">04 &mdash; Networking &amp; Connectivity</span>
+                <span class="project-type-badge">Simulated Design</span>
+              </div>
+              <h3 class="project-card-title">Small Office Network Design and Connectivity Troubleshooting</h3>
+              <p class="project-card-desc">
+                Simulated small office network design (20-employee star topology) covering device placement, IPv4 addressing, subnetting, default gateway planning, DHCP/DNS fundamentals, and connectivity troubleshooting.
+              </p>
+              <ul class="project-tag-list" aria-label="Topics covered">
+                <li class="project-tag">Star Topology</li>
+                <li class="project-tag">LAN / WAN</li>
+                <li class="project-tag">TCP/IP &amp; IPv4</li>
+                <li class="project-tag">Subnetting</li>
+                <li class="project-tag">DHCP / DNS</li>
+              </ul>
+            </div>
+            <a href="../projects/network-configuration.html" class="btn btn--outline-dark btn--sm project-card-link" aria-label="Open Case Study: Small Office Network Design and Connectivity Troubleshooting">
+              <span>Open Case Study</span>
+              <i data-lucide="arrow-right" aria-hidden="true"></i>
+            </a>
+          </article>
+
+          <!-- Category 05 -->
+          <article class="project-card" data-category="remote">
+            <div>
+              <div class="project-card-meta">
+                <span class="project-card-badge">05 &mdash; Remote Support</span>
+                <span class="project-type-badge">SOP &amp; Workflow</span>
+              </div>
+              <h3 class="project-card-title">Remote Assistance Procedures and Troubleshooting Workflow</h3>
+              <p class="project-card-desc">
+                Structured remote support workflow covering initial problem gathering, user communication, Quick Assist and authorized RDP fundamentals, user consent, privacy safeguards, and clean session termination.
+              </p>
+              <ul class="project-tag-list" aria-label="Topics covered">
+                <li class="project-tag">Remote Assistance</li>
+                <li class="project-tag">Windows Quick Assist</li>
+                <li class="project-tag">RDP Fundamentals</li>
+                <li class="project-tag">User Communication</li>
+                <li class="project-tag">Privacy</li>
+              </ul>
+            </div>
+            <a href="../projects/remote-support.html" class="btn btn--outline-dark btn--sm project-card-link" aria-label="Open Case Study: Remote Assistance Procedures and Troubleshooting Workflow">
+              <span>Open Case Study</span>
+              <i data-lucide="arrow-right" aria-hidden="true"></i>
+            </a>
+          </article>
+
+          <!-- Category 06 -->
+          <article class="project-card" data-category="security">
+            <div>
+              <div class="project-card-meta">
+                <span class="project-card-badge">06 &mdash; IT Security &amp; Data Backup</span>
+                <span class="project-type-badge">SOP &amp; Checklist</span>
+              </div>
+              <h3 class="project-card-title">Basic Workstation Security and Data Backup Procedures</h3>
+              <p class="project-card-desc">
+                Structured security and backup procedures covering Standard vs. Administrator privileges, Microsoft Defender and Windows Firewall checks, security updates, user data discovery, and backup verification.
+              </p>
+              <ul class="project-tag-list" aria-label="Topics covered">
+                <li class="project-tag">User Accounts</li>
+                <li class="project-tag">Windows Firewall</li>
+                <li class="project-tag">Microsoft Defender</li>
+                <li class="project-tag">Data Backup</li>
+                <li class="project-tag">Verification</li>
+              </ul>
+            </div>
+            <a href="../projects/security-backup.html" class="btn btn--outline-dark btn--sm project-card-link" aria-label="Open Case Study: Basic Workstation Security and Data Backup Procedures">
+              <span>Open Case Study</span>
+              <i data-lucide="arrow-right" aria-hidden="true"></i>
+            </a>
+          </article>
+
+          <!-- Category 07 -->
+          <article class="project-card" data-category="documentation">
+            <div>
+              <div class="project-card-meta">
+                <span class="project-card-badge">07 &mdash; IT Documentation &amp; Tickets</span>
+                <span class="project-type-badge">SOP &amp; Template</span>
+              </div>
+              <h3 class="project-card-title">Structured Incident Logging, Technical SOPs &amp; Knowledge Base</h3>
+              <p class="project-card-desc">
+                Standardized documentation workflow featuring an Excel incident log template with Data Validation dropdowns, Word/PDF troubleshooting SOPs, three-part closure notes, and consistent file naming rules.
+              </p>
+              <ul class="project-tag-list" aria-label="Topics covered">
+                <li class="project-tag">Microsoft Excel</li>
+                <li class="project-tag">Word &amp; PDF</li>
+                <li class="project-tag">Incident Logs</li>
+                <li class="project-tag">Technical SOPs</li>
+                <li class="project-tag">Data Validation</li>
+              </ul>
+            </div>
+            <a href="../projects/it-documentation.html" class="btn btn--outline-dark btn--sm project-card-link" aria-label="Open Case Study: Structured Incident Logging, Technical SOPs and Knowledge Base">
+              <span>Open Case Study</span>
+              <i data-lucide="arrow-right" aria-hidden="true"></i>
+            </a>
+          </article>
+
+          <!-- Category 08 -->
+          <article class="project-card" data-category="deployment">
+            <div>
+              <div class="project-card-meta">
+                <span class="project-card-badge">08 &mdash; Workstation Deployment</span>
+                <span class="project-type-badge">SOP &amp; Checklist</span>
+              </div>
+              <h3 class="project-card-title">End-to-End Workstation Provisioning &amp; Scheduled Maintenance Cycle</h3>
+              <p class="project-card-desc">
+                Integrated day-one provisioning workflow combining hardware inspection, hostname and asset tracking, OS/security baseline, desk-side LAN and per-user printer verification, handover sign-off, and upkeep checks.
+              </p>
+              <ul class="project-tag-list" aria-label="Topics covered">
+                <li class="project-tag">Workstation Setup</li>
+                <li class="project-tag">Asset Tagging</li>
+                <li class="project-tag">OS Baseline</li>
+                <li class="project-tag">User Handover</li>
+                <li class="project-tag">Preventive Upkeep</li>
+              </ul>
+            </div>
+            <a href="../projects/workstation-deployment.html" class="btn btn--outline-dark btn--sm project-card-link" aria-label="Open Case Study: End-to-End Workstation Provisioning and Scheduled Maintenance Cycle">
+              <span>Open Case Study</span>
+              <i data-lucide="arrow-right" aria-hidden="true"></i>
+            </a>
+          </article>
+        </div>
+
+        <p class="projects-scope-note">
+          These case studies combine independent lab exercises, simulated scenarios, and structured SOP templates rather than production enterprise records. Downloadable checklists and report files linked across these pages can be tracked on the <a href="documentation.html">Documentation page</a> as each file is finalized.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <!-- ====================================================================
+       FOOTER
+       ==================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-brand">Rizwanda — IT Support &amp; Technical Support Portfolio</p>
+          <p class="footer-text">
+            A personal technical portfolio showcasing IT knowledge, practical exercises, troubleshooting case studies, and technical documentation.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Navigation</h3>
+          <ul class="footer-links">
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="about.html">About Me</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="skills.html">Technical Skills</a></li>
+            <li><a href="documentation.html">Documentation</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Featured Case Studies</h3>
+          <ul class="footer-links">
+            <li><a href="../projects/pc-hardware.html">PC Hardware &amp; Maintenance</a></li>
+            <li><a href="../projects/windows-installation.html">Windows Installation &amp; Configuration</a></li>
+            <li><a href="../projects/printer-troubleshooting.html">Printer Troubleshooting</a></li>
+            <li><a href="../projects/network-configuration.html">Network Configuration</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 Rizwanda. All rights reserved.</span>
+        <span>Built with HTML5, CSS3, and Vanilla JavaScript.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- External Icon Library & Modular JavaScript -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="../js/navigation.js"></script>
+  <script src="../js/project-filter.js"></script>
+  <script src="../js/main.js"></script>
+</body>
+</html>

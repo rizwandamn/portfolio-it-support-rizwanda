@@ -1,0 +1,357 @@
+/* ==========================================================================
+   IT Support & Technical Portfolio — Responsive, Accessibility & Print Layer
+   File: css/responsive.css
+   Breakpoints:
+     - <= 1024px : Small Desktop / Landscape Tablet
+     - <= 900px  : Two-Column Split Collapse (About & Case Study TOC)
+     - <= 768px  : Tablet & Mobile Navigation Drawer
+     - <= 480px  : Smartphone Single-Column & Compact Spacing
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   1. Sticky Header Enforcement & Accessibility (Focus, Skip Link, Motion)
+   -------------------------------------------------------------------------- */
+.site-header {
+  position: -webkit-sticky;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  width: 100%;
+  transition: box-shadow 0.2s ease, background-color 0.2s ease;
+}
+
+.site-header.is-scrolled {
+  box-shadow: 0 6px 20px rgba(8, 18, 32, 0.28);
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-blue-600, #2563eb);
+  outline-offset: 2px;
+}
+
+.site-header :focus-visible,
+.site-footer :focus-visible,
+.hero-section :focus-visible {
+  outline-color: #93c5fd;
+}
+
+.skip-link:focus {
+  position: fixed;
+  top: 0.75rem;
+  left: 0.75rem;
+  z-index: 2000;
+  padding: 0.65rem 1rem;
+  background-color: var(--color-navy-900, #0f2342);
+  color: var(--color-white, #ffffff);
+  border: 2px solid #93c5fd;
+  border-radius: var(--radius-sm, 6px);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto !important;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Use overflow-x: clip so horizontal overflow is blocked WITHOUT breaking position: sticky */
+html,
+body {
+  max-width: 100%;
+  overflow-x: clip;
+}
+
+img,
+svg,
+iframe {
+  max-width: 100%;
+}
+
+/* Ensure diagnostic tables scroll cleanly inside their wrapper on small screens */
+.diag-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+/* --------------------------------------------------------------------------
+   2. Small Desktop / Landscape Tablet (max-width: 1024px)
+   -------------------------------------------------------------------------- */
+@media (max-width: 1024px) {
+  .container {
+    padding-inline: 1.25rem;
+  }
+
+  .case-study-layout {
+    grid-template-columns: minmax(0, 1fr) 250px;
+    gap: 1.5rem;
+  }
+
+  .about-grid {
+    grid-template-columns: minmax(0, 1fr) 275px;
+    gap: 1.5rem;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   3. Two-Column Split Collapse (max-width: 900px)
+   -------------------------------------------------------------------------- */
+@media (max-width: 900px) {
+  .case-study-layout,
+  .about-grid {
+    grid-template-columns: 1fr;
+  }
+
+  /* Place Case Study Table of Contents cleanly at top on tablet/mobile */
+  .case-study-sidebar {
+    order: -1;
+    position: static;
+  }
+
+  .toc-card {
+    position: static;
+  }
+
+  .toc-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.35rem 0.75rem;
+  }
+
+  .profile-aside-card {
+    order: -1;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   4. Tablet & Mobile Navigation Drawer (max-width: 768px)
+   -------------------------------------------------------------------------- */
+@media (max-width: 768px) {
+  .section {
+    padding-block: 3rem;
+  }
+
+  .page-header {
+    padding-block: 2.25rem;
+  }
+
+  .page-title {
+    font-size: 1.65rem;
+  }
+
+  /* Mobile Hamburger Toggle Button (44px accessible touch target) */
+  .nav-toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 44px;
+    min-height: 44px;
+    padding: 0.5rem;
+    border-radius: var(--radius-sm, 6px);
+  }
+
+  /* Collapsible Mobile Navigation Panel synced with js/navigation.js */
+  .site-nav {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background-color: var(--color-navy-900, #0f2342);
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+    box-shadow: 0 14px 28px rgba(8, 18, 32, 0.28);
+    padding: 0.85rem 1.25rem 1.15rem;
+    z-index: 990;
+  }
+
+  .site-nav.is-open,
+  .site-nav.open {
+    display: block;
+  }
+
+  .site-nav .nav-list {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.35rem;
+  }
+
+  .site-nav .nav-link {
+    display: flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 0.65rem 0.85rem;
+    border-radius: var(--radius-sm, 6px);
+    font-size: 0.95rem;
+  }
+
+  /* Touch-friendly controls */
+  .btn,
+  .filter-btn,
+  .skill-jump-link {
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .filter-bar {
+    gap: 0.45rem;
+  }
+
+  .filter-btn {
+    font-size: 0.8125rem;
+    padding: 0.5rem 0.75rem;
+  }
+
+  /* Case Study & Grid Reflow */
+  .meta-strip-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.85rem;
+  }
+
+  .equipment-grid,
+  .gallery-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .project-pager {
+    grid-template-columns: 1fr;
+  }
+
+  .pager-link--next {
+    text-align: left;
+    align-items: flex-start;
+  }
+
+  .diag-table {
+    min-width: 540px;
+  }
+
+  /* Lightbox Modal Spacing on Tablet/Mobile */
+  .lightbox-overlay {
+    padding: 0.75rem;
+  }
+
+  .lightbox-dialog {
+    padding: 1rem;
+    max-height: 92vh;
+    overflow-y: auto;
+  }
+
+  .lightbox-close {
+    min-width: 44px;
+    min-height: 44px;
+  }
+
+  /* Footer Reflow */
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 1.75rem;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.4rem;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   5. Small Smartphone Breakpoint (max-width: 480px)
+   -------------------------------------------------------------------------- */
+@media (max-width: 480px) {
+  .container {
+    padding-inline: 1rem;
+  }
+
+  .brand-subtitle {
+    display: none;
+  }
+
+  .hero-section {
+    padding-block: 3.25rem !important;
+  }
+
+  .page-title {
+    font-size: 1.45rem;
+  }
+
+  .meta-strip-grid,
+  .toc-list {
+    grid-template-columns: 1fr;
+  }
+
+  .projects-catalog-grid,
+  .skills-domain-grid,
+  .doc-cards-grid,
+  .contact-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .case-section,
+  .about-card,
+  .contact-panel,
+  .project-card,
+  .skill-domain-card,
+  .doc-item-card {
+    padding: 1.15rem;
+  }
+
+  .step-item {
+    gap: 0.75rem;
+  }
+
+  .step-badge {
+    width: 28px;
+    height: 28px;
+    font-size: 0.8rem;
+  }
+
+  .hero-section .btn,
+  .doc-actions .btn {
+    width: 100%;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   6. Print Stylesheet (Clean HR / Interview PDF Printing)
+   -------------------------------------------------------------------------- */
+@media print {
+  .site-header,
+  .nav-toggle,
+  .back-to-top,
+  .filter-bar,
+  .project-pager,
+  .case-study-sidebar,
+  .lightbox-overlay {
+    display: none !important;
+  }
+
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+    font-size: 11pt;
+  }
+
+  .case-study-layout,
+  .about-grid {
+    grid-template-columns: 1fr !important;
+  }
+
+  .case-section,
+  .about-card {
+    box-shadow: none !important;
+    border: 1px solid #cbd5e1 !important;
+    break-inside: avoid;
+  }
+}

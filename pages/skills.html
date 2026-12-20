@@ -1,0 +1,638 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Technical Skills and Core Competencies of Rizwanda across 7 IT Support domains: Hardware &amp; Maintenance, Operating Systems &amp; Software, Networking &amp; Connectivity, Printer &amp; Peripheral Support, Remote Support &amp; User Assistance, IT Security &amp; Data Backup, and Troubleshooting &amp; Documentation.">
+  <meta name="author" content="Rizwanda">
+  <title>Technical Skills | Rizwanda — IT Support &amp; Technical Support Portfolio</title>
+
+  <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet">
+
+  <!-- Stylesheets (Relative Paths from pages/) -->
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+  <style>
+    .page-description + .page-description {
+      margin-top: 0.75rem;
+    }
+
+    .categories-heading {
+      font-family: var(--font-heading);
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--color-navy-900);
+      margin-bottom: 0.85rem;
+    }
+
+    .skill-jump-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: 1.75rem;
+    }
+
+    .skill-jump-link {
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--color-navy-900);
+      background-color: var(--color-white);
+      border: 1px solid var(--color-slate-300);
+      border-radius: var(--radius-sm);
+      padding: 0.42rem 0.8rem;
+      transition: border-color var(--transition-base), color var(--transition-base), background-color var(--transition-base);
+    }
+
+    .skill-jump-link:hover {
+      border-color: var(--color-blue-600);
+      color: var(--color-blue-600);
+      background-color: var(--color-blue-50);
+    }
+
+    .skill-jump-link:focus-visible {
+      outline: 2px solid var(--color-blue-600);
+      outline-offset: 2px;
+    }
+
+    .skills-domain-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.4rem;
+    }
+
+    .skill-domain-card {
+      background-color: var(--color-white);
+      border: 1px solid var(--color-slate-200);
+      border-radius: var(--radius-md);
+      padding: 1.5rem;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 1.15rem;
+      min-width: 0;
+      scroll-margin-top: 6rem;
+    }
+
+    .skill-domain-header {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.7rem;
+      padding-bottom: 0.75rem;
+      margin-bottom: 0.85rem;
+      border-bottom: 1px solid var(--color-slate-100);
+    }
+
+    .skill-domain-icon {
+      width: 36px;
+      height: 36px;
+      border-radius: var(--radius-sm);
+      background-color: var(--color-blue-50);
+      color: var(--color-blue-600);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .skill-domain-title-wrap {
+      min-width: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 0.3rem;
+    }
+
+    .skill-domain-title {
+      font-family: var(--font-heading);
+      font-size: 1.06rem;
+      font-weight: 700;
+      line-height: 1.3;
+      color: var(--color-navy-900);
+    }
+
+    .skill-context-badge {
+      display: inline-block;
+      font-size: 0.72rem;
+      font-weight: 600;
+      color: var(--color-slate-700);
+      background-color: var(--color-slate-100);
+      border: 1px solid var(--color-slate-200);
+      padding: 0.16rem 0.5rem;
+      border-radius: var(--radius-sm);
+    }
+
+    .skill-items-list {
+      list-style: disc;
+      padding-left: 1.2rem;
+      display: block;
+      font-size: 0.9rem;
+      line-height: 1.6;
+      color: var(--color-slate-700);
+    }
+
+    .skill-items-list li {
+      margin-bottom: 0.52rem;
+      break-inside: avoid;
+    }
+
+    .skill-items-list li:last-child {
+      margin-bottom: 0;
+    }
+
+    .skill-items-list li strong {
+      color: var(--color-navy-900);
+    }
+
+    .skill-items-list code {
+      font-family: var(--font-mono);
+      font-size: 0.84em;
+      color: var(--color-navy-900);
+      background-color: var(--color-slate-100);
+      border: 1px solid var(--color-slate-200);
+      border-radius: 3px;
+      padding: 0.08rem 0.32rem;
+      overflow-wrap: anywhere;
+    }
+
+    .skill-card-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      padding-top: 0.85rem;
+      border-top: 1px solid var(--color-slate-100);
+    }
+
+    .skills-scope-note {
+      margin-top: 2rem;
+      background-color: var(--color-slate-50);
+      border: 1px solid var(--color-slate-200);
+      border-left: 4px solid var(--color-blue-600);
+      border-radius: var(--radius-sm);
+      padding: 1rem 1.2rem;
+      font-size: 0.89rem;
+      line-height: 1.6;
+      color: var(--color-slate-700);
+    }
+
+    .skills-scope-note a {
+      color: var(--color-blue-600);
+      font-weight: 600;
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+
+    .additional-skills-section {
+      background-color: var(--color-slate-50);
+      border-top: 1px solid var(--color-slate-200);
+    }
+
+    .section-eyebrow {
+      display: block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--color-blue-600);
+      margin-bottom: 0.35rem;
+    }
+
+    .additional-skills-heading {
+      font-family: var(--font-heading);
+      font-size: 1.45rem;
+      font-weight: 700;
+      color: var(--color-navy-900);
+      margin-bottom: 1.35rem;
+    }
+
+    .soft-skills-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.15rem;
+    }
+
+    .soft-skill-card {
+      background-color: var(--color-white);
+      border: 1px solid var(--color-slate-200);
+      border-radius: var(--radius-md);
+      padding: 1.25rem 1.35rem;
+      box-shadow: var(--shadow-sm);
+      min-width: 0;
+    }
+
+    .soft-skill-card h3 {
+      font-family: var(--font-heading);
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--color-navy-900);
+      margin-bottom: 0.4rem;
+    }
+
+    .soft-skill-card p {
+      font-size: 0.89rem;
+      line-height: 1.55;
+      color: var(--color-slate-600);
+    }
+
+    /* Tablet: 2 kolom rapi, kartu ke-5 membentang penuh agar tidak ada slot kosong */
+    @media (min-width: 640px) and (max-width: 959px) {
+      .soft-skills-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .soft-skill-card:last-child {
+        grid-column: 1 / -1;
+      }
+    }
+
+    @media (min-width: 900px) {
+      .skills-domain-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      /* Kartu ke-7 membentang penuh agar tidak ada kartu yatim di baris akhir */
+      .skill-domain-card--wide {
+        grid-column: 1 / -1;
+      }
+
+      .skill-domain-card--wide .skill-items-list {
+        column-count: 2;
+        column-gap: 2.25rem;
+      }
+    }
+
+    /* Desktop: grid 6 kolom — 3 kartu atas (span 2) + 2 kartu bawah (span 3) agar simetris */
+    @media (min-width: 960px) {
+      .soft-skills-grid {
+        grid-template-columns: repeat(6, minmax(0, 1fr));
+      }
+
+      .soft-skill-card:nth-child(-n+3) {
+        grid-column: span 2;
+      }
+
+      .soft-skill-card:nth-child(n+4) {
+        grid-column: span 3;
+      }
+    }
+  </style>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- ====================================================================
+       SITE HEADER & NAVIGATION
+       ==================================================================== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="../index.html" class="brand-logo" aria-label="Rizwanda — IT Support &amp; Technical Support Portfolio Home">
+        <span class="brand-icon" aria-hidden="true">
+          <i data-lucide="server"></i>
+        </span>
+        <span>
+          Rizwanda
+          <span class="brand-subtitle">IT Support &amp; Technical Support Portfolio</span>
+        </span>
+      </a>
+
+      <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle navigation menu">
+        <i data-lucide="menu"></i>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="../index.html" class="nav-link">Home</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="projects.html" class="nav-link">Projects</a></li>
+          <li><a href="skills.html" class="nav-link active" aria-current="page">Skills</a></li>
+          <li><a href="documentation.html" class="nav-link">Documentation</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- ====================================================================
+         PAGE HEADER
+         ==================================================================== -->
+    <section class="page-header" aria-labelledby="skills-page-title">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="../index.html">Home</a>
+          <span aria-hidden="true">/</span>
+          <span>Technical Skills</span>
+        </nav>
+        <h1 id="skills-page-title" class="page-title">Technical Skills &amp; Core Competencies</h1>
+        <p class="page-description">
+          An overview of my technical knowledge and practical learning activities across seven core IT Support domains, including computer hardware, operating systems, software, networking, printer support, IT security, and technical documentation.
+        </p>
+        <p class="page-description">
+          These competencies have been developed through academic studies, independent learning, hands-on diagnostics practice, and virtual or simulated lab exercises.
+        </p>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SKILLS MATRIX (7 CORE DOMAINS)
+         ==================================================================== -->
+    <section class="section" aria-labelledby="skills-categories-heading">
+      <div class="container">
+        <h2 id="skills-categories-heading" class="categories-heading">Skill Categories</h2>
+        <nav class="skill-jump-bar" aria-label="Jump to skill category">
+          <a href="#skill-hardware" class="skill-jump-link">1. Hardware &amp; Maintenance</a>
+          <a href="#skill-os" class="skill-jump-link">2. Operating Systems &amp; Software</a>
+          <a href="#skill-network" class="skill-jump-link">3. Networking &amp; Connectivity</a>
+          <a href="#skill-printer" class="skill-jump-link">4. Printer &amp; Peripheral Support</a>
+          <a href="#skill-remote" class="skill-jump-link">5. Remote Support &amp; User Assistance</a>
+          <a href="#skill-security" class="skill-jump-link">6. IT Security &amp; Data Backup</a>
+          <a href="#skill-documentation" class="skill-jump-link">7. Troubleshooting &amp; Documentation</a>
+        </nav>
+
+        <div class="skills-domain-grid">
+          <!-- 1. Hardware & Maintenance -->
+          <article id="skill-hardware" class="skill-domain-card">
+            <div>
+              <div class="skill-domain-header">
+                <span class="skill-domain-icon" aria-hidden="true"><i data-lucide="cpu"></i></span>
+                <div class="skill-domain-title-wrap">
+                  <h3 class="skill-domain-title">1. Hardware &amp; Maintenance</h3>
+                  <span class="skill-context-badge">Practice &amp; Inspection</span>
+                </div>
+              </div>
+              <ul class="skill-items-list">
+                <li><strong>Computer Hardware Identification:</strong> Understanding desktop PC and notebook components, including CPU, RAM, motherboard, storage devices (HDD/SSD), power supply, GPU, cooling systems, and peripheral connections.</li>
+                <li><strong>Hardware Inspection &amp; Built-in Diagnostics:</strong> Checking physical conditions, external ports, and system specifications using Device Manager, <code>msinfo32</code>, <code>dxdiag</code>, and component inspection utilities.</li>
+                <li><strong>Basic Hardware Maintenance:</strong> Understanding internal cleaning, airflow and cooling upkeep, proper handling procedures, and ESD/power safety precautions.</li>
+                <li><strong>BIOS / UEFI Fundamentals:</strong> Understanding BIOS/UEFI settings, POST checks, boot device ordering, and basic hardware detection verification.</li>
+                <li><strong>Hardware Troubleshooting Fundamentals:</strong> Recognizing common hardware symptoms and following structured checks to isolate potential component-related faults.</li>
+              </ul>
+            </div>
+            <div class="skill-card-actions">
+              <a href="../projects/pc-hardware.html" class="btn btn--outline-dark btn--sm" aria-label="Open related case study: PC and Notebook Hardware Inspection and Basic Maintenance">
+                <span>Related Case Study</span>
+                <i data-lucide="arrow-right" aria-hidden="true"></i>
+              </a>
+            </div>
+          </article>
+
+          <!-- 2. Operating Systems & Software -->
+          <article id="skill-os" class="skill-domain-card">
+            <div>
+              <div class="skill-domain-header">
+                <span class="skill-domain-icon" aria-hidden="true"><i data-lucide="monitor"></i></span>
+                <div class="skill-domain-title-wrap">
+                  <h3 class="skill-domain-title">2. Operating Systems &amp; Software</h3>
+                  <span class="skill-context-badge">VirtualBox Lab</span>
+                </div>
+              </div>
+              <ul class="skill-items-list">
+                <li><strong>Windows 10 Installation &amp; Configuration:</strong> Bootable installation media, disk partitioning, initial system setup, standardized hostname/timezone settings, and Windows updates.</li>
+                <li><strong>Device &amp; Driver Management:</strong> Using Windows Device Manager to identify hardware devices, inspect driver status, and address missing or warning-flagged drivers.</li>
+                <li><strong>Software Installation &amp; Configuration:</strong> Installing and configuring common office applications, browsers, PDF tools, and baseline system utilities.</li>
+                <li><strong>Linux Fundamentals:</strong> Basic conceptual understanding of Linux operating systems, command-line navigation, file management, and system environments.</li>
+                <li><strong>Virtualization:</strong> Using Oracle VM VirtualBox to build isolated virtual machines, install operating systems, and practice safe lab configurations and snapshots.</li>
+                <li><strong>Windows System Tools:</strong> Familiarity with Task Manager, Disk Management, Services, and System Information (<code>msinfo32</code>) for inspection and routine administration.</li>
+              </ul>
+            </div>
+            <div class="skill-card-actions">
+              <a href="../projects/windows-installation.html" class="btn btn--outline-dark btn--sm" aria-label="Open related case study: Windows 10 Installation and Software Configuration">
+                <span>Related Case Study</span>
+                <i data-lucide="arrow-right" aria-hidden="true"></i>
+              </a>
+            </div>
+          </article>
+
+          <!-- 3. Networking & Connectivity -->
+          <article id="skill-network" class="skill-domain-card">
+            <div>
+              <div class="skill-domain-header">
+                <span class="skill-domain-icon" aria-hidden="true"><i data-lucide="network"></i></span>
+                <div class="skill-domain-title-wrap">
+                  <h3 class="skill-domain-title">3. Networking &amp; Connectivity</h3>
+                  <span class="skill-context-badge">Simulated Design</span>
+                </div>
+              </div>
+              <ul class="skill-items-list">
+                <li><strong>Networking Fundamentals:</strong> Understanding LAN, WAN, network devices, Ethernet cabling, star topology, and small office infrastructure layout.</li>
+                <li><strong>TCP/IP &amp; IPv4 Configuration:</strong> Understanding IPv4 addresses, subnet masks, default gateways, DNS settings, and basic subnetting.</li>
+                <li><strong>Network Services:</strong> Understanding the roles of DHCP and DNS in IP address assignment and hostname resolution.</li>
+                <li><strong>Connectivity Troubleshooting:</strong> Using <code>ipconfig</code>, <code>ping</code>, <code>tracert</code>, and <code>nslookup</code> to inspect network configurations and isolate connectivity issues.</li>
+                <li><strong>Routing &amp; Switching Fundamentals:</strong> Understanding router and switch roles, basic routing concepts, and communication across local network segments.</li>
+                <li><strong>Small Office Network Design:</strong> Planning device placement, cabling connections, IP addressing, and connectivity checks for a simulated 20-employee star topology scenario.</li>
+              </ul>
+            </div>
+            <div class="skill-card-actions">
+              <a href="../projects/network-configuration.html" class="btn btn--outline-dark btn--sm" aria-label="Open related case study: Small Office Network Design and Connectivity Troubleshooting">
+                <span>Related Case Study</span>
+                <i data-lucide="arrow-right" aria-hidden="true"></i>
+              </a>
+            </div>
+          </article>
+
+          <!-- 4. Printer & Peripheral Support -->
+          <article id="skill-printer" class="skill-domain-card">
+            <div>
+              <div class="skill-domain-header">
+                <span class="skill-domain-icon" aria-hidden="true"><i data-lucide="printer"></i></span>
+                <div class="skill-domain-title-wrap">
+                  <h3 class="skill-domain-title">4. Printer &amp; Peripheral Support</h3>
+                  <span class="skill-context-badge">Virtual Lab (Windows 10)</span>
+                </div>
+              </div>
+              <ul class="skill-items-list">
+                <li><strong>Local &amp; TCP/IP Printer Setup:</strong> Configuring virtual local queues and simulated network printers using Standard TCP/IP Ports, RAW (TCP 9100) vs. LPR (TCP 515), and SNMP settings.</li>
+                <li><strong>Windows Print Spooler Recovery:</strong> Managing print queues, understanding <code>.SPL</code>/<code>.SHD</code> spool files, and restarting the <code>Print Spooler</code> service to clear stuck jobs.</li>
+                <li><strong>Sharing, Pooling &amp; Audit:</strong> Configuring printer pooling, SMB sharing and permissions, checking <code>SMB-In</code> firewall rules, and auditing queues with PowerShell.</li>
+                <li><strong>Print Quality &amp; Hardware Concepts:</strong> Understanding common troubleshooting fundamentals for offline status, paper jams, ink/nozzle checks, and paper feeding issues.</li>
+                <li><strong>Peripheral Configuration:</strong> Understanding setup and basic troubleshooting for office USB peripherals, including printers, scanners, keyboards, and mice.</li>
+              </ul>
+            </div>
+            <div class="skill-card-actions">
+              <a href="../projects/printer-troubleshooting.html" class="btn btn--outline-dark btn--sm" aria-label="Open related case study: Windows Printer Configuration and Troubleshooting Lab">
+                <span>Related Case Study</span>
+                <i data-lucide="arrow-right" aria-hidden="true"></i>
+              </a>
+            </div>
+          </article>
+
+          <!-- 5. Remote Support & User Assistance -->
+          <article id="skill-remote" class="skill-domain-card">
+            <div>
+              <div class="skill-domain-header">
+                <span class="skill-domain-icon" aria-hidden="true"><i data-lucide="headphones"></i></span>
+                <div class="skill-domain-title-wrap">
+                  <h3 class="skill-domain-title">5. Remote Support &amp; User Assistance</h3>
+                  <span class="skill-context-badge">SOP &amp; Workflow</span>
+                </div>
+              </div>
+              <ul class="skill-items-list">
+                <li><strong>Remote Support Fundamentals:</strong> Understanding remote assistance concepts and authorized tools such as Windows Quick Assist and Remote Desktop (RDP).</li>
+                <li><strong>Initial Problem Assessment:</strong> Gathering clear symptom descriptions, error messages, and context before initiating troubleshooting.</li>
+                <li><strong>User Communication:</strong> Explaining technical issues and step-by-step instructions clearly in calm, plain language for non-technical users.</li>
+                <li><strong>Guided Troubleshooting Procedures:</strong> Walking users through basic software, operating system, and connectivity checks safely and methodically.</li>
+                <li><strong>Consent, Privacy &amp; Session Hygiene:</strong> Emphasizing explicit user authorization, protecting sensitive files, confirming resolution, and closing sessions cleanly.</li>
+              </ul>
+            </div>
+            <div class="skill-card-actions">
+              <a href="../projects/remote-support.html" class="btn btn--outline-dark btn--sm" aria-label="Open related case study: Remote Assistance Procedures and Troubleshooting Workflow">
+                <span>Related Case Study</span>
+                <i data-lucide="arrow-right" aria-hidden="true"></i>
+              </a>
+            </div>
+          </article>
+
+          <!-- 6. IT Security & Data Backup -->
+          <article id="skill-security" class="skill-domain-card">
+            <div>
+              <div class="skill-domain-header">
+                <span class="skill-domain-icon" aria-hidden="true"><i data-lucide="shield-check"></i></span>
+                <div class="skill-domain-title-wrap">
+                  <h3 class="skill-domain-title">6. IT Security &amp; Data Backup</h3>
+                  <span class="skill-context-badge">SOP &amp; Checklist</span>
+                </div>
+              </div>
+              <ul class="skill-items-list">
+                <li><strong>User Account &amp; Privilege Hygiene:</strong> Understanding Standard vs. Administrator accounts, least-privilege daily usage, and basic access control.</li>
+                <li><strong>Windows Security Fundamentals:</strong> Checking Microsoft Defender Antivirus (Windows Defender) real-time protection, definitions, and baseline security updates.</li>
+                <li><strong>Windows Defender Firewall:</strong> Understanding firewall roles, network profiles (Domain, Private, Public), and basic traffic filtering rules.</li>
+                <li><strong>Data Discovery &amp; Backup Planning:</strong> Identifying critical user files—including custom folders outside <code>C:\Users</code>—and structuring dated backup copies before maintenance.</li>
+                <li><strong>Backup Verification &amp; Protection:</strong> Checking file counts, total sizes, and sample file readability, while keeping credentials and sensitive data out of shared logs.</li>
+              </ul>
+            </div>
+            <div class="skill-card-actions">
+              <a href="../projects/security-backup.html" class="btn btn--outline-dark btn--sm" aria-label="Open related case study: Basic Workstation Security and Data Backup Procedures">
+                <span>Related Case Study</span>
+                <i data-lucide="arrow-right" aria-hidden="true"></i>
+              </a>
+            </div>
+          </article>
+
+          <!-- 7. Troubleshooting & Documentation -->
+          <article id="skill-documentation" class="skill-domain-card skill-domain-card--wide">
+            <div>
+              <div class="skill-domain-header">
+                <span class="skill-domain-icon" aria-hidden="true"><i data-lucide="file-spreadsheet"></i></span>
+                <div class="skill-domain-title-wrap">
+                  <h3 class="skill-domain-title">7. Troubleshooting &amp; Documentation</h3>
+                  <span class="skill-context-badge">SOP &amp; Templates</span>
+                </div>
+              </div>
+              <ul class="skill-items-list">
+                <li><strong>Systematic Troubleshooting:</strong> Following a structured sequence to identify problems, analyze symptoms, inspect causes, test fixes, and verify outcomes.</li>
+                <li><strong>Windows Troubleshooting Tools:</strong> Working with Device Manager, Task Manager, Event Viewer, Services, Disk Management, and command-line utilities.</li>
+                <li><strong>Microsoft Excel Tracking Templates:</strong> Structuring incident logs, asset lists, and checklists using Excel Tables, Data Validation dropdowns, and true <code>YYYY-MM-DD</code> date values.</li>
+                <li><strong>Word &amp; PDF Technical SOPs:</strong> Drafting uniform troubleshooting guides, revision-dated procedures, and sanitized visual references exported to read-only PDF.</li>
+                <li><strong>Structured Incident Closure:</strong> Recording clear three-part closure notes (<em>Cause + Action Taken + Verification Result</em>) without storing sensitive passwords.</li>
+                <li><strong>Workstation Handover &amp; File Indexing:</strong> Applying consistent lowercase hyphenated filenames, categorized folders, and day-one deployment checklists.</li>
+              </ul>
+            </div>
+            <div class="skill-card-actions">
+              <a href="../projects/it-documentation.html" class="btn btn--outline-dark btn--sm" aria-label="Open related case study: Structured Incident Logging, Technical SOPs and Knowledge Base">
+                <span>IT Documentation Study</span>
+                <i data-lucide="arrow-right" aria-hidden="true"></i>
+              </a>
+              <a href="../projects/workstation-deployment.html" class="btn btn--outline-dark btn--sm" aria-label="Open related case study: End-to-End Workstation Provisioning and Scheduled Maintenance Cycle">
+                <span>Workstation Deployment Study</span>
+                <i data-lucide="arrow-right" aria-hidden="true"></i>
+              </a>
+            </div>
+          </article>
+        </div>
+
+        <p class="skills-scope-note">
+          These domains reflect foundational IT Support knowledge, virtual/simulated lab practice, and structured SOP templates rather than production enterprise administration. Review the individual workflows on the <a href="projects.html">Projects page</a> or track planned downloadable resources on the <a href="documentation.html">Documentation page</a>.
+        </p>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         ADDITIONAL COMPETENCIES
+         ==================================================================== -->
+    <section class="section additional-skills-section" aria-labelledby="additional-competencies-heading">
+      <div class="container">
+        <p class="section-eyebrow">Additional Competencies</p>
+        <h2 id="additional-competencies-heading" class="additional-skills-heading">Professional &amp; Workplace Skills</h2>
+
+        <div class="soft-skills-grid">
+          <article class="soft-skill-card">
+            <h3>Problem-Solving</h3>
+            <p>Approaching technical problems logically and systematically.</p>
+          </article>
+
+          <article class="soft-skill-card">
+            <h3>Attention to Detail</h3>
+            <p>Maintaining accuracy when handling technical information, equipment, and administrative records.</p>
+          </article>
+
+          <article class="soft-skill-card">
+            <h3>Communication</h3>
+            <p>Explaining information clearly and communicating effectively with colleagues and users.</p>
+          </article>
+
+          <article class="soft-skill-card">
+            <h3>Adaptability</h3>
+            <p>Willingness to learn new technologies, tools, and technical procedures.</p>
+          </article>
+
+          <article class="soft-skill-card">
+            <h3>Documentation</h3>
+            <p>Understanding the importance of organized records and clear work instructions.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ====================================================================
+       FOOTER
+       ==================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-brand">Rizwanda — IT Support &amp; Technical Support Portfolio</p>
+          <p class="footer-text">
+            A personal technical portfolio showcasing IT knowledge, practical exercises, troubleshooting case studies, and technical documentation.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Navigation</h3>
+          <ul class="footer-links">
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="about.html">About Me</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="skills.html">Technical Skills</a></li>
+            <li><a href="documentation.html">Documentation</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Featured Case Studies</h3>
+          <ul class="footer-links">
+            <li><a href="../projects/pc-hardware.html">PC Hardware &amp; Maintenance</a></li>
+            <li><a href="../projects/windows-installation.html">Windows Installation &amp; Configuration</a></li>
+            <li><a href="../projects/printer-troubleshooting.html">Printer Troubleshooting</a></li>
+            <li><a href="../projects/network-configuration.html">Network Configuration</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 Rizwanda. All rights reserved.</span>
+        <span>Built with HTML5, CSS3, and Vanilla JavaScript.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- External Icon Library & Modular JavaScript -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="../js/navigation.js"></script>
+  <script src="../js/main.js"></script>
+</body>
+</html>
