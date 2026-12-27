@@ -1,0 +1,140 @@
+/* Seasonal Theme: Nordic Warm Minimalist */
+:root {
+  --xmas-btn-bg: rgba(15, 23, 42, 0.55);
+  --xmas-btn-border: rgba(255, 244, 214, 0.22);
+  --xmas-btn-text: rgba(248, 250, 252, 0.9);
+  --xmas-btn-hover-bg: rgba(15, 23, 42, 0.85);
+}
+
+body.xmas-theme-light {
+  --xmas-btn-bg: rgba(255, 255, 255, 0.72);
+  --xmas-btn-border: rgba(15, 23, 42, 0.14);
+  --xmas-btn-text: rgba(30, 41, 59, 0.88);
+  --xmas-btn-hover-bg: rgba(255, 255, 255, 0.95);
+}
+
+.xmas-header-layer {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 120px;
+  pointer-events: none;
+  z-index: 9999;
+  transition: opacity 0.45s ease, visibility 0.45s ease;
+}
+
+.xmas-garland-svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+/* Kilau fairy light yang tenang (bukan kedip cepat) */
+.xmas-bulb-halo {
+  animation: xmas-breathe 4s ease-in-out infinite alternate;
+}
+
+.xmas-bulb-core {
+  animation: xmas-core-glow 4s ease-in-out infinite alternate;
+}
+
+@keyframes xmas-breathe {
+  0% {
+    opacity: 0.35;
+  }
+  100% {
+    opacity: 0.95;
+  }
+}
+
+@keyframes xmas-core-glow {
+  0% {
+    opacity: 0.65;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+/* Ayunan halus ornamen dari titik gantung */
+.xmas-ornament {
+  animation: xmas-sway 6.5s ease-in-out infinite alternate;
+  will-change: transform;
+}
+
+@keyframes xmas-sway {
+  0% {
+    transform: rotate(-2.8deg);
+  }
+  100% {
+    transform: rotate(2.8deg);
+  }
+}
+
+#xmas-snow-canvas {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 9998;
+  transition: opacity 0.45s ease, visibility 0.45s ease;
+}
+
+/* Tombol kontrol frosted glass minimalis */
+.xmas-toggle-btn {
+  position: fixed;
+  bottom: 18px;
+  left: 18px;
+  z-index: 10000;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 7px 12px;
+  border: 1px solid var(--xmas-btn-border);
+  border-radius: 999px;
+  background: var(--xmas-btn-bg);
+  color: var(--xmas-btn-text);
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.03em;
+  font-family: inherit;
+  line-height: 1;
+  cursor: pointer;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  opacity: 0.62;
+  transition: opacity 0.25s ease, background 0.25s ease, transform 0.25s ease;
+}
+
+.xmas-toggle-btn:hover,
+.xmas-toggle-btn:focus-visible {
+  opacity: 1;
+  background: var(--xmas-btn-hover-bg);
+  transform: translateY(-1px);
+  outline: none;
+}
+
+.xmas-toggle-btn svg {
+  flex-shrink: 0;
+}
+
+body.xmas-off .xmas-header-layer,
+body.xmas-off #xmas-snow-canvas {
+  opacity: 0;
+  visibility: hidden;
+}
+
+body.xmas-off .xmas-toggle-btn svg {
+  opacity: 0.45;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .xmas-bulb-halo,
+  .xmas-bulb-core,
+  .xmas-ornament {
+    animation: none;
+  }
+}
